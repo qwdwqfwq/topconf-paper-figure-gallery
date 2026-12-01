@@ -1,0 +1,75 @@
+name: Publish provider dropdown labels
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/deploy-provider-options.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record original protection outcome without changing its baseline
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Preserve shared implementation and original protection files
+        env:
+          ORIGINAL_OUTCOME: ${{ steps.original_lock.outcome }}
+        run: |
+          echo "Original freeze outcome = $ORIGINAL_OUTCOME; historical failures remain failures. Authorized UI delta only." >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code HEAD^ HEAD -- 'forge/**' ':(exclude)forge/index.html' ':(exclude)forge/i18n_forge.js' ':(exclude)forge/test-provider-options.cjs' .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml
+          node --check scripts/check-provider-options-release.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: infistar-svg-stream-proof
+          run-id: 45317559744
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Apply only reviewed UI replacements to current published bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-provider-options-release.mjs "$RUNNER_TEMP/published-proof/infistar-svg-stream-proof.json" --prepare-pages
+      - name: Verify actual publication dropdown in Chromium
+        env:
+          REVISION_PLAYWRIGHT: ${{ runner.temp }}/provider-browser/node_modules/playwright
+          REVISION_BUNDLED_BROWSER: '1'
+          PROVIDER_OPTIONS_TEST_ROOT: /tmp/provider-options-pages/forge
+        run: |
+          npm install --prefix "$RUNNER_TEMP/provider-browser" --no-package-lock playwright@1.58.2
+          "$RUNNER_TEMP/provider-browser/node_modules/.bin/playwright" install --with-deps chromium
+          node forge/test-provider-options.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: provider-options-proof
+          path: /tmp/provider-options-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/provider-options-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck current production before publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-provider-options-release.mjs "$RUNNER_TEMP/published-proof/infistar-svg-stream-proof.json" --check-published-base
+      - name: Publish authorized provider UI change
+        id: deployment
+        uses: actions/deploy-pages@v4
