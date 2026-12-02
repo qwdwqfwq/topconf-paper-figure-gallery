@@ -13,7 +13,7 @@
 
 欢迎个人与机构提供 **资金赞助、模型 API 额度、GPU 算力或云资源**，支持画廊维护、FigureForge 开发与效果验证。也欢迎通过贡献代码、推荐论文和分享项目支持我们！
 
-**🤝 洽谈赞助 / 提供资源支持：[939123836@qq.com](mailto:939123836@qq.com)**
+**🤝 洽谈赞助 / 提供资源支持：[939123836@qq.com](mailto:939123836@qq.com) · [x52044893@gmail.com](mailto:x52044893@gmail.com)**
 
 <img src="docs/demo.gif" alt="搜索、筛选和大图预览演示" width="920">
 
