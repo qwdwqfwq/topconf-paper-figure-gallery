@@ -61,9 +61,10 @@ export function requestDirectAnalysis({url,init,fetchImpl,storage,slot,id,now=Da
   if(init.signal?.aborted)abort();else init.signal?.addEventListener('abort',abort,{once:true});
   let upstream;
   try{
-   // Preserve the original non-streaming request: the provider's streamed path
-   // can stall while the same visual request completes normally without it.
-   upstream=await fetchImpl(url,{...init,signal:controller.signal});
+   // This direct path is exclusive to Infistar reference analysis. Keep the
+   // caller's request identity and parameters intact; request SSE on the wire.
+   const body=JSON.stringify({...JSON.parse(init.body),stream:true});
+   upstream=await fetchImpl(url,{...init,body,signal:controller.signal});
    const text=await collectAnalysisStream(upstream);
    const record={...task,state:'complete',status:upstream.status,headers:{'Content-Type':'application/json'},text};
    for(const name of ['x-request-id','request-id','x-oneapi-request-id']){const value=upstream.headers.get(name);if(value)record.headers[name]=value;}
