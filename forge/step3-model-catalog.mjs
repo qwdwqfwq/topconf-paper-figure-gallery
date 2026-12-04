@@ -35,7 +35,13 @@ export function createStep3ModelCatalog({select,analysisSelect,status,readConfig
   const recommendationObserver=Observer?new Observer(updateRecommendationLabels):null;
   recommendationObserver?.observe(select,{childList:true});
   const selectableImage=(m,c)=>c.provider==='nonelinear'||(c.provider==='infistar'?!/^gpt-image-2\.6(?:-|$)/i.test(m):supportsStep3ReferenceImage(c,m));
-  const filter=(list,c,analysis=false)=>unique(list.filter(m=>analysis?(Object.hasOwn(officialVisual,m)?officialVisual[m]:isVisualModel(m,c.vision||[])):modelKind(m,c)===(c.mode==='svg'?'chat':'image')&&(c.mode!=='image'||selectableImage(m,c))));
+  const filter=(list,c,analysis=false)=>{
+    const models=unique(list.filter(m=>analysis?(Object.hasOwn(officialVisual,m)?officialVisual[m]:isVisualModel(m,c.vision||[])):modelKind(m,c)===(c.mode==='svg'?'chat':'image')&&(c.mode!=='image'||selectableImage(m,c))));
+    if(analysis||!conciseImage(c))return models;
+    // Put Banana first in the image catalog without changing the saved selection.
+    const banana=m=>/^gemini-nano-banana(?:-|$)/i.test(m);
+    return [...models.filter(banana),...models.filter(m=>!banana(m))];
+  };
   const permissionNote=()=>text('目录不代表当前 Key 的调用权限。','The catalog does not confirm this key’s inference access.');
   const bundledLabel=()=>text(`内置目录（${nonelinearCatalog.updated}，非实时）`,`Bundled catalog (${nonelinearCatalog.updated}, not live)`);
   function initial(c){

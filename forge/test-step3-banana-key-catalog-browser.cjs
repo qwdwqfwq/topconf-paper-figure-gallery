@@ -38,9 +38,9 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
      : {data:[{id:banana},{id:'gpt-chat-fixture'},{id:'claude-chat-fixture'}]};
     return new Response(JSON.stringify(data),{headers:{'Content-Type':'application/json'}});
    };
-   const catalog=createStep3ModelCatalog({select:document.querySelector('#model'),analysisSelect:document.querySelector('#analysis'),status:document.querySelector('#status'),readConfig:()=>config,readSaved:()=>'',
+   const catalog=createStep3ModelCatalog({select:document.querySelector('#model'),analysisSelect:document.querySelector('#analysis'),status:document.querySelector('#status'),readConfig:()=>config,readSaved:()=>config.mode==='image'?'Qwen-Image':'',
     kindOf:id=>/image/i.test(id)?'image':'chat',isVisualModel:id=>/chat-fixture/.test(id),fetchImpl,storage:{getItem:key=>storage.get(key)||null,setItem:(key,value)=>storage.set(key,value)},language:()=>lang,transportOptions:{retries:0},autoRefreshMs:0});
-   const snapshot=()=>({options:[...document.querySelector('#model').options].map(option=>({value:option.value,label:option.textContent})),accepted:catalog.isImageModel(banana)});
+   const snapshot=()=>({selected:document.querySelector('#model').value,options:[...document.querySelector('#model').options].map(option=>({value:option.value,label:option.textContent})),accepted:catalog.isImageModel(banana)});
    await catalog.refresh();const image=snapshot();
    lang='en';document.dispatchEvent(new Event('langchange'));await new Promise(resolve=>setTimeout(resolve,0));const translated=snapshot();
    config={...config,mode:'svg'};await catalog.refresh();const svg=snapshot();
@@ -54,6 +54,8 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
   for(const name of ['image','translated','cached','infistar']){
    assert.deepEqual(result[name].options.find(option=>option.value===banana),{value:banana,label:banana+'（推荐）'},name);
    assert.equal(result[name].accepted,true,name+' generation validation');
+   assert.equal(result[name].options[0].value,banana,name+' Banana is first');
+   assert.equal(result[name].selected,'Qwen-Image',name+' saved selection is preserved');
   }
   assert.deepEqual(result.svg.options.map(option=>option.value).sort(),['claude-chat-fixture','gpt-chat-fixture']);
   assert.equal(result.authoritative.options.some(option=>option.value===banana),false,'explicit public modality retains priority');
@@ -77,6 +79,7 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
   await app.locator('#modeTabs [data-mode="image"]').click();
   await app.locator('#key').fill('fixture-key-only');
   await app.waitForFunction(()=>[...document.querySelector('#model').options].some(option=>option.value==='gemini-nano-banana-2.1'&&option.textContent==='gemini-nano-banana-2.1（推荐）'));
+  assert.equal(await app.locator('#model option').first().getAttribute('value'),banana,'full page Banana is first');
   await app.locator('#model').selectOption(banana);assert.equal(await app.locator('#model').inputValue(),banana);
   await app.locator('#modeTabs [data-mode="svg"]').click();
   await app.waitForFunction(()=>document.querySelector('#step3CatalogStatus').textContent.includes('已合并当前 Key'));
@@ -84,6 +87,6 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
   assert.ok(!chatOptions.includes(banana));
   assert.ok(chatOptions.includes('gpt-chat-fixture')&&chatOptions.includes('claude-chat-fixture'));
   assert.deepEqual(errors,[]);
-  console.log('PASS Step 3 name-only banana: image classification, recommendation, raw model ID, SVG exclusion, language rerender, offline key cache, official metadata priority, Infistar and custom isolation; no inference calls');
+  console.log('PASS Step 3 name-only banana: image classification, Banana first, saved selection, recommendation, raw model ID, SVG exclusion, language rerender, offline key cache, official metadata priority, Infistar and custom isolation; no inference calls');
  }finally{if(browser)await browser.close();if(server)await new Promise(resolve=>server.close(resolve));}
 })().catch(error=>{console.error(error);process.exitCode=1;});
