@@ -1,0 +1,69 @@
+name: Publish isolated server retrieval
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record existing freeze outcome without changing protection
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Verify the explicitly authorized source scope
+        run: |
+          git diff --exit-code HEAD^ HEAD -- 'forge/**' ':(exclude)forge/index.html' ':(exclude)forge/server-retrieval-client.mjs' ':(exclude)forge/test-server-retrieval-browser.cjs' .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml
+          node --test server-retrieval/api.test.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: step3-banana-order-proof
+          run-id: 47339728745
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Construct publication and verify all 3751 other files byte-identical
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-server-retrieval-release.mjs "$RUNNER_TEMP/published-proof/step3-banana-order-proof.json" --prepare-pages
+      - name: Verify retrieval integration in the actual publication
+        env:
+          REVISION_PLAYWRIGHT: ${{ runner.temp }}/retrieval-browser/node_modules/playwright
+          REVISION_BUNDLED_BROWSER: '1'
+          RETRIEVAL_TEST_ROOT: /tmp/server-retrieval-pages
+        run: |
+          npm install --prefix "$RUNNER_TEMP/retrieval-browser" --no-package-lock playwright@1.58.2
+          "$RUNNER_TEMP/retrieval-browser/node_modules/.bin/playwright" install --with-deps chromium
+          node forge/test-server-retrieval-browser.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: server-retrieval-proof
+          path: /tmp/server-retrieval-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/server-retrieval-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck unchanged published base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-server-retrieval-release.mjs "$RUNNER_TEMP/published-proof/step3-banana-order-proof.json" --check-published-base
+      - name: Publish only authorized retrieval integration
+        id: deployment
+        uses: actions/deploy-pages@v4

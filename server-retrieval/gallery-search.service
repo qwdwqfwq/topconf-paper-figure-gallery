@@ -1,0 +1,27 @@
+[Unit]
+Description=Gallery isolated CPU retrieval API
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/opt/gallery-search
+EnvironmentFile=/opt/gallery-search/service.env
+Environment=OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+ExecStart=/usr/local/bin/node /opt/gallery-search/server.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+CPUQuota=100%
+MemoryHigh=500M
+MemoryMax=650M
+TasksMax=48
+Nice=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

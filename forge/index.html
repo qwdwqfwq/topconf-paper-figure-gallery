@@ -751,12 +751,10 @@
 <script type="module">
 import {createParserModelCatalog} from './parser-model-catalog.mjs?v=20261114';
 import {createStep3ModelCatalog} from './step3-model-catalog.mjs?v=20261114';
-import {createRetrievalBoot,createSemanticWorker} from './retrieval-boot.mjs';
-import {loadKeywordIndex, loadEmbedding} from './retrieval-domestic.mjs';
+import {RetrievalClient} from './server-retrieval-client.mjs';
 import {readBitmapSource} from './nonelinear-source.mjs';
 import {fetchReconstructionStream,usesReconstructionStream,reconstructionStreamRetryDelay,waitForReconstructionStreamRetry} from './infistar-reconstruction-stream.mjs?v=20261119-recovery';
 import {fetchReconstructionResponses,usesReconstructionResponses} from './infistar-reconstruction-responses.mjs?v=20261117-sol-chat';
-import {prepareQuery,buildIndex,rank} from './retrieval.mjs';
 import {requestChat, pdfResponseJSON, pdfRepairBody} from './chat-api.mjs?v=20261021-unlimited';
 import {usesInfistarGemini, geminiImageRequest, geminiImageResult, compatibleImageRequest, requestImageWithRecovery, imageFailureKind, fetchBufferedWithTimeout} from './image-api.mjs?v=20261026-nonelinear-resolution';
 import {requestStep3ImageStream} from './step3-image-stream.mjs?v=20261115-endpoints';
@@ -845,7 +843,6 @@ $('#refsUpload').onchange=async e=>{
     updateCount(); renderRefsStrip();
   }
 };
-let semanticWorker = null;
 let MAN = null;
 
 /* Step-1 helper: the “no PDF yet” line is shown in red/bold, other notes stay quiet. */
@@ -916,144 +913,70 @@ async function loadManifest(){
     finally{clearTimeout(timer);}
   })();
 }
-const BOOT_TIMEOUT = 300000;
+const retrievalClient=new RetrievalClient({base:'https://topconf-paper-figure-gallery.cn/api/retrieval/v1'});
 let bootError=null;
 let bootStatus={phase:'core-loading'};
 let bootClock=null;
 let bootStarted=Date.now();
-let bootProgress='';
+let bootPromise=null;
 const bootWords=(zh,en)=>GAL_I18N.lang==='en'?en:zh;
 function renderBootStatus(){
-  const s=bootStatus, busy=s.phase.endsWith('loading');
-  $('#bootBanner').hidden=s.phase==='ready';
+  const busy=bootStatus.phase==='core-loading';
+  $('#bootBanner').hidden=bootStatus.phase==='ready';
   $('#bootSpin').hidden=!busy;
-  $('#bootRetry').hidden=busy||s.phase==='ready';
+  $('#bootRetry').hidden=busy||bootStatus.phase==='ready';
   $('#bootRetry').textContent=bootWords('重试检索初始化','Retry retrieval');
-  const elapsed=Math.floor((Date.now()-bootStarted)/1000);
-  let text=s.phase==='core-loading'?bootWords('正在加载基础检索索引（国内优先，自动切源，最长 30 秒）','Loading keyword index (domestic first, automatic fallback, up to 30 seconds)'):
-    s.phase==='semantic-loading'?bootWords('关键词检索已可用，语义模型正在后台加载（最长 5 分钟）','Keyword search is ready. Semantic search is loading in the background (up to 5 minutes)'):
-    s.phase==='core-error'?bootWords('基础检索索引加载失败，请检查网络后点击重试','Keyword index failed to load. Check your connection and retry'):
-    bootWords('关键词检索可用，语义检索暂不可用，可点击重试；生成、重建及导出可正常使用','Keyword search is available. Semantic search is unavailable; retry when ready. Generation, reconstruction and export remain available');
-  if(busy)text+=' · '+elapsed+'s'+(bootProgress?' · '+bootProgress:'');
-  if(s.error)text+=' · '+s.error.message;
+  let text=busy?bootWords('正在连接检索服务，无需下载模型','Connecting to search; no model download needed'):bootWords('检索服务连接失败，请检查网络后重试','Search connection failed. Check your connection and retry');
+  if(busy)text+=' · '+Math.floor((Date.now()-bootStarted)/1000)+'s';
+  if(bootStatus.error)text+=' · '+bootStatus.error.message;
   $('#bootText').textContent=text;
 }
 function onBootState(s){
-  if(s.phase!==bootStatus.phase){bootStarted=Date.now();bootProgress='';}
+  if(s.phase!==bootStatus.phase)bootStarted=Date.now();
   bootStatus=s;bootError=s.phase==='core-error'?s.error:null;
   clearInterval(bootClock);bootClock=null;
-  if(s.phase.endsWith('loading'))bootClock=setInterval(renderBootStatus,1000);
+  if(s.phase==='core-loading')bootClock=setInterval(renderBootStatus,1000);
   renderBootStatus();
 }
-const retrievalBoot=createRetrievalBoot({
-  timeoutMs:BOOT_TIMEOUT,onState:onBootState,
-  loadCore:async signal=>{
-    const loaded=await loadKeywordIndex({signal,onProgress:progress=>{
-      if(progress.status==='cache-check')bootProgress=bootWords('检查本地索引缓存','Checking local index cache');
-      else if(progress.status==='cache')bootProgress=bootWords('已恢复本地索引缓存','Restored local index cache');
-      else if(progress.status==='build')bootProgress=bootWords('下载已校验，正在后台构建索引','Verified; building index in background');
-      else bootProgress=(progress.source==='国内'?bootWords('国内线路','Domestic route'):bootWords('备用线路','Fallback route'))+' · '+(progress.file||'').split('/').pop()+(progress.total?' '+Math.round(progress.loaded/progress.total*100)+'%':'');
-      renderBootStatus();
-    }});
-    if(signal.aborted)throw signal.reason;
-    data=loaded.data;retrievalIndex=loaded.index;
-  },
-  loadSemantic:async signal=>{
-    const client=createSemanticWorker(new URL('./retrieval-domestic-worker.mjs',import.meta.url),signal,progress=>{
-      if(progress.status==='progress'&&progress.total)bootProgress=(progress.source==='国内'?bootWords('国内线路 · ','Domestic route · '):progress.source?bootWords('备用线路 · ','Fallback route · '):'')+(progress.file||'model').split('/').pop()+' '+Math.round(progress.loaded/progress.total*100)+'%';
-      else if(progress.status==='cache')bootProgress=bootWords('使用已缓存语义资源','Using cached semantic resources');
-      else if(progress.status==='source')bootProgress=(progress.source==='国内'?bootWords('国内线路 · ','Domestic route · '):bootWords('备用线路 · ','Fallback route · '))+(progress.file||'model').split('/').pop();
-      else if(progress.status==='initialize')bootProgress=bootWords('下载完成，正在初始化计算引擎','Downloaded; initializing inference engine');
-      renderBootStatus();
-    });
-    semanticWorker=client;
+async function boot(){
+  if(bootStatus.phase==='ready')return;
+  if(bootPromise)return bootPromise;
+  onBootState({phase:'core-loading'});
+  bootPromise=(async()=>{
     try{
-      const binary=name=>loadEmbedding(name,data.N,{signal});
-      const [IE,TE]=await Promise.all([binary('image_emb.bin'),binary('text_emb.bin'),client.ready]);
-      if(signal.aborted)throw signal.reason;
-      data.IE=IE;data.TE=TE;
-    }catch(e){client.dispose(e);throw e;}
-  }
-});
-async function boot(){await retrievalBoot.start();}
-$('#bootRetry').onclick=()=>retrievalBoot.retry();
+      const catalog=await retrievalClient.load();
+      data={figs:catalog.figs,ids:catalog.ids,N:catalog.N};
+      onBootState({phase:'ready'});
+    }catch(error){onBootState({phase:'core-error',error});}
+    finally{bootPromise=null;}
+  })();
+  return bootPromise;
+}
+$('#bootRetry').onclick=()=>boot();
 window.addEventListener('langchange',renderBootStatus);
-async function queryVec(q){return semanticWorker.embed(q);}
 
-/* ---------------- tokenize + BM25 ---------------- */
-function tokenize(s){
-  const toks = [];
-  (s.toLowerCase().match(/[a-z0-9][a-z0-9\-\.]+/g)||[]).forEach(w=>toks.push(w));
-  const cjk = s.replace(/[^一-鿿]/g,'');
-  for(let i=0;i<cjk.length-1;i++) toks.push(cjk.slice(i,i+2));
-  return toks;
-}
-function bm25Score(qt, docTokens, idf, k1, b, avgdl){
-  const tf = {}; docTokens.forEach(t=>tf[t]=(tf[t]||0)+1);
-  let s = 0, dl = docTokens.length;
-  for(const t of qt){
-    if(!(t in idf) || !tf[t]) continue;
-    s += idf[t] * (tf[t]*(k1+1)) / (tf[t] + k1*(1-b+b*dl/avgdl));
-  }
-  return s;
-}
-
-/* ---------------- search ---------------- */
-function dot(row, v, D=512){
-  let s=0; const base = row*D;
-  for(let j=0;j<D;j++) s += data.IE[base+j]*v[j];
-  return s;
-}
-function dotT(row, v, D=512){
-  let s=0; const base = row*D;
-  for(let j=0;j<D;j++) s += data.TE[base+j]*v[j];
-  return s;
-}
-function matchTier(f, t){
-  if(t==='best') return f.award==='best' || f.award==='honorable';
-  if(t==='oral') return f.tier==='oral' || f.award;
-  if(t==='spotlight') return f.tier==='spotlight' || f.tier==='oral' || f.award;
-  return true;
-}
-let retrievalIndex;
-let retrievalLastQuery = '';
-let retrievalLastVector;
+/* ---------------- search (Tencent CPU CLIP, no browser model) ---------------- */
+let searchRequest=null;
 async function search(){
   await boot();
-  if(bootError || !data || !data.bm) throw new Error('检索索引尚未就绪，请稍后重试。');
-  const q = $('#paper').value.trim();
-  const pv=$('#venue').value, yr=$('#year').value, tv=$('#tier').value, pt=$('#pattern').value;
-  const candidates = data.figs.map((f,i)=>i).filter(i=>{
-    const f=data.figs[i];
-    return (pv==='all'||f.venue===pv) && (yr==='all'||f.year==+yr) &&
-      (tv==='all'||matchTier(f,tv)) && (pt==='all'||f.pattern===pt);
-  });
-  let scored=[];
-  if(q){
-    retrievalIndex ||= buildIndex(data);
-    const prepared=prepareQuery(q,retrievalIndex.idf);
-    const modelQuery=prepared.clipText;
-    const images=new Float32Array(data.N), texts=new Float32Array(data.N);
-    if(retrievalBoot.state.phase==='ready'){
-      try{
-        if(retrievalLastQuery!==modelQuery || !retrievalLastVector){
-          retrievalLastVector=await queryVec(modelQuery);retrievalLastQuery=modelQuery;
-        }
-        for(const i of candidates){images[i]=dot(i,retrievalLastVector);texts[i]=dotT(i,retrievalLastVector);}
-      }catch(e){
-        retrievalLastQuery='';retrievalLastVector=null;
-        semanticWorker.dispose(e);retrievalBoot.semanticFailed(e);
-      }
-    }
-    scored=rank(retrievalIndex,prepared,candidates,images,texts);
-  }else{
-    scored=candidates.map(i=>({i})).sort((a,b)=>{
-      const fa=data.figs[a.i], fb=data.figs[b.i];
-      return (VENUE_RANK[fa.venue]??9)-(VENUE_RANK[fb.venue]??9)||fa.year-fb.year||String(fa.id).localeCompare(String(fb.id));
+  if(bootError)throw bootError;
+  searchRequest?.abort();
+  const request=new AbortController();searchRequest=request;
+  const q=$('#paper').value.trim();
+  const filters={venue:$('#venue').value,year:$('#year').value,tier:$('#tier').value,pattern:$('#pattern').value};
+  try{
+    const response=await retrievalClient.search({query:q,filters,signal:request.signal});
+    if(request.signal.aborted||searchRequest!==request)return;
+    if(response.version!==retrievalClient.catalog.version)throw new Error(bootWords('画廊索引已更新，请刷新页面。','Gallery index changed. Please refresh.'));
+    const next=response.items.map(x=>{
+      const f=data.figs[x.i];
+      if(!f||f.id!==x.id)throw new Error(bootWords('检索结果版本不匹配，请刷新页面。','Search result version mismatch. Please refresh.'));
+      return {...f,matchScore:q?x.score:null,matchReason:x.reason||''};
     });
-  }
-  results=scored.map(x=>({...data.figs[x.i],matchScore:q?x.score:null,matchReason:x.reason||''}));
-  renderGrid(results);
+    similarRequest?.abort();
+    renderGrid(next);
+  }catch(error){if(!request.signal.aborted)throw error;}
+  finally{if(searchRequest===request)searchRequest=null;}
 }
 
 
@@ -1207,45 +1130,35 @@ function updateForgeLightbox(){
   renderSimilarFigures(f);
 }
 
-/* Similar figures use the image embedding that already ships with the gallery
-   (one unit-normalised row per figure), so a dot product is the cosine
-   similarity. Results are restricted to what is already on screen, so picking a
-   similar card can never navigate outside the current search. */
+/* Similar figures are computed on Tencent, restricted to this search. */
 const SIMILAR_COUNT = 6;
-function similarFigures(f, count){
-  if(!data.IE || !data.ids.length) return [];
-  const row = data.ids.indexOf(f.id);
-  if(row < 0) return [];
-  const D = 512, base = row * D, out = [];
-  for(let i=0;i<data.ids.length;i++){
-    if(i === row) continue;
-    let s = 0; const b = i * D;
-    for(let j=0;j<D;j++) s += data.IE[base+j] * data.IE[b+j];
-    out.push({id:data.ids[i], score:s});
-  }
-  out.sort((a,b)=>b.score-a.score);
-  const allowed = new Set(results.map(r=>r.id));
-  return out.filter(x=>allowed.has(x.id)).slice(0, count || SIMILAR_COUNT)
-            .map(x=>data.figs.find(g=>g.id===x.id)).filter(Boolean);
-}
-
-function renderSimilarFigures(f){
-  const box = $('#forgeLbSimilar');
-  if(!box) return;
-  const list = similarFigures(f);
-  if(!list.length){ box.hidden = true; box.innerHTML = ''; return; }
-  box.hidden = false;
-  box.innerHTML = `<span class="sim-label">${tt('lb.similar')}</span>` + list.map(function(g){
-    return `<button type="button" class="sim-item" data-id="${g.id}" title="${esc(g.title)}">`+
-           `<img src="../${esc(g.image)}" alt="" loading="lazy"><span class="sim-meta">${esc(g.venue.toUpperCase())} ${g.year}</span></button>`;
-  }).join('');
+let similarRequest=null;
+async function renderSimilarFigures(f){
+  similarRequest?.abort();
+  const request=new AbortController();similarRequest=request;
+  const box=$('#forgeLbSimilar');
+  if(!box)return;
+  box.hidden=true;box.innerHTML='';
+  try{
+    const response=await retrievalClient.similar({id:f.id,allowedIds:results.map(r=>r.id),limit:SIMILAR_COUNT,signal:request.signal});
+    if(request.signal.aborted||similarRequest!==request||forgeLb.hidden||results[forgeLbIndex]?.id!==f.id)return;
+    const allowed=new Set(results.map(r=>r.id));
+    const list=response.items.map(x=>data.figs[x.i]).filter(g=>g&&allowed.has(g.id)&&g.id!==f.id);
+    if(!list.length)return;
+    box.hidden=false;
+    box.innerHTML='<span class="sim-label">'+tt('lb.similar')+'</span>'+list.map(function(g){
+      return '<button type="button" class="sim-item" data-id="'+esc(g.id)+'" title="'+esc(g.title)+'">'+
+             '<img src="../'+esc(g.image)+'" alt="" loading="lazy"><span class="sim-meta">'+esc(g.venue.toUpperCase())+' '+g.year+'</span></button>';
+    }).join('');
+  }catch(error){if(similarRequest===request){box.hidden=true;box.innerHTML='';}}
+  finally{if(similarRequest===request)similarRequest=null;}
 }
 function openForgeLightbox(id){
   const i = results.findIndex(f=>f.id===id); if(i<0) return;
   forgeLbIndex=i; updateForgeLightbox(); forgeLb.hidden=false; document.body.style.overflow='hidden';
   $('#forgeLbClose').focus({preventScroll:true});
 }
-function closeForgeLightbox(){ forgeLb.hidden=true; document.body.style.overflow=''; }
+function closeForgeLightbox(){ similarRequest?.abort(); forgeLb.hidden=true; document.body.style.overflow=''; }
 function stepForgeLightbox(delta){
   const next=forgeLbIndex+delta; if(next<0 || next>=results.length) return;
   forgeLbIndex=next; forgeLbDialog.classList.remove('swap-next','swap-prev'); void forgeLbDialog.offsetWidth;
