@@ -2,10 +2,10 @@
 (()=>{
   'use strict';
   try{
-    if(location.hostname!=='qwdwqfwq.github.io')return;
+    const paths=location.hostname==='topconf-paper-figure-gallery.cn'?['/','/forge/']:location.hostname==='qwdwqfwq.github.io'?['/topconf-paper-figure-gallery/','/topconf-paper-figure-gallery/forge/']:[];
     const endpoint='https://gallery-analytics.lixiao-gallery.workers.dev/collect';
     const path=location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
-    if(!['/topconf-paper-figure-gallery/','/topconf-paper-figure-gallery/forge/'].includes(path))return;
+    if(!paths.includes(path))return;
     const uuid=()=>crypto.randomUUID();
     let visitor;try{visitor=localStorage.getItem('gallery_anonymous_visitor_v1');if(!/^[a-f0-9-]{36}$/.test(visitor||'')){visitor=uuid();localStorage.setItem('gallery_anonymous_visitor_v1',visitor);}}catch{visitor=uuid();}
     function send(kind,mode=''){

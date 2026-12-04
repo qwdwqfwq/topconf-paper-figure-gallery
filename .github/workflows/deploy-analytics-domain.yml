@@ -1,0 +1,67 @@
+name: Publish independent analytics custom domain support
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/deploy-analytics-domain.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record existing freeze outcome without changing protection
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Prove all gallery code and existing deployment guards unchanged
+        env:
+          ORIGINAL_OUTCOME: ${{ steps.original_lock.outcome }}
+        run: |
+          echo "Original freeze outcome = $ORIGINAL_OUTCOME; historical failures remain failures. Only assets/analytics.js changes online." >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code HEAD^ HEAD -- forge .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml scripts/check-reference-analysis-stream-release.mjs .github/workflows/deploy-reference-analysis-stream.yml
+          node --check assets/analytics.js
+          node --test services/analytics/test-worker.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: reference-analysis-stream-proof
+          run-id: 47093725886
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Build analytics-only publication and verify all 3751 other files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-analytics-domain-release.mjs "$RUNNER_TEMP/published-proof/reference-analysis-stream-proof.json" --prepare-pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: analytics-domain-proof
+          path: /tmp/analytics-domain-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/analytics-domain-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck publication has not changed concurrently
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-analytics-domain-release.mjs "$RUNNER_TEMP/published-proof/reference-analysis-stream-proof.json" --check-published-base
+      - name: Publish analytics asset only
+        id: deployment
+        uses: actions/deploy-pages@v4

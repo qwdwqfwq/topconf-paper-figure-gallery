@@ -1,0 +1,10 @@
+{
+  "name": "gallery-analytics",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "account_id": "03d0e7f5e2659b917b65c66eaa5c0e7b",
+  "workers_dev": true,
+  "observability": {"enabled": false},
+  "vars": {"SITE_ORIGIN": "https://qwdwqfwq.github.io", "SITE_ORIGINS": "https://qwdwqfwq.github.io,https://topconf-paper-figure-gallery.cn"},
+  "d1_databases": [{"binding": "DB", "database_name": "gallery-analytics", "database_id": "063a96fd-ab68-4959-9849-490eaef20cf1"}]
+}
