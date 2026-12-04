@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily gallery analytics database backup
+[Timer]
+OnCalendar=*-*-* 03:20:00 UTC
+Persistent=true
+RandomizedDelaySec=300
+[Install]
+WantedBy=timers.target

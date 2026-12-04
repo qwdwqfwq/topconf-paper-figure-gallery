@@ -3,7 +3,7 @@
   'use strict';
   try{
     const paths=location.hostname==='topconf-paper-figure-gallery.cn'?['/','/forge/']:location.hostname==='qwdwqfwq.github.io'?['/topconf-paper-figure-gallery/','/topconf-paper-figure-gallery/forge/']:[];
-    const endpoint='https://gallery-analytics.lixiao-gallery.workers.dev/collect';
+    const endpoint='https://analysis.topconf-paper-figure-gallery.cn/stats/collect';
     const path=location.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/');
     if(!paths.includes(path))return;
     const uuid=()=>crypto.randomUUID();

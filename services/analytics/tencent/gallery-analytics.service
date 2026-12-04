@@ -1,0 +1,26 @@
+[Unit]
+Description=Gallery independent Tencent analytics
+After=network.target
+
+[Service]
+User=gallery-analytics
+Group=gallery-analytics
+WorkingDirectory=/opt/gallery-analytics/current
+ExecStart=/usr/local/bin/node --experimental-sqlite services/analytics/tencent/server.mjs
+Environment=ANALYTICS_SECRETS=/var/lib/gallery-analytics/secrets.json
+Environment=ANALYTICS_DATABASE=/var/lib/gallery-analytics/events.sqlite
+Environment=ANALYTICS_GEO_DIR=/var/lib/gallery-analytics/geo
+Environment=PORT=8091
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/gallery-analytics
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0077
+MemoryMax=384M
+
+[Install]
+WantedBy=multi-user.target

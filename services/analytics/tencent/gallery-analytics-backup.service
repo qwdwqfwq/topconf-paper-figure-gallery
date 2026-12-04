@@ -1,0 +1,12 @@
+[Unit]
+Description=Back up gallery analytics database
+[Service]
+Type=oneshot
+User=gallery-analytics
+Group=gallery-analytics
+ExecStart=/usr/bin/python3 /opt/gallery-analytics/current/services/analytics/tencent/backup.py
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/gallery-analytics
