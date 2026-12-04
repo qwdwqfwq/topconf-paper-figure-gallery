@@ -8,6 +8,7 @@ import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const sourceBase='8764589a44ab9b2335d90c9997cd82d46654281a';
+const orderingCommit='7ed85d68f3a12f54430c8f38a9cd9cef7b1455cd';
 const baseCommit='62f5f4c3bee06ce54e9b9b59209aaec3deb35a5c';
 const baseRun=47335160503;
 const baseTree='030ad1ec1162296e0bae425c940e707607609447';
@@ -17,13 +18,14 @@ const gitBytes=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:128*1024*1
 const git=(...args)=>gitBytes(...args).toString().trim();
 const blobId=bytes=>createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');
 const working=process.argv.includes('--working');
-assert.equal(git('rev-parse',working?'HEAD':'HEAD^'),sourceBase);
-if(!working){assert.equal(git('show','-s','--format=%P','HEAD'),sourceBase);assert.equal(git('status','--porcelain','--untracked-files=all'),'');}
+assert.equal(git('rev-parse',working?'HEAD':'HEAD^'),orderingCommit);
+assert.equal(git('show','-s','--format=%P',orderingCommit),sourceBase);
+if(!working){assert.equal(git('show','-s','--format=%P','HEAD'),orderingCommit);assert.equal(git('status','--porcelain','--untracked-files=all'),'');}
 const changed=git('diff','--name-only','--no-renames',sourceBase,...(working?[]:['HEAD'])).split('\n').filter(Boolean);
 if(working)changed.push(...git('ls-files','--others','--exclude-standard').split('\n').filter(Boolean));
 assert.deepEqual(changed.sort(),allowed);
 const proofBytes=readFileSync(process.argv[2]);
-assert.equal(createHash('sha256').update(proofBytes).digest('hex'),'fcf039908682d3e76ab41103824b94570f45f8a5d63150b521e846a77dc348a5');
+assert.equal(createHash('sha256').update(proofBytes).digest('hex'),'2056743d63daff6f31aa92a555fea9297a79cb262b768750b86fd3a375c5fa15');
 const previous=JSON.parse(proofBytes);
 assert.equal(previous.artifactTree,baseTree);assert.equal(previous.entries.length,3752);
 assert.equal(previous.allOtherPublishedBytesIdentical,true);
