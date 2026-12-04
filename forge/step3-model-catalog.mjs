@@ -18,7 +18,7 @@ export function createStep3ModelCatalog({select,analysisSelect,status,readConfig
   const identity=c=>JSON.stringify([c.provider,c.base,c.proto,c.key]); // Never persisted.
   const current=(id,version,mode)=>version===revision&&identity(readConfig())===id&&readConfig().mode===mode;
   const unique=list=>[...new Set(list)];
-  const modelKind=(m,c,kinds=officialKinds)=>Object.hasOwn(kinds,m)?kinds[m]:c.provider==='infistar'&&isOfficialGeminiImageModel(m)?'image':kindOf(m);
+  const modelKind=(m,c,kinds=officialKinds)=>Object.hasOwn(kinds,m)?kinds[m]:['infistar','nonelinear'].includes(c.provider)&&isOfficialGeminiImageModel(m)?'image':kindOf(m);
   const conciseImage=c=>['infistar','nonelinear'].includes(c.provider)&&c.mode==='image';
   function updateRecommendationLabels(){
     if(!conciseImage(readConfig()))return;
