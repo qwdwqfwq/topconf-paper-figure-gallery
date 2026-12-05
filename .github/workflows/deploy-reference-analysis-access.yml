@@ -44,7 +44,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-proof
       - name: Verify reference analysis access recovery, one paid submission and isolated publication
-        run: node --test scripts/test-reference-analysis-access-release.mjs forge/test-step3-analysis-job.mjs forge/test-step3-analysis-request.mjs reference-analysis-backend/access/test-worker.mjs
+        run: node --test scripts/test-reference-analysis-access-release.mjs forge/test-step3-analysis-job.mjs forge/test-step3-analysis-request.mjs services/reference-analysis-backend/access/test-worker.mjs
       - name: Install browser test runtime
         run: |
           npm install --prefix "$RUNNER_TEMP/browser-test" playwright@1.58.2

@@ -30,7 +30,7 @@ jobs:
       - name: Verify the explicitly authorized source scope
         run: |
           git diff --exit-code HEAD^ HEAD -- 'forge/**' ':(exclude)forge/index.html' ':(exclude)forge/server-retrieval-client.mjs' ':(exclude)forge/test-server-retrieval-browser.cjs' .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml
-          node --test server-retrieval/api.test.mjs
+          node --test services/server-retrieval/api.test.mjs
       - uses: actions/download-artifact@v4
         with:
           name: step3-banana-order-proof

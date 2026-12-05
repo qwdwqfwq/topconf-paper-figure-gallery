@@ -16,8 +16,8 @@ other providers, the gallery frontend and Step 4 exports are unchanged.
 Run from the repository root:
 
 ```sh
-node nonelinear-relay/test-worker.mjs
-node nonelinear-relay/test-references.mjs
+node services/nonelinear-relay/test-worker.mjs
+node services/nonelinear-relay/test-references.mjs
 node scripts/check-forge-workflow-lock.mjs
 ```
 

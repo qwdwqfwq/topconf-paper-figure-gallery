@@ -39,7 +39,7 @@
 
 ## 验证与运维
 
-本地运行 `node --test server-retrieval/api.test.mjs`。腾讯云上运行 `node /opt/gallery-search/verify-live.mjs` 会调用真实 CLIP，包含短时突发压测，应在低峰进行；故障恢复脚本会主动重启且终止本服务的 CLIP 子进程，不能当作普通健康检查反复执行。
+本地运行 `node --test services/server-retrieval/api.test.mjs`。腾讯云上运行 `node /opt/gallery-search/verify-live.mjs` 会调用真实 CLIP，包含短时突发压测，应在低峰进行；故障恢复脚本会主动重启且终止本服务的 CLIP 子进程，不能当作普通健康检查反复执行。
 
 服务器健康检查：`curl -fsS http://127.0.0.1:8092/api/retrieval/v1/health`。
 

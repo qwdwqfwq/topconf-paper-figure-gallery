@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {createRevisionImageJobClient} from './revision-image-job.mjs';
 import {createRevisionTaskStore,revisionTaskInput} from './revision-task-store.mjs';
-import {usesBrowserImageTransport} from '../revision-image-jobs/browser-image-fetch.mjs';
+import {usesBrowserImageTransport} from '../services/revision-image-jobs/browser-image-fetch.mjs';
 import {REVISION_CHUNK,revisionDigest} from './revision-upload.mjs';
 import {revisionCredential,bindRevisionCredential} from './revision-credentials.mjs';
 

@@ -60,7 +60,7 @@ try {
   assert.equal(redirectResponse.headers.get('Location'), null);
   globalThis.fetch = async () => { throw new Error('private connection detail'); };
   assert.equal((await worker.fetch(request('/v1/models'))).status, 502);
-  const config = await readFile(new URL('../forge/nonelinear-config.js', import.meta.url), 'utf8');
+  const config = await readFile(new URL('../../forge/nonelinear-config.js', import.meta.url), 'utf8');
   const injected = { window: { FF_NONELINEAR_BASE: 'https://relay.example/v1' } };
   vm.runInNewContext(config, injected);
   assert.equal(injected.window.FF_NONELINEAR_BASE, 'https://relay.example/v1');

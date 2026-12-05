@@ -15,4 +15,4 @@ jobs:
         with:
           node-version: '20'
       - name: Browser and durable Worker must both start ordinary exactly once
-        run: node --test forge/test-step3-nano-banana-ordinary.mjs forge/test-step3-image-stream.mjs forge/test-step3-stream-compat.mjs forge/test-step3-nonelinear-ordinary.mjs infistar-image-relay/test-worker.mjs
+        run: node --test forge/test-step3-nano-banana-ordinary.mjs forge/test-step3-image-stream.mjs forge/test-step3-stream-compat.mjs forge/test-step3-nonelinear-ordinary.mjs services/infistar-image-relay/test-worker.mjs

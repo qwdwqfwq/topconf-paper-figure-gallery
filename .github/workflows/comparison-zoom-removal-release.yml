@@ -38,7 +38,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/comparison-zoom-removal-base
       - name: Verify ordinary transport, existing parameters and Worker job behavior
-        run: node --test forge/test-step3-nano-banana-ordinary.mjs forge/test-step3-stream-compat.mjs forge/test-step3-image-stream.mjs forge/test-step3-nonelinear-ordinary.mjs forge/test-step3-image-protocol.mjs infistar-image-relay/test-worker.mjs infistar-image-relay/test-image-result.mjs
+        run: node --test forge/test-step3-nano-banana-ordinary.mjs forge/test-step3-stream-compat.mjs forge/test-step3-image-stream.mjs forge/test-step3-nonelinear-ordinary.mjs forge/test-step3-image-protocol.mjs services/infistar-image-relay/test-worker.mjs services/infistar-image-relay/test-image-result.mjs
       - name: Verify exact button removal and all published bytes
         env:
           GH_TOKEN: ${{ github.token }}

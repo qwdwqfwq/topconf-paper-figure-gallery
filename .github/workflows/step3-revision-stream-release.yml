@@ -32,13 +32,13 @@ jobs:
       - name: Strict isolated release acceptance and artifact construction
         run: node scripts/check-step3-revision-stream-release.mjs --prepare-pages
       - name: Step 3 model capabilities, protocols and durable jobs
-        run: node --test forge/test-step3-image-capabilities.mjs forge/test-step3-image-protocol.mjs forge/test-step3-infistar-job.mjs infistar-image-relay/test-worker.mjs infistar-image-relay/test-image-result.mjs
+        run: node --test forge/test-step3-image-capabilities.mjs forge/test-step3-image-protocol.mjs forge/test-step3-infistar-job.mjs services/infistar-image-relay/test-worker.mjs services/infistar-image-relay/test-image-result.mjs
       - name: Preserve current parser catalog regression
         run: node --test forge/test-parser-model-catalog.mjs
       - name: Step 3 stream protocol regression
         run: node --test forge/test-step3-image-stream.mjs forge/test-revision-error-recovery.mjs
       - name: Independent acceptance adversarial tests
-        run: node --test scripts/test-step3-revision-stream-release.mjs forge/test-revision-routing.mjs forge/test-nonelinear-source.mjs nonelinear-relay/test-source-image.mjs
+        run: node --test scripts/test-step3-revision-stream-release.mjs forge/test-revision-routing.mjs forge/test-nonelinear-source.mjs services/nonelinear-relay/test-source-image.mjs
       - name: Preserve existing Responses transport regression
         run: node --test forge/test-infistar-reconstruction-responses.mjs forge/test-infistar-reconstruction-stream.mjs
       - name: Install isolated revision browser test runtime
@@ -105,11 +105,11 @@ jobs:
       - name: Preserve existing bitmap regression checks
         run: node --test forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs
       - name: Preserve existing SVG regression checks
-        run: node --test forge/test-svg-chat-response.mjs nonelinear-relay/test-chat-stream.mjs nonelinear-relay/test-worker.mjs nonelinear-relay/test-live-chat.mjs nonelinear-relay/test-source-image.mjs nonelinear-relay/test-references.mjs
+        run: node --test forge/test-svg-chat-response.mjs services/nonelinear-relay/test-chat-stream.mjs services/nonelinear-relay/test-worker.mjs services/nonelinear-relay/test-live-chat.mjs services/nonelinear-relay/test-source-image.mjs services/nonelinear-relay/test-references.mjs
       - name: Preserve existing retrieval regression checks
         run: node --test forge/test-retrieval-boot.mjs
       - name: Preserve existing PDF regression checks
-        run: node --test forge/test-chat-api.mjs forge/test-openai-pdf.mjs nonelinear-relay/test-worker.mjs nonelinear-relay/test-references.mjs nonelinear-relay/test-source-image.mjs nonelinear-relay/test-chat-stream.mjs forge/test-infistar-reconstruction-stream.mjs nonelinear-relay/test-live-chat.mjs
+        run: node --test forge/test-chat-api.mjs forge/test-openai-pdf.mjs services/nonelinear-relay/test-worker.mjs services/nonelinear-relay/test-references.mjs services/nonelinear-relay/test-source-image.mjs services/nonelinear-relay/test-chat-stream.mjs forge/test-infistar-reconstruction-stream.mjs services/nonelinear-relay/test-live-chat.mjs
       - name: Preserve existing editable export regression checks
         run: node forge/test-editable-export.mjs
       - name: Upload independent byte preservation proof

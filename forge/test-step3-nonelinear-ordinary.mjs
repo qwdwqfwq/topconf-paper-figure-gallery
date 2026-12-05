@@ -36,7 +36,7 @@ test('legacy uncertain records no longer block NoneLinear requests',async()=>{
 
 test('real durable worker: lost acknowledgement reports an error after one ordinary POST',async()=>{
  const {createInfistarJobClient}=await import('./step3-infistar-job.mjs');
- const {ImageJob}=await import('../infistar-image-relay/worker.mjs');
+ const {ImageJob}=await import('../services/infistar-image-relay/worker.mjs');
  const objects=new Map(),ids=new Set();let puts=0,results=0,posts=0;
  const env={ALLOWED_ORIGINS:'https://qwdwqfwq.github.io',JOB_ENCRYPTION_KEY:btoa('01234567890123456789012345678901')};
  function object(id){

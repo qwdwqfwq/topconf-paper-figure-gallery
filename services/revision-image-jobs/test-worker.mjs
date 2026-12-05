@@ -8,7 +8,7 @@ import {resultDiagnostics,exceptionDiagnostics,responseDiagnostics} from '../inf
 import {imageResponseStream,storeImage} from '../infistar-image-relay/streamed-image-result.mjs';
 import {sqliteImagePayloads} from '../infistar-image-relay/sqlite-image-payloads.mjs';
 import {payloadObject} from '../infistar-image-relay/job-payloads.mjs';
-import {REVISION_CHUNK,revisionDigest} from '../forge/revision-upload.mjs';
+import {REVISION_CHUNK,revisionDigest} from '../../forge/revision-upload.mjs';
 const origin='https://qwdwqfwq.github.io',jobId='c3c04790-cd04-47e2-bb09-546aa8fcd7fe';
 const input={url:'https://infistar.cc/v1/images/generations',body:{model:'gpt-image-2.5-sunburst',prompt:'fixture'},usedReferences:false};
 const png64='iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jXioAAAAASUVORK5CYII=';

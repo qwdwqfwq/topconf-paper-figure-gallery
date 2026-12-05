@@ -1,4 +1,4 @@
-import {REVISION_CHUNK,validUpload,revisionDigest} from '../forge/revision-upload.mjs';
+import {REVISION_CHUNK,validUpload,revisionDigest} from '../../forge/revision-upload.mjs';
 const ROW=32000,RETENTION=24*60*60*1000;
 const same=(a,b)=>a?.count===b?.count&&a?.digest===b?.digest;
 export {same as sameUpload};

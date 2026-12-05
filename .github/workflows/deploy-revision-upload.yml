@@ -55,7 +55,7 @@ jobs:
           (cd "$historical" && node scripts/check-revision-task-release.mjs "$RUNNER_TEMP/prior-proof/reference-analysis-proof.json" && node --test scripts/test-revision-task-release.mjs)
       - name: Verify private tasks and exact publication scope
         run: |
-          node --test scripts/test-revision-upload-release.mjs forge/test-revision-durable-task.mjs revision-image-jobs/test-worker.mjs
+          node --test scripts/test-revision-upload-release.mjs forge/test-revision-durable-task.mjs services/revision-image-jobs/test-worker.mjs
           node forge/test-revision-entry-durable.mjs
       - name: Preserve input size, token parameters and editable exports
         run: |

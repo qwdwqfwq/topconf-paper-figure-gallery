@@ -1,6 +1,6 @@
 // Backend-only storage/response adapter. Keep the browser's existing JSON
 // contract without constructing a second complete Base64/escaped JSON image.
-import {imageResultItem} from '../forge/step3-image-protocol.mjs';
+import {imageResultItem} from '../../forge/step3-image-protocol.mjs';
 import {publicUrl} from './image-result.mjs';
 import {imageObjectKey,payloadObject,payloadBucket} from './job-payloads.mjs';
 const MAX=32*1024*1024,PART=5*1024*1024,enc=new TextEncoder();

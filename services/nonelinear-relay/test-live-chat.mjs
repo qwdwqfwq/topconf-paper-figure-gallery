@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {waitingSSE} from './live-chat.mjs';
-import {fetchReconstructionStream} from '../forge/infistar-reconstruction-stream.mjs';
+import {fetchReconstructionStream} from '../../forge/infistar-reconstruction-stream.mjs';
 const enc=new TextEncoder();
 const headers={'Access-Control-Allow-Origin':'https://qwdwqfwq.github.io'};
 const opts={body:JSON.stringify({model:'same-model',max_tokens:128000,messages:[{role:'user',content:[{type:'image_url',image_url:{url:'data:image/jpeg;base64,UNCHANGED',detail:'original'}}]}]})};

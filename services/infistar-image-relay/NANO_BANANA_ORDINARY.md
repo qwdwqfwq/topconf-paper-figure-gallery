@@ -12,7 +12,7 @@ and Worker. Other providers/models retain their existing behavior.
 
 Any future change to streaming, negotiation or deployment must retain this
 contract and run `forge/test-step3-nano-banana-ordinary.mjs` plus
-`infistar-image-relay/test-worker.mjs`. The existing stream suite imports the
+`services/infistar-image-relay/test-worker.mjs`. The existing stream suite imports the
 Nano regression suite; a separate CI guard runs on pushes and pull requests.
 Deploy both the frontend module and the bundled Worker whenever this shared
 transport changes. Never publish the entire repository over a narrow live

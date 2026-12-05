@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import worker from './worker.mjs';
-import {fetchBitmapSource} from '../forge/nonelinear-source.mjs';
+import {fetchBitmapSource} from '../../forge/nonelinear-source.mjs';
 const origin='https://qwdwqfwq.github.io';
 const base='https://gallery-nonelinear-relay.lixiao-gallery.workers.dev/v1';
 const src='https://imagen-nonelinear-2025.tos-cn-beijing.volces.com/gemini/test-0.jpg';

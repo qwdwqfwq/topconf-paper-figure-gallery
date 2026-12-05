@@ -1,12 +1,15 @@
 // Isolated long-running synchronous image transport. Chrome owns the single paid
 // request; the Durable Object owns its lifetime and persists the response.
-import {revisionImageJobRoute} from '../forge/revision-image-protocol.mjs';
-import {explicitlyRejectsImageStreaming} from '../forge/step3-image-compat.mjs';
+import {explicitlyRejectsImageStreaming} from '../../forge/step3-image-compat.mjs';
 // Provider JSON can contain duplicate image fields and base64 overhead. This
 // bound belongs to remote Chrome; the Worker never receives the raw envelope.
 const MAX_RESPONSE=128*1024*1024,RESPONSE_CHUNK=48*1024;
 export function usesBrowserImageTransport(value){
- try{const u=new URL(value);return !!revisionImageJobRoute(value)&&!u.pathname.endsWith('/edits')&&(['infistar.cc','www.infistar.cc','infistar.ai','www.infistar.ai','api.nonelinear.com.cn'].includes(u.hostname));}catch{return false;}
+  const u=new URL(value);
+  if(u.protocol!=='https:'||u.port||u.search||u.hash)return false;
+  if(['infistar.cc','www.infistar.cc','infistar.ai','www.infistar.ai'].includes(u.hostname))
+    return u.pathname==='/v1/images/generations'||u.pathname==='/v1beta/models/gemini-nano-banana-2.1:generateContent';
+  return u.hostname==='api.nonelinear.com.cn'&&u.pathname==='/v1/images/generations';
 }
 export async function openBrowserImageFetch(binding,url,{timeoutMs=12*60*1000,resume}={}){
   if(!usesBrowserImageTransport(url)||!binding)throw Error('BROWSER_TRANSPORT_UNAVAILABLE');

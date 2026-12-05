@@ -1,4 +1,4 @@
-import {imageResultItem} from '../forge/step3-image-protocol.mjs';
+import {imageResultItem} from '../../forge/step3-image-protocol.mjs';
 const MAX_IMAGE=32*1024*1024;
 function mime64(value){
   let bytes;try{bytes=Uint8Array.from(atob(value.slice(0,32)),c=>c.charCodeAt(0));}catch{return null;}

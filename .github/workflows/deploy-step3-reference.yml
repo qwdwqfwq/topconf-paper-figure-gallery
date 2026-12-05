@@ -64,7 +64,7 @@ jobs:
           (cd "$historical" && node scripts/check-revision-editor-layout-release.mjs "$RUNNER_TEMP/upload-proof/revision-upload-proof.json" && node --test scripts/test-revision-editor-layout-release.mjs)
       - name: Verify reference filtering and exact publication scope
         run: |
-          node --test scripts/test-step3-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs forge/test-revision-durable-task.mjs revision-image-jobs/test-worker.mjs
+          node --test scripts/test-step3-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs forge/test-revision-durable-task.mjs services/revision-image-jobs/test-worker.mjs
           node forge/test-revision-entry-durable.mjs
       - name: Preserve input size, token parameters and editable exports
         run: |

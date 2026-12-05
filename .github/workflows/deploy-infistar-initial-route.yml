@@ -67,7 +67,7 @@ jobs:
       - name: Initial routing, single submission and diagnostics
         run: node --test forge/test-step3-international-image-route.mjs forge/test-step3-initial-image-job.mjs scripts/test-infistar-initial-route-release.mjs
       - name: Chat transport, diagnostics and PDF regression
-        run: node --test forge/test-chat-api.mjs forge/test-step3-analysis-request.mjs forge/test-openai-pdf.mjs nonelinear-relay/test-chat-stream.mjs nonelinear-relay/test-worker.mjs nonelinear-relay/test-live-chat.mjs nonelinear-relay/test-source-image.mjs nonelinear-relay/test-references.mjs scripts/test-chat-single-submit-release.mjs
+        run: node --test forge/test-chat-api.mjs forge/test-step3-analysis-request.mjs forge/test-openai-pdf.mjs services/nonelinear-relay/test-chat-stream.mjs services/nonelinear-relay/test-worker.mjs services/nonelinear-relay/test-live-chat.mjs services/nonelinear-relay/test-source-image.mjs services/nonelinear-relay/test-references.mjs scripts/test-chat-single-submit-release.mjs
       - name: Preserve bitmap and editable export regression
         run: |
           node --test forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs forge/test-infistar-reconstruction-responses.mjs forge/test-infistar-reconstruction-stream.mjs

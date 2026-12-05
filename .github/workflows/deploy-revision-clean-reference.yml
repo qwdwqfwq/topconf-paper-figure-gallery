@@ -64,7 +64,7 @@ jobs:
           (cd "$historical" && node scripts/check-revision-provider-release.mjs "$RUNNER_TEMP/provider-base-proof/step3-reference-proof.json" && node --test scripts/test-revision-provider-release.mjs)
       - name: Verify isolated scope and preserved request workflows
         run: |
-          node --test scripts/test-revision-clean-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs forge/test-revision-durable-task.mjs revision-image-jobs/test-worker.mjs
+          node --test scripts/test-revision-clean-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs forge/test-revision-durable-task.mjs services/revision-image-jobs/test-worker.mjs
           node forge/test-revision-entry-durable.mjs
       - name: Preserve input size, token parameters and editable exports
         run: |

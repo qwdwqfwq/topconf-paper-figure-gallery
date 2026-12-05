@@ -60,7 +60,7 @@ jobs:
           git worktree add --detach "$historical" 9ee1132307876b2db085e011c69c18d9c426fbc2
           (cd "$historical" && node scripts/check-transport-repair-release.mjs "$RUNNER_TEMP/current-proof/infistar-direct-proof.json" && node --test scripts/test-transport-repair-release.mjs)
       - name: Verify narrow route change and request behavior
-        run: node --test scripts/test-reference-analysis-release.mjs forge/test-step3-analysis-request.mjs forge/test-step3-analysis-job.mjs reference-analysis-backend/test-worker.mjs
+        run: node --test scripts/test-reference-analysis-release.mjs forge/test-step3-analysis-request.mjs forge/test-step3-analysis-job.mjs services/reference-analysis-backend/test-worker.mjs
       - name: Preserve input size, token parameters and editable exports
         run: |
           node --test forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs

@@ -31,7 +31,7 @@ binding, SQLite migration and allowed gallery origin. No provider key is deploye
 Run the offline checks from the repository root:
 
 ```
-node --test forge/test-step3-image-capabilities.mjs forge/test-step3-image-protocol.mjs forge/test-step3-infistar-job.mjs infistar-image-relay/test-worker.mjs infistar-image-relay/test-image-result.mjs
+node --test forge/test-step3-image-capabilities.mjs forge/test-step3-image-protocol.mjs forge/test-step3-infistar-job.mjs services/infistar-image-relay/test-worker.mjs services/infistar-image-relay/test-image-result.mjs
 node forge/test-step3-image-capabilities-browser.cjs
 node forge/test-step3-image-recovery-browser.cjs
 ```
@@ -121,7 +121,7 @@ R2 入库失败时不会确认任务或调用付费生图；付费请求后发�
 扩大检查时，原有前端能力/任务客户端测试有 6 项失败，浏览器恢复测试也失败；
 这些测试及其前端依赖不依赖本次 Worker 改动，且本次均无差异。
 根目录位图冻结检查、发布副本流程锁在修改前已有差异，未改基线或绕过检查。
-本次仅改 `infistar-image-relay/` 内的 Worker、独立存储模块、离线测试及本文档，
+本次仅改 `services/infistar-image-relay/` 内的 Worker、独立存储模块、离线测试及本文档，
 没有改步骤四、共用模块、前端、模型参数、依赖或部署配置，不能据此进行整站发布。
 
 ## 2026-11-17：步骤三后台内存与 524 修复
