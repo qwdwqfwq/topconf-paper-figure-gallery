@@ -6,13 +6,6 @@
 
 # 🎨 顶会论文主图灵感画廊
 
-<a href="https://www.star-history.com/qwdwqfwq/topconf-paper-figure-gallery">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=qwdwqfwq/topconf-paper-figure-gallery&amp;type=trending&amp;theme=dark" />
-    <img alt="GitHub Trending · Repository of the Day" src="https://api.star-history.com/badge?repo=qwdwqfwq/topconf-paper-figure-gallery&amp;type=trending" />
-  </picture>
-</a>
-
 ### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
 
 ### 💖 寻求赞助与资源支持
@@ -52,12 +45,12 @@
 ![Last commit](https://img.shields.io/github/last-commit/qwdwqfwq/topconf-paper-figure-gallery)
 ![Stars](https://img.shields.io/github/stars/qwdwqfwq/topconf-paper-figure-gallery?style=social)
 
-<p align="center">🌐 <strong>简体中文</strong> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.ja.md">日本語</a></p>
+<p align="center">🌐 <strong>简体中文</strong> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.ja.md">日本語</a> &nbsp;&nbsp; <a href="https://github.com/qwdwqfwq/topconf-paper-figure-gallery"><img src="docs/star-hint.gif" alt="点右上角给个 Star" height="32" align="middle"></a></p>
 
 <p align="center">
   <a href="https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery"><img src="https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery/star/new_badge.svg" alt="AtomGit G-Star selected by" height="80" align="middle"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/qwdwqfwq/topconf-paper-figure-gallery"><img src="docs/star-hint.gif" alt="点右上角给个 Star" height="80" align="middle"></a>
+  <a href="https://trendshift.io/repositories/251584"><img src="https://trendshift.io/api/badge/repositories/251584" alt="qwdwqfwq/topconf-paper-figure-gallery | Trendshift" height="80" align="middle"></a>
 </p>
 
 **国内 AtomGit 托管：[访问本项目的 AtomGit 仓库](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
