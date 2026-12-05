@@ -10,6 +10,7 @@ import {fileURLToPath} from 'node:url';
 
 const root=fileURLToPath(new URL('..',import.meta.url));
 const sourceBase='c56b6207c4bb85d2e2a463a938584aa458a7e9f6';
+const sourceChange='b79928c3c51d7abc3439e0fafbcf52ff0153908d';
 const baseCommit='656a5fa5109a0173716f5bd910a94ff046535528';
 const baseRun=47505143767;
 const baseTree='1424db24350a20ba98095a525dd0be7622a51cf6';
@@ -26,9 +27,10 @@ const blobId=bytes=>createHash('sha1').update('blob '+bytes.length+'\0').update(
 const candidate=path=>working?Buffer.from(readFileSync(join(root,path),'utf8').replace(/\r\n/g,'\n')):gitBytes('show','HEAD:'+path);
 const replaceOnce=(text,from,to)=>{assert.equal(text.split(from).length,2,'Expected one old reference');return text.replace(from,to);};
 
-assert.equal(git('rev-parse',working?'HEAD':'HEAD^'),sourceBase);
+assert.equal(git('rev-parse',working?'HEAD':'HEAD^'),sourceChange);
+assert.equal(git('show','-s','--format=%P',sourceChange),sourceBase);
 if(!working){
-  assert.equal(git('show','-s','--format=%P','HEAD'),sourceBase);
+  assert.equal(git('show','-s','--format=%P','HEAD'),sourceChange);
   assert.equal(git('status','--porcelain','--untracked-files=all'),'');
 }
 const changed=git('diff','--name-only','--no-renames',sourceBase,...(working?[]:['HEAD'])).split('\n').filter(Boolean);
@@ -85,6 +87,19 @@ async function checkPublishedBase(){
 await checkPublishedBase();
 if(process.argv.includes('--check-published-base')){console.log('Verified unchanged published base.');process.exit(0);}
 
+// The published artifact includes reviewed blobs that never existed in the source
+// history. Restore and verify those exact bytes before constructing its Git tree.
+const checked=execFileSync('git',['cat-file','--batch-check'],{cwd:root,input:previous.entries.map(e=>e.blob+'\n').join(''),encoding:'utf8',maxBuffer:128*1024*1024}).trim().split('\n');
+const missing=previous.entries.filter((e,i)=>checked[i].endsWith(' missing'));
+let next=0;
+await Promise.all(Array.from({length:Math.min(8,missing.length)},async()=>{
+  while(next<missing.length){
+    const e=missing[next++];const r=await fetch('https://qwdwqfwq.github.io/topconf-paper-figure-gallery/'+e.path.split('/').map(encodeURIComponent).join('/')+'?release='+baseCommit,{signal:AbortSignal.timeout(30000)});
+    assert.ok(r.ok,'Missing published blob: '+e.path);const bytes=Buffer.from(await r.arrayBuffer());assert.equal(blobId(bytes),e.blob,'Online base differs: '+e.path);
+    assert.equal(execFileSync('git',['hash-object','-w','--stdin'],{cwd:root,input:bytes}).toString().trim(),e.blob);
+  }
+}));
+
 const temp=mkdtempSync(join(tmpdir(),'demo-poster-index-'));
 try{
   const env={...process.env,GIT_INDEX_FILE:join(temp,'index')};
@@ -108,16 +123,6 @@ try{
   if(process.argv.includes('--prepare-pages')||preview){
     if(!preview){assert.equal(process.env.GITHUB_ACTIONS,'true');assert.equal(process.env.GITHUB_REF,'refs/heads/main');assert.equal(process.env.GITHUB_SHA,git('rev-parse','HEAD'));}
     const output=preview||'/tmp/demo-poster-pages';assert.equal(existsSync(output),false);
-    const checked=execFileSync('git',['cat-file','--batch-check'],{cwd:root,input:entries.map(e=>e.blob+'\n').join(''),encoding:'utf8',maxBuffer:128*1024*1024}).trim().split('\n');
-    const missing=entries.filter((e,i)=>checked[i].endsWith(' missing'));
-    let next=0;
-    await Promise.all(Array.from({length:Math.min(8,missing.length)},async()=>{
-      while(next<missing.length){
-        const e=missing[next++];const r=await fetch('https://qwdwqfwq.github.io/topconf-paper-figure-gallery/'+e.path.split('/').map(encodeURIComponent).join('/')+'?release='+baseCommit,{signal:AbortSignal.timeout(30000)});
-        assert.ok(r.ok,'Missing published blob: '+e.path);const bytes=Buffer.from(await r.arrayBuffer());assert.equal(blobId(bytes),e.blob,'Online base differs: '+e.path);
-        assert.equal(execFileSync('git',['hash-object','-w','--stdin'],{cwd:root,input:bytes}).toString().trim(),e.blob);
-      }
-    }));
     mkdirSync(output);
     indexGit('-c','core.autocrlf=false','checkout-index','--all','--prefix='+output.replace(/\\/g,'/')+'/');
     for(const e of entries)assert.equal(blobId(readFileSync(join(output,e.path))),e.blob,'Published byte mismatch: '+e.path);
