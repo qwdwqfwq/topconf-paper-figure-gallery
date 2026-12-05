@@ -119,7 +119,7 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
 5. **編集用に書き出す**：pptx、vsdx、svg、draw.io から選べます。ギャラリーのGPTモデルを使えば、極めて高い精度で再現できます。
 
-> FigureForgeは学会図のレイアウトを参考に、パネル構成、比較の流れ、抑えた配色を下書きに反映します。
+> 図の作成にはseedreamを使用しています。実際にはギャラリー内のGemini bananaを使用してください。
 
 > ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 

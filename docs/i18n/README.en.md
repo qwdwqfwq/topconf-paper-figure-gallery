@@ -119,7 +119,7 @@ Describe your paper and use 3,452 conference figures as layout references for yo
 
 5. **Export for editing**: Choose pptx, vsdx, svg, or draw.io. Use the gallery's GPT model for extremely high-fidelity replication.
 
-> FigureForge uses top-conference figures as layout references to preserve panel grids, comparison narratives and restrained palettes in the draft.
+> The example was generated with seedream; please use Gemini banana in the gallery.
 
 > ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 

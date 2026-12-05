@@ -119,7 +119,7 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
 5. **편집용으로 내보내기**: pptx, vsdx, svg, draw.io 중에서 선택할 수 있습니다. 갤러리의 GPT 모델을 사용하면 매우 높은 정확도로 재현할 수 있습니다.
 
-> FigureForge는 학회 그림의 배치를 참고해 패널 격자, 비교 서사와 절제된 색상을 초안에 반영합니다.
+> 예시 이미지는 seedream으로 생성했습니다. 실제로는 갤러리의 Gemini banana를 사용해 주세요.
 
 > ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 

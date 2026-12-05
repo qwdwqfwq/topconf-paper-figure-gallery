@@ -163,7 +163,7 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
 5. **导出编辑**：可以选 pptx、vsdx、svg、draw.io。用画廊GPT模型，复刻精度极高。
 
-> 直接在通用对话框写 prompt，得到的是通用流程图。FigureForge 以顶会图为版式参考，初稿保留论文图的面板网格、对比叙事和克制配色。（图示用的seedream，实际请使用画廊里面的Gemini banana）
+> 图示用的seedream，实际请使用画廊里面的Gemini banana
 
 > ![效果对比](forge/tutorial/compare.png?v=20261002)
 

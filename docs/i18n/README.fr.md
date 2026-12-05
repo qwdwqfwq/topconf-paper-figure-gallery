@@ -119,7 +119,7 @@ Décrivez votre article et utilisez 3 452 figures comme références de composit
 
 5. **Exporter pour modifier** : choisissez pptx, vsdx, svg ou draw.io. Utilisez le modèle GPT de la galerie pour une reproduction d’une très grande fidélité.
 
-> FigureForge s’appuie sur des figures de conférence pour conserver la grille des panneaux, la narration comparative et une palette sobre.
+> L’exemple a été généré avec seedream ; veuillez utiliser Gemini banana dans la galerie.
 
 > ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 
