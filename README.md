@@ -33,7 +33,7 @@
   </tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -56,9 +56,9 @@
 **国内 AtomGit 托管：[访问本项目的 AtomGit 仓库](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
 画论文主图前，先看顶会论文怎么排版。
-一个可搜索、可筛选的 Figure 1 / Teaser 画廊。纯静态、零构建、可离线打开。
+一个可搜索、可筛选的 Figure 1 / Teaser 画廊。画廊前端无需构建，支持本地离线浏览；FigureForge 的在线检索与模型功能需联网。
 
-[🌐 在线画廊](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [🛠️ FigureForge 画图](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge) · [🎬 演示视频](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [📚 数据与方法](docs/METHODOLOGY.md) ·
+[🌐 在线画廊](https://topconf-paper-figure-gallery.cn/) · [🛠️ FigureForge 画图](https://topconf-paper-figure-gallery.cn/forge/) · [🎬 演示视频](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [📚 数据与方法](docs/METHODOLOGY.md) ·
 [⚖️ 版权 / 下架](docs/IMAGES_POLICY.md) · [🤝 贡献指南](.github/CONTRIBUTING.md) · [📁 文档目录](docs/README.md)
 
 </div>
@@ -136,12 +136,12 @@
 - Oral / Spotlight / Best（杰出论文）主图带金、银、红角标（ICLR、ICML、NeurIPS 2023–2026）。
 - 标题、作者、关键词全文搜索，如 `DPO`、`robot`、`gaussian`、`agent`。
 - 每张图人工复核：25 条以上规则先剔除默认 matplotlib 图、纯表格、GUI 截图和无标签照片墙，再逐页人工检查。见 [METHODOLOGY.md](docs/METHODOLOGY.md)。
-- 纯静态站点，无后端、无构建，克隆后双击即开。
+- 画廊基础浏览、筛选与关键词搜索可本地离线使用，前端无需构建；FigureForge 在线功能依赖后端服务与模型 API。
 - 管线全开源：会议索引 → PDF 下载 → Figure 1 裁剪 → 质量打分 → dHash 去重 → 人工复核。
 
 ### 🛠️ FigureForge Beta
 
-FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张顶会主图作为版式参考。免注册、无服务器，全部在浏览器本地运行。**[立即试用 →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**[立即试用 →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center">
   <img src="docs/figureforge-examples/figureforge-workflow.gif" alt="FigureForge 流程演示：输入论文、检索参考图、生成位图初稿" width="920">
@@ -161,7 +161,7 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
    ![两阶段归纳](forge/tutorial/03_analyze.png?v=20261002)
 
-5. **选模式、填 Key、下载**：SVG 模式文字准确、可用 Figma / draw.io / Illustrator 编辑；位图模式版式地道，在 PPT / Figma 核对即可。Key 只存在本机浏览器。
+5. **导出编辑**：可以选 pptx、vsdx、svg、draw.io。
 
 > 直接在通用对话框写 prompt，得到的是通用流程图。FigureForge 以顶会图为版式参考，初稿保留论文图的面板网格、对比叙事和克制配色。（图示用的seedream，实际请使用画廊里面的Gemini banana）
 
@@ -198,9 +198,9 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
 ## 🚀 快速开始
 
-在线浏览： [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)。
+在线浏览：[独立域名（腾讯云）](https://topconf-paper-figure-gallery.cn/)；使用 FigureForge 请访问[在线工具](https://topconf-paper-figure-gallery.cn/forge/)。
 
-本地运行：
+本地画廊浏览（无需构建）：
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -209,7 +209,9 @@ python -m http.server 8000
 # 打开 http://localhost:8000
 ```
 
-或直接双击 `index.html`（数据内联在 `assets/figures.js`，无需联网）。
+完整克隆仓库并保留 `assets/`、`images/` 等资源后，也可直接双击 `index.html`，离线浏览画廊、筛选和搜索本地数据。打开论文等外部链接仍需联网。
+
+上述方式只提供静态页面，不会启动 FigureForge 后端。使用 FigureForge 的完整功能，推荐访问[在线工具](https://topconf-paper-figure-gallery.cn/forge/)，并按页面提示配置所选服务商的 API Key；自行部署还需配置相应后端服务与接口。
 
 ## 🗃️ 仓库结构
 
@@ -227,7 +229,8 @@ python -m http.server 8000
 │   ├── i18n/                # English / Français / Русский / 한국어 / 日本語
 │   ├── operations/          # 历史运维记录
 │   └── *.md                 # 方法、更新记录与图片版权说明
-├── forge/                   # FigureForge：浏览器端检索与初稿生成
+├── forge/                   # FigureForge 前端（配合后端服务与模型 API 使用）
+├── services/                # 后端服务（语义检索、模型请求转发等）
 └── .github/workflows/       # GitHub Pages 自动部署
 ```
 

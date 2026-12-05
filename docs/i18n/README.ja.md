@@ -24,7 +24,7 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 <tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="湿式粉砕したヨシ茎スラリーの安定性とレオロジー制御" width="430"></a><br><strong>湿式粉砕したヨシ茎スラリーの安定性とレオロジー制御</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="LLMの迎合行動の因果分析" width="430"></a><br><strong>LLMの迎合行動の因果分析</strong></td></tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -46,9 +46,9 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
 **[中国のAtomGitミラー](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-論文のメイン図を描く前に、主要学会の図の構成を見てみましょう。Figure 1やティーザー図を検索・絞り込みできます。ビルド不要の静的サイトで、ギャラリーはオフラインでも開けます。
+論文のメイン図を描く前に、主要学会の図の構成を見てみましょう。Figure 1やティーザー図を検索・絞り込みできます。ギャラリーのフロントエンドはビルド不要で、ローカルでのオフライン閲覧に対応しています。FigureForgeのオンライン検索とモデル機能にはインターネット接続が必要です。
 
-[オンラインギャラリー](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [FigureForgeで作図](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/) · [デモ動画](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [データと手法](../METHODOLOGY.md) · [画像の権利・削除](../IMAGES_POLICY.md) · [貢献ガイド](../../.github/CONTRIBUTING.md)
+[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/) · [FigureForgeで作図](https://topconf-paper-figure-gallery.cn/forge/) · [デモ動画](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [データと手法](../METHODOLOGY.md) · [画像の権利・削除](../IMAGES_POLICY.md) · [貢献ガイド](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -92,12 +92,12 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 - 対象年のICLR、ICML、NeurIPSのOral / Spotlight / Best・Outstanding図には金・銀・赤のバッジを表示します。
 - タイトル、著者、キーワードを検索できます。例：`DPO`、`robot`、`gaussian`、`agent`。
 - 25以上のルールで標準的なmatplotlibグラフ、単純な表、GUI画面、注記のない写真集を除外した後、すべての図を人が確認します。[手法](../METHODOLOGY.md)を参照してください。
-- ギャラリーはバックエンドもビルドも不要な静的サイトです。
+- ギャラリーの基本的な閲覧・絞り込み・キーワード検索は、フロントエンドのビルドなしでローカルでオフライン利用できます。FigureForgeのオンライン機能はバックエンドサービスとモデルAPIを使用します。
 - 再現可能な処理：会議録索引 → PDF取得 → Figure 1切り抜き → 品質評価 → dHash重複除去 → 手動確認。
 
 ### 🛠️ FigureForge Beta
 
-論文を説明すると、3,452枚の学会図をレイアウトの参考にしてFigure 1の下書きを作成します。登録不要で、自分のAPIキーを使いブラウザ上で実行します。 **[FigureForgeを試す →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+論文を説明すると、3,452枚の学会図をレイアウトの参考にしてFigure 1の下書きを作成します。ブラウザで操作し、意味検索はバックエンドサービスが提供します。論文の解析、参考図の分析、画像生成などのモデル機能には、インターネット経由のAPI呼び出しが必要です。 **[FigureForgeを試す →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -117,7 +117,7 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
    ![FigureForgeで作図](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **モードとキーを設定（VPN不要の [Nonelinear API](https://nonelinear.com.cn) を推奨。合言葉「灵感画廊」で20元分のクレジットを受け取り）、ダウンロード：** SVGはFigma / draw.io / Illustratorでテキストを編集でき、ビットマップはPPT / Figmaで確認する論文向けの配置を生成します。キーはローカルブラウザにのみ保存されます。
+5. **編集用に書き出す**：pptx、vsdx、svg、draw.io から選べます。
 
 > FigureForgeは学会図のレイアウトを参考に、パネル構成、比較の流れ、抑えた配色を下書きに反映します。
 
@@ -156,9 +156,9 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
 ## 🚀 クイックスタート
 
-オンラインで閲覧: [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+オンラインで閲覧：[独自ドメイン（Tencent Cloud）](https://topconf-paper-figure-gallery.cn/)。FigureForgeは[オンラインツール](https://topconf-paper-figure-gallery.cn/forge/)をご利用ください。
 
-ローカルで実行:
+ローカルでギャラリーを閲覧（ビルド不要）：
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -168,7 +168,9 @@ python -m http.server 8000
 
 [http://localhost:8000](http://localhost:8000)
 
-`index.html`を直接開くこともできます。メタデータは`assets/figures.js`に含まれるため、ギャラリーはオフラインでも閲覧できます。
+リポジトリ全体をクローンし、`assets/`や`images/`などのリソースを残しておけば、`index.html`をダブルクリックしてギャラリーの閲覧・絞り込み・ローカルデータの検索をオフラインで利用できます。論文などの外部リンクを開くにはインターネット接続が必要です。
+
+上記の方法は静的ページを提供するだけで、FigureForgeのバックエンドは起動しません。FigureForgeの全機能を使うには[オンラインツール](https://topconf-paper-figure-gallery.cn/forge/)を推奨します。画面の案内に従って、選択したサービス提供元のAPIキーを設定してください。独自にデプロイする場合は、対応するバックエンドサービスとAPIエンドポイントの設定も必要です。
 
 ## 🗃️ リポジトリ構成
 
@@ -183,7 +185,8 @@ python -m http.server 8000
 │   └── pool/
 ├── scripts/
 ├── docs/
-├── forge/
+├── forge/                   # FigureForgeフロントエンド（バックエンドサービス・モデルAPIと併用）
+├── services/                # バックエンドサービス（意味検索、モデルリクエストの転送など）
 └── .github/workflows/
 ```
 

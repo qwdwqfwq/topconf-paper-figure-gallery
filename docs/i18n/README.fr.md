@@ -24,7 +24,7 @@ Figures réellement produites avec FigureForge, avec export des détails modifia
 <tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="Stabilité et rhéologie de suspensions de tiges de roseau broyées par voie humide" width="430"></a><br><strong>Stabilité et rhéologie de suspensions de tiges de roseau broyées par voie humide</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="Analyse causale de la complaisance des LLM" width="430"></a><br><strong>Analyse causale de la complaisance des LLM</strong></td></tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -46,9 +46,9 @@ Figures réellement produites avec FigureForge, avec export des détails modifia
 
 **[Dépôt miroir sur AtomGit en Chine](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-Avant de dessiner votre figure principale, découvrez la composition des figures des grandes conférences. Une galerie de figures 1 et d’illustrations de présentation, avec recherche et filtres. Site statique sans compilation ; la galerie peut être ouverte hors ligne.
+Avant de dessiner votre figure principale, découvrez la composition des figures des grandes conférences. Une galerie de figures 1 et d’illustrations de présentation, avec recherche et filtres. L’interface de la galerie ne nécessite aucune compilation et permet une consultation locale hors ligne ; les fonctions de recherche en ligne et les modèles de FigureForge nécessitent une connexion Internet.
 
-[Galerie en ligne](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [Dessiner avec FigureForge](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/) · [Vidéo de démonstration](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Données et méthode](../METHODOLOGY.md) · [Droits / retrait](../IMAGES_POLICY.md) · [Guide de contribution](../../.github/CONTRIBUTING.md)
+[Galerie en ligne](https://topconf-paper-figure-gallery.cn/) · [Dessiner avec FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Vidéo de démonstration](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Données et méthode](../METHODOLOGY.md) · [Droits / retrait](../IMAGES_POLICY.md) · [Guide de contribution](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -92,12 +92,12 @@ Cette galerie rassemble les figures 1 et les illustrations de présentation de s
 - Les figures Oral, Spotlight et Best / Outstanding portent des badges or, argent et rouge pour les années indexées d’ICLR, ICML et NeurIPS.
 - Recherchez titres, auteurs et mots-clés, par exemple `DPO`, `robot`, `gaussian` ou `agent`.
 - Chaque figure est vérifiée manuellement après plus de 25 règles éliminant graphiques matplotlib par défaut, tableaux simples, captures d’interface et assemblages de photos sans annotations. Voir la [méthode](../METHODOLOGY.md).
-- Galerie statique, sans serveur applicatif ni compilation.
+- La consultation de base, les filtres et la recherche par mots-clés fonctionnent localement hors ligne, sans compilation de l’interface ; les fonctions en ligne de FigureForge dépendent de services backend et d’API de modèles.
 - Chaîne reproductible : index des actes → téléchargement PDF → recadrage de la figure 1 → score de qualité → dédoublonnage dHash → vérification manuelle.
 
 ### 🛠️ FigureForge Beta
 
-Décrivez votre article et utilisez 3 452 figures comme références de composition pour créer une première version. Sans inscription ; le flux s’exécute dans votre navigateur avec votre clé API. **[Essayer FigureForge →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+Décrivez votre article et utilisez 3 452 figures comme références de composition pour créer une première version. Vous utilisez l’interface dans le navigateur ; la recherche sémantique est assurée par des services backend. Les fonctions de modèles, comme l’analyse de l’article et des figures de référence ou la génération d’images, nécessitent des appels API en ligne. **[Essayer FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -117,7 +117,7 @@ Décrivez votre article et utilisez 3 452 figures comme références de composit
 
    ![Dessiner avec FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **Choisir un mode, saisir la clé (recommandé : [Nonelinear API](https://nonelinear.com.cn), accessible sans VPN ; indiquez「灵感画廊」pour recevoir 20 yuans de crédit) et télécharger :** le SVG permet de modifier le texte dans Figma / draw.io / Illustrator ; le mode bitmap fournit une composition à vérifier dans PPT / Figma. La clé reste dans votre navigateur local.
+5. **Exporter pour modifier** : choisissez pptx, vsdx, svg ou draw.io.
 
 > FigureForge s’appuie sur des figures de conférence pour conserver la grille des panneaux, la narration comparative et une palette sobre.
 
@@ -156,9 +156,9 @@ Les types décrivent la fonction visuelle, pas le domaine scientifique.
 
 ## 🚀 Démarrage rapide
 
-Consulter en ligne: [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+Consulter en ligne : [domaine personnalisé (Tencent Cloud)](https://topconf-paper-figure-gallery.cn/) ; pour FigureForge, utilisez l’[outil en ligne](https://topconf-paper-figure-gallery.cn/forge/).
 
-Exécuter localement:
+Consulter la galerie localement (sans compilation) :
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -168,7 +168,9 @@ python -m http.server 8000
 
 [http://localhost:8000](http://localhost:8000)
 
-Vous pouvez aussi ouvrir `index.html` directement ; les métadonnées sont intégrées dans `assets/figures.js`, sans connexion requise pour la galerie.
+Après avoir cloné tout le dépôt et conservé les ressources comme `assets/` et `images/`, vous pouvez aussi ouvrir `index.html` par un double-clic pour consulter la galerie, filtrer et rechercher les données locales hors ligne. Les liens externes, notamment vers les articles, nécessitent toujours une connexion Internet.
+
+Ces méthodes ne fournissent que des pages statiques et ne démarrent pas le backend de FigureForge. Pour utiliser toutes les fonctions de FigureForge, privilégiez l’[outil en ligne](https://topconf-paper-figure-gallery.cn/forge/) et configurez la clé API du fournisseur choisi selon les indications de la page. Un déploiement autonome nécessite aussi les services backend et les points d’accès correspondants.
 
 ## 🗃️ Structure du dépôt
 
@@ -183,7 +185,8 @@ Vous pouvez aussi ouvrir `index.html` directement ; les métadonnées sont inté
 │   └── pool/
 ├── scripts/
 ├── docs/
-├── forge/
+├── forge/                   # Interface FigureForge (avec services backend et API de modèles)
+├── services/                # Services backend (recherche sémantique, relais des requêtes de modèles, etc.)
 └── .github/workflows/
 ```
 

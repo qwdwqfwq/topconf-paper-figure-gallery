@@ -24,7 +24,7 @@ Actual figures generated with FigureForge. Export with editable details.
 <tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="Stability and rheology control of wet-milled reed straw slurries" width="430"></a><br><strong>Stability and rheology control of wet-milled reed straw slurries</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="Causal analysis of sycophancy in LLMs" width="430"></a><br><strong>Causal analysis of sycophancy in LLMs</strong></td></tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -46,9 +46,9 @@ Actual figures generated with FigureForge. Export with editable details.
 
 **[AtomGit mirror in China](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-Before drawing your Figure 1, see how leading conference papers organize theirs. A searchable, filterable gallery of Figure 1 and teaser figures. Static HTML/CSS/JS, no build required; the gallery can be opened offline.
+Before drawing your Figure 1, see how leading conference papers organize theirs. A searchable, filterable gallery of Figure 1 and teaser figures. The gallery frontend requires no build and supports local offline browsing; FigureForge's online search and model features require an internet connection.
 
-[Live gallery](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [Draw with FigureForge](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/) · [Demo video](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Data and methodology](../METHODOLOGY.md) · [Image policy / takedown](../IMAGES_POLICY.md) · [Contribution guide](../../.github/CONTRIBUTING.md)
+[Live gallery](https://topconf-paper-figure-gallery.cn/) · [Draw with FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Demo video](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Data and methodology](../METHODOLOGY.md) · [Image policy / takedown](../IMAGES_POLICY.md) · [Contribution guide](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -92,12 +92,12 @@ Top-Conf Figure Gallery collects Figure 1 and teaser figures from six ML/AI conf
 - Oral, Spotlight and Best / Outstanding figures carry gold, silver and red badges for ICLR, ICML and NeurIPS in the indexed years.
 - Search titles, authors and keywords, including `DPO`, `robot`, `gaussian` and `agent`.
 - Each figure is manually reviewed after over 25 heuristic rules remove default matplotlib charts, plain tables, GUI screenshots and unlabeled photo sets. See [methodology](../METHODOLOGY.md).
-- The gallery is a static site with no backend or build requirement.
+- Basic gallery browsing, filtering and keyword search work locally offline, with no frontend build required; FigureForge's online features depend on backend services and model APIs.
 - Reproducible pipeline: proceedings index → PDF download → Figure 1 crop → quality scoring → dHash deduplication → manual review.
 
 ### 🛠️ FigureForge Beta
 
-Describe your paper and use 3,452 conference figures as layout references for your Figure 1 draft. No registration is required; the workflow runs in your browser and uses your API key. **[Try FigureForge →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+Describe your paper and use 3,452 conference figures as layout references for your Figure 1 draft. You interact through the browser; backend services provide semantic search, while model features such as paper parsing, reference figure analysis and image generation require online API calls. **[Try FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -117,7 +117,7 @@ Describe your paper and use 3,452 conference figures as layout references for yo
 
    ![Draw with FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **Choose a mode, enter your key (recommended: [Nonelinear API](https://nonelinear.com.cn), accessible without a VPN; mention「灵感画廊」to receive ¥20 in credits), and download:** SVG mode supports editable text in Figma / draw.io / Illustrator; bitmap mode provides a publication-style layout for checking in PPT / Figma. Your key is stored only in your local browser.
+5. **Export for editing**: Choose pptx, vsdx, svg, or draw.io.
 
 > FigureForge uses top-conference figures as layout references to preserve panel grids, comparison narratives and restrained palettes in the draft.
 
@@ -156,9 +156,9 @@ Tags describe visual function, not the paper’s research field.
 
 ## 🚀 Quick start
 
-Browse online: [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+Browse online: [Custom domain (Tencent Cloud)](https://topconf-paper-figure-gallery.cn/); use the [online tool](https://topconf-paper-figure-gallery.cn/forge/) for FigureForge.
 
-Run locally:
+Browse the gallery locally (no build required):
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -168,7 +168,9 @@ python -m http.server 8000
 
 [http://localhost:8000](http://localhost:8000)
 
-Or double-click `index.html`; metadata is inlined in `assets/figures.js`, so the gallery does not require a network connection.
+After cloning the full repository and keeping resources such as `assets/` and `images/`, you can also double-click `index.html` to browse the gallery, filter and search local data offline. External links, including papers, still require an internet connection.
+
+These methods only serve static pages and do not start the FigureForge backend. For the full FigureForge experience, use the [online tool](https://topconf-paper-figure-gallery.cn/forge/) and configure your selected provider's API key as prompted. Self-hosting also requires the corresponding backend services and endpoints.
 
 ## 🗃️ Repository structure
 
@@ -183,7 +185,8 @@ Or double-click `index.html`; metadata is inlined in `assets/figures.js`, so the
 │   └── pool/
 ├── scripts/
 ├── docs/
-├── forge/
+├── forge/                   # FigureForge frontend (uses backend services and model APIs)
+├── services/                # Backend services (semantic search, model request forwarding, etc.)
 └── .github/workflows/
 ```
 

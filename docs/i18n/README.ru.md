@@ -24,7 +24,7 @@
 <tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="Стабильность и реология суспензии стеблей тростника после мокрого помола" width="430"></a><br><strong>Стабильность и реология суспензии стеблей тростника после мокрого помола</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="Причинный анализ подхалимства в LLM" width="430"></a><br><strong>Причинный анализ подхалимства в LLM</strong></td></tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -46,9 +46,9 @@
 
 **[Зеркало на AtomGit в Китае](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-Прежде чем рисовать Figure 1, посмотрите, как устроены иллюстрации ведущих конференций. Галерея главных и обзорных иллюстраций с поиском и фильтрами. Статический сайт без сборки; галерея доступна и офлайн.
+Прежде чем рисовать Figure 1, посмотрите, как устроены иллюстрации ведущих конференций. Галерея главных и обзорных иллюстраций с поиском и фильтрами. Интерфейс галереи не требует сборки и поддерживает локальный просмотр офлайн; онлайн-поиск и функции моделей FigureForge требуют подключения к интернету.
 
-[Онлайн-галерея](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [Создать в FigureForge](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/) · [Демонстрация](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Данные и методика](../METHODOLOGY.md) · [Права / удаление](../IMAGES_POLICY.md) · [Руководство участника](../../.github/CONTRIBUTING.md)
+[Онлайн-галерея](https://topconf-paper-figure-gallery.cn/) · [Создать в FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Демонстрация](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Данные и методика](../METHODOLOGY.md) · [Права / удаление](../IMAGES_POLICY.md) · [Руководство участника](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -92,12 +92,12 @@
 - Иллюстрации Oral, Spotlight и Best / Outstanding отмечены золотыми, серебряными и красными значками для индексируемых лет ICLR, ICML и NeurIPS.
 - Поиск по названиям, авторам и ключевым словам: `DPO`, `robot`, `gaussian`, `agent`.
 - Каждая иллюстрация проверяется вручную после более 25 правил, исключающих стандартные графики matplotlib, простые таблицы, снимки интерфейсов и неподписанные наборы фото. См. [методику](../METHODOLOGY.md).
-- Статическая галерея без серверной части и сборки.
+- Базовый просмотр галереи, фильтры и поиск по ключевым словам работают локально офлайн без сборки интерфейса; онлайн-функции FigureForge зависят от серверных служб и API моделей.
 - Воспроизводимый конвейер: индекс сборника → PDF → обрезка Figure 1 → оценка качества → удаление дублей dHash → ручная проверка.
 
 ### 🛠️ FigureForge Beta
 
-Опишите статью и используйте 3 452 иллюстрации как образцы композиции для черновика Figure 1. Регистрация не нужна; процесс работает в браузере с вашим API-ключом. **[Открыть FigureForge →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+Опишите статью и используйте 3 452 иллюстрации как образцы композиции для черновика Figure 1. Вы работаете через браузер; семантический поиск обеспечивают серверные службы. Функции моделей, включая разбор статьи, анализ иллюстраций-образцов и генерацию изображений, требуют онлайн-вызовов API. **[Открыть FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -117,7 +117,7 @@
 
    ![Создать в FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **Выберите режим, укажите ключ (рекомендуем [Nonelinear API](https://nonelinear.com.cn), доступ без VPN; назовите код「灵感画廊」и получите 20 юаней на баланс) и скачайте:** SVG позволяет редактировать текст в Figma / draw.io / Illustrator; растровый режим даёт журнальную композицию для проверки в PPT / Figma. Ключ хранится только в локальном браузере.
+5. **Экспорт для редактирования**: выберите pptx, vsdx, svg или draw.io.
 
 > FigureForge опирается на иллюстрации конференций, сохраняя сетку панелей, сравнительное повествование и сдержанную палитру.
 
@@ -156,9 +156,9 @@
 
 ## 🚀 Быстрый старт
 
-Открыть онлайн: [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+Открыть онлайн: [собственный домен (Tencent Cloud)](https://topconf-paper-figure-gallery.cn/); для FigureForge используйте [онлайн-инструмент](https://topconf-paper-figure-gallery.cn/forge/).
 
-Запуск локально:
+Локальный просмотр галереи (без сборки):
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -168,7 +168,9 @@ python -m http.server 8000
 
 [http://localhost:8000](http://localhost:8000)
 
-Можно также открыть `index.html` двойным щелчком; метаданные встроены в `assets/figures.js`, поэтому галерея не требует сети.
+После полного клонирования репозитория с сохранением ресурсов, включая `assets/` и `images/`, можно также открыть `index.html` двойным щелчком, чтобы просматривать галерею, фильтровать и искать локальные данные офлайн. Внешние ссылки, в том числе на статьи, по-прежнему требуют подключения к интернету.
+
+Эти способы предоставляют только статические страницы и не запускают серверную часть FigureForge. Для доступа ко всем функциям FigureForge рекомендуем [онлайн-инструмент](https://topconf-paper-figure-gallery.cn/forge/): настройте API-ключ выбранного поставщика по подсказкам на странице. Для самостоятельного развёртывания также нужны соответствующие серверные службы и конечные точки API.
 
 ## 🗃️ Структура репозитория
 
@@ -183,7 +185,8 @@ python -m http.server 8000
 │   └── pool/
 ├── scripts/
 ├── docs/
-├── forge/
+├── forge/                   # Интерфейс FigureForge (использует серверные службы и API моделей)
+├── services/                # Серверные службы (семантический поиск, пересылка запросов моделей и др.)
 └── .github/workflows/
 ```
 

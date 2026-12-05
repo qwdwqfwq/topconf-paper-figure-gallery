@@ -24,7 +24,7 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 <tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="습식 분쇄 갈대 줄기 슬러리의 안정성과 유변 특성 제어" width="430"></a><br><strong>습식 분쇄 갈대 줄기 슬러리의 안정성과 유변 특성 제어</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="LLM 아첨 행동의 인과 분석" width="430"></a><br><strong>LLM 아첨 행동의 인과 분석</strong></td></tr>
 </table>
 
-[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)
+[![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3452-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
@@ -46,9 +46,9 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
 **[중국 AtomGit 미러 저장소](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-논문 대표 그림을 그리기 전에 주요 학회 논문의 구성을 살펴보세요. Figure 1과 티저 그림을 검색하고 필터링할 수 있습니다. 빌드가 필요 없는 정적 사이트이며 갤러리는 오프라인으로도 열 수 있습니다.
+논문 대표 그림을 그리기 전에 주요 학회 논문의 구성을 살펴보세요. Figure 1과 티저 그림을 검색하고 필터링할 수 있습니다. 갤러리 프런트엔드는 빌드 없이 로컬에서 오프라인으로 탐색할 수 있으며, FigureForge의 온라인 검색과 모델 기능은 인터넷 연결이 필요합니다.
 
-[온라인 갤러리](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [FigureForge로 그리기](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/) · [시연 영상](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [데이터와 방법](../METHODOLOGY.md) · [이미지 권리 / 삭제](../IMAGES_POLICY.md) · [기여 안내](../../.github/CONTRIBUTING.md)
+[온라인 갤러리](https://topconf-paper-figure-gallery.cn/) · [FigureForge로 그리기](https://topconf-paper-figure-gallery.cn/forge/) · [시연 영상](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [데이터와 방법](../METHODOLOGY.md) · [이미지 권리 / 삭제](../IMAGES_POLICY.md) · [기여 안내](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -92,12 +92,12 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 - 수록 연도의 ICLR, ICML, NeurIPS Oral / Spotlight / Best·Outstanding 그림에 금·은·빨강 배지를 표시합니다.
 - 제목, 저자와 키워드로 검색합니다. 예: `DPO`, `robot`, `gaussian`, `agent`.
 - 25개 이상의 규칙으로 기본 matplotlib 차트, 단순 표, GUI 캡처와 설명 없는 사진 모음을 거른 뒤 모든 그림을 수동 검토합니다. [방법 문서](../METHODOLOGY.md)를 참고하세요.
-- 갤러리는 백엔드와 빌드가 필요 없는 정적 사이트입니다.
+- 갤러리의 기본 탐색, 필터링과 키워드 검색은 프런트엔드 빌드 없이 로컬에서 오프라인으로 사용할 수 있습니다. FigureForge의 온라인 기능은 백엔드 서비스와 모델 API를 사용합니다.
 - 재현 가능한 파이프라인: 학회 목록 → PDF 다운로드 → Figure 1 자르기 → 품질 점수 → dHash 중복 제거 → 수동 검토.
 
 ### 🛠️ FigureForge Beta
 
-논문을 설명하면 3,452개 학회 그림의 배치를 참고해 Figure 1 초안을 만듭니다. 가입이 필요 없으며 브라우저에서 본인의 API 키로 실행됩니다. **[FigureForge 사용하기 →](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge/)**
+논문을 설명하면 3,452개 학회 그림의 배치를 참고해 Figure 1 초안을 만듭니다. 브라우저에서 조작하며 의미 검색은 백엔드 서비스가 제공합니다. 논문 파싱, 참고 그림 분석과 이미지 생성 등의 모델 기능은 인터넷을 통한 API 호출이 필요합니다. **[FigureForge 사용하기 →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -117,7 +117,7 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
    ![FigureForge로 그리기](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **모드 선택, 키 입력(VPN 없이 접속 가능한 [Nonelinear API](https://nonelinear.com.cn) 추천, 암호「灵感画廊」를 알려주면 20위안 크레딧 지급), 다운로드:** SVG는 Figma / draw.io / Illustrator에서 텍스트를 편집할 수 있고 비트맵은 PPT / Figma에서 검토할 논문 스타일 배치를 제공합니다. 키는 로컬 브라우저에만 저장됩니다.
+5. **편집용으로 내보내기**: pptx, vsdx, svg, draw.io 중에서 선택할 수 있습니다.
 
 > FigureForge는 학회 그림의 배치를 참고해 패널 격자, 비교 서사와 절제된 색상을 초안에 반영합니다.
 
@@ -156,9 +156,9 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
 ## 🚀 빠른 시작
 
-온라인 보기: [GitHub Pages](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+온라인 보기: [독립 도메인(Tencent Cloud)](https://topconf-paper-figure-gallery.cn/). FigureForge는 [온라인 도구](https://topconf-paper-figure-gallery.cn/forge/)에서 사용할 수 있습니다.
 
-로컬 실행:
+로컬에서 갤러리 탐색(빌드 불필요):
 
 ```bash
 git clone https://github.com/qwdwqfwq/topconf-paper-figure-gallery.git
@@ -168,7 +168,9 @@ python -m http.server 8000
 
 [http://localhost:8000](http://localhost:8000)
 
-`index.html`을 직접 열어도 됩니다. 메타데이터가 `assets/figures.js`에 포함되어 갤러리를 오프라인으로 볼 수 있습니다.
+저장소 전체를 복제하고 `assets/`, `images/` 등의 리소스를 유지하면 `index.html`을 더블클릭해 갤러리 탐색, 필터링과 로컬 데이터 검색을 오프라인으로 사용할 수 있습니다. 논문 등 외부 링크를 열려면 인터넷 연결이 필요합니다.
+
+위 방법은 정적 페이지만 제공하며 FigureForge 백엔드를 시작하지 않습니다. FigureForge의 전체 기능은 [온라인 도구](https://topconf-paper-figure-gallery.cn/forge/)에서 사용하는 것을 권장하며, 페이지 안내에 따라 선택한 서비스 제공자의 API 키를 설정하세요. 직접 배포하려면 해당 백엔드 서비스와 API 엔드포인트도 구성해야 합니다.
 
 ## 🗃️ 저장소 구조
 
@@ -183,7 +185,8 @@ python -m http.server 8000
 │   └── pool/
 ├── scripts/
 ├── docs/
-├── forge/
+├── forge/                   # FigureForge 프런트엔드(백엔드 서비스 및 모델 API와 함께 사용)
+├── services/                # 백엔드 서비스(의미 검색, 모델 요청 전달 등)
 └── .github/workflows/
 ```
 
