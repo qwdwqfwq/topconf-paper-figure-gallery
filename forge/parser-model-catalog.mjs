@@ -95,6 +95,22 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
       const cached=JSON.parse(fingerprint&&storage.getItem(fingerprint)||'null');
       if(valid(cached))keyCache={list:normalizeModels({data:cached.models})};
     }catch{}
+    const overseas=id=>/^(gpt|claude|gemini)(?:-|\d)/i.test(id);
+    const retryableKey=result=>result?.ok===false&&(['network','timeout','http-429'].includes(result.error)||/^http-5\d\d$/.test(result.error));
+    function keyMessage(){
+      if(config.provider!=='nonelinear')return '';
+      if(!config.key)return text('公开目录未必包含 GPT / Claude / Gemini；填写有效 Key 后读取该 Key 的目录。','The public catalog may omit GPT / Claude / Gemini; enter a valid key to load its catalog.');
+      if(keyResult===undefined)return text('正在读取当前 Key 目录，补充 GPT / Claude / Gemini…','Loading this key’s catalog for GPT / Claude / Gemini…');
+      if(!keyResult.ok){
+        const error=keyResult.error,reason=messages[error]||[error?.startsWith('http-')?'服务商错误（HTTP '+error.slice(5)+'）':'目录刷新失败',error?.startsWith('http-')?'Provider error (HTTP '+error.slice(5)+')':'Catalog refresh failed'];
+        return text('Key 目录读取失败：','Key catalog failed: ')+text(...reason)+'。'+
+          (keyCache?text('当前 Key 模型来自缓存，非实时。','Key models shown are cached, not live. '):text('仅显示公开目录或预设模型，尚未取得当前 Key 的完整目录。','Only the public catalog or presets are shown; this key’s full catalog has not been loaded. '))+
+          (retryableKey(keyResult)&&retryMs>0?text('将自动重试。','Retrying automatically.'):text('请检查 Key 或服务商权限后重试。','Check the key or provider permissions, then retry.'));
+      }
+      const count=parserList(keyResult.list).filter(overseas).length;
+      return count?text(`当前 Key 目录返回 ${count} 个 GPT / Claude / Gemini 模型。`,`This key’s catalog returned ${count} GPT / Claude / Gemini models.`):
+        text('当前 Key 返回的目录不含 GPT / Claude / Gemini；需向服务商核对该 Key 的目录及权限。','This key’s catalog contains no GPT / Claude / Gemini; ask the provider to check its catalog and permissions.');
+    }
     function show(){
       if(!current(id,version))return;
       const published=publicResult?.ok?publicResult:publicCache,permitted=keyResult?.ok?keyResult:keyCache;
@@ -108,7 +124,7 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
         publicResult?(config.provider==='nonelinear'?text('官网目录暂时无法读取，显示缓存或预设模型；将自动重试，网络恢复后自动同步。','Official catalog unavailable; showing cached models or presets. Retrying automatically and when connectivity returns.'):
           text('官网目录暂时无法读取，显示上次目录或预设模型。','Official catalog unavailable; showing the last catalog or presets.')):
         text('正在同步官网最新目录…','Synchronizing the official catalog…');
-      render(config,source,list.length?list:fallback.list,message+' '+permissionNote());
+      render(config,source,list.length?list:fallback.list,[message,keyMessage(),permissionNote()].filter(Boolean).join(' '));
     }
     if(!current(id,version))return;
     show();
@@ -149,14 +165,6 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
       publicCatalog().then(result=>{
         if(!current(id,version))return;
         publicResult=result;
-        if(config.provider==='nonelinear'){
-          failedOfficial=!result.ok;
-          if(result.ok)retryAttempt=0;
-          else if(retryMs>0){
-            retryTimer=setTimeout(()=>{if(current(id,version)&&globalThis.document?.visibilityState!=='hidden')refresh();},Math.min(retryMs*2**Math.min(retryAttempt++,5),60000));
-            retryTimer?.unref?.();
-          }
-        }
         if(result.ok)try{storage.setItem(publicKey,JSON.stringify({updated:now(),models:result.list,kinds:result.kinds,visual:result.visual}));}catch{}
         show();
       }),
@@ -167,6 +175,14 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
         show();
       })
     ]);
+    if(current(id,version)&&config.provider==='nonelinear'){
+      failedOfficial=!publicResult.ok||keyResult?.ok===false;
+      if(!failedOfficial)retryAttempt=0;
+      else if(retryMs>0&&(!publicResult.ok||retryableKey(keyResult))){
+        retryTimer=setTimeout(()=>{if(current(id,version)&&globalThis.document?.visibilityState!=='hidden')refresh();},Math.min(retryMs*2**Math.min(retryAttempt++,5),60000));
+        retryTimer?.unref?.();
+      }
+    }
   }
   async function refresh(){
     if(disposed)return;

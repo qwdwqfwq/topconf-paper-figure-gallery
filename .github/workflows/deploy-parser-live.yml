@@ -33,14 +33,14 @@ jobs:
           node --test forge/test-parser-model-catalog.mjs forge/test-parser-live-catalog.mjs
       - uses: actions/download-artifact@v4
         with:
-          name: server-retrieval-proof
-          run-id: 47347130189
+          name: parser-live-catalog-proof
+          run-id: 47500479955
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-proof
       - name: Construct publication and verify all 3752 other files byte-identical
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/server-retrieval-proof.json" --prepare-pages
+        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/parser-live-proof.json" --prepare-pages
       - uses: actions/upload-artifact@v4
         with:
           name: parser-live-catalog-proof
@@ -54,7 +54,7 @@ jobs:
       - name: Recheck unchanged published base
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/server-retrieval-proof.json" --check-published-base
+        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/parser-live-proof.json" --check-published-base
       - name: Publish only authorized Step 1 catalog controller
         id: deployment
         uses: actions/deploy-pages@v4

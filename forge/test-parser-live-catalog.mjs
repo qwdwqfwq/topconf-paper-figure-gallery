@@ -31,6 +31,7 @@ test('no-key discovery uses the official API through the relay, with website mod
     assert.deepEqual(f.controller.getState().list,['fresh-chat','brand-new-chat']);
     assert.equal(f.controller.getState().source,'官网实时目录');assert.equal(f.select.value,'saved-chat');
     assert.deepEqual(f.writes,['ff_parser_official_v2_nonelinear']);
+    assert.match(f.status.textContent,/填写有效 Key/);
   }finally{f.controller.dispose();}
 });
 test('a failed key catalog cannot prevent live public discovery or claim a successful key catalog',async()=>{
@@ -40,7 +41,95 @@ test('a failed key catalog cannot prevent live public discovery or claim a succe
   try{
     await f.controller.refresh();assert.equal(f.controller.getState().source,'官网实时目录');
     assert.deepEqual(f.controller.getState().list,['fresh-chat']);
+    assert.match(f.status.textContent,/Key 目录读取失败.*HTTP 401/);
+    assert.match(f.status.textContent,/尚未取得当前 Key 的完整目录/);
     assert.ok(!JSON.stringify([...f.values]).includes(key));assert.ok(!f.status.textContent.includes(key));
+  }finally{f.controller.dispose();}
+});
+
+test('authenticated foreign models are merged into a domestic-only public catalog with authorization preserved',async()=>{
+  const key='private-foreign-fixture-key';let keyCalls=0;
+  const f=fixture({fetchImpl:async(url,options)=>{
+    if(url===base.base+'/models'){
+      keyCalls++;assert.equal(options.headers.Authorization,'Bearer '+key);
+      return Response.json({data:['fresh-chat','gpt-foreign-fixture','claude-foreign-fixture','gemini-foreign-fixture']});
+    }
+    assert.equal(options.headers,undefined);
+    return url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details();
+  }});
+  f.setConfig({...base,key});
+  try{
+    await f.controller.refresh();assert.equal(keyCalls,1);
+    assert.deepEqual(f.controller.getState().list,['fresh-chat','gpt-foreign-fixture','claude-foreign-fixture','gemini-foreign-fixture']);
+    assert.equal(f.controller.getState().source,'官网实时目录 + Key 目录');
+    assert.match(f.status.textContent,/Key 目录返回 3 个 GPT \/ Claude \/ Gemini/);
+    assert.ok(!JSON.stringify([...f.values]).includes(key));
+  }finally{f.controller.dispose();}
+});
+
+test('a key returning only domestic models is distinguished from a failed request and no foreign access is invented',async()=>{
+  const f=fixture({fetchImpl:async url=>url===base.base+'/models'||url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details()});
+  f.setConfig({...base,key:'domestic-only-fixture-key'});
+  try{
+    await f.controller.refresh();assert.deepEqual(f.controller.getState().list,['fresh-chat']);
+    assert.match(f.status.textContent,/当前 Key 返回的目录不含 GPT \/ Claude \/ Gemini/);
+    assert.doesNotMatch(f.status.textContent,/Key 目录读取失败/);
+  }finally{f.controller.dispose();}
+});
+
+test('key network failure retries and recovers even when the public catalog succeeded',async()=>{
+  let keyCalls=0;
+  const f=fixture({retryMs:20,transportOptions:{retries:0},fetchImpl:async url=>{
+    if(url===base.base+'/models')return ++keyCalls===1?new Response('',{status:503}):Response.json({data:['gpt-foreign-fixture']});
+    return url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details();
+  }});
+  f.setConfig({...base,key:'retry-fixture-key'});
+  try{
+    await f.controller.refresh();assert.equal(f.controller.getState().source,'官网实时目录');
+    assert.match(f.status.textContent,/Key 目录读取失败.*HTTP 503/);assert.match(f.status.textContent,/将自动重试/);
+    await until(()=>f.controller.getState().list.includes('gpt-foreign-fixture'));
+    assert.equal(keyCalls,2);assert.doesNotMatch(f.status.textContent,/读取失败/);
+  }finally{f.controller.dispose();}
+});
+
+test('a rejected key is reported without a recurring automatic retry or a claim that its cache is live',async()=>{
+  let healthy=true,keyCalls=0;
+  const f=fixture({retryMs:10,fetchImpl:async url=>{
+    if(url===base.base+'/models'){keyCalls++;return healthy?Response.json({data:['gpt-foreign-fixture']}):new Response('',{status:403});}
+    return url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details();
+  }});
+  f.setConfig({...base,key:'cached-fixture-key'});
+  try{
+    await f.controller.refresh();healthy=false;await f.controller.refresh();
+    assert.ok(f.controller.getState().list.includes('gpt-foreign-fixture'));
+    assert.equal(f.controller.getState().source,'官网实时目录 + Key 缓存');
+    assert.match(f.status.textContent,/Key 目录读取失败.*HTTP 403/);assert.match(f.status.textContent,/来自缓存，非实时/);
+    await wait(45);assert.equal(keyCalls,2);
+  }finally{f.controller.dispose();}
+});
+
+test('public success remains visibly incomplete while the key request is pending',async()=>{
+  let resolveKey;const keyResponse=new Promise(resolve=>{resolveKey=resolve;});
+  const f=fixture({fetchImpl:async url=>url===base.base+'/models'?keyResponse:url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details()});
+  f.setConfig({...base,key:'pending-fixture-key'});
+  try{
+    const pending=f.controller.refresh();await until(()=>f.controller.getState().source==='官网实时目录');
+    assert.match(f.status.textContent,/正在读取当前 Key 目录/);
+    resolveKey(Response.json({data:['gemini-foreign-fixture']}));await pending;
+    assert.ok(f.controller.getState().list.includes('gemini-foreign-fixture'));
+    assert.doesNotMatch(f.status.textContent,/正在读取/);
+  }finally{f.controller.dispose();}
+});
+
+test('switching keys never mixes private foreign models from a previous key into the new catalog',async()=>{
+  const f=fixture({fetchImpl:async(url,options)=>{
+    if(url===base.base+'/models')return Response.json({data:options.headers.Authorization==='Bearer overseas-fixture'?['gpt-foreign-fixture']:['fresh-chat']});
+    return url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details();
+  }});
+  try{
+    f.setConfig({...base,key:'overseas-fixture'});await f.controller.refresh();assert.ok(f.controller.getState().list.includes('gpt-foreign-fixture'));
+    f.setConfig({...base,key:'domestic-fixture'});await f.controller.refresh();
+    assert.deepEqual(f.controller.getState().list,['fresh-chat']);assert.match(f.status.textContent,/目录不含 GPT/);
   }finally{f.controller.dispose();}
 });
 test('offline cache stays explicitly non-live and automatically recovers without a manual refresh',async()=>{
