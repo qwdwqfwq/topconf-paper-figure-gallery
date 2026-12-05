@@ -90,8 +90,8 @@ readme = f"""<div align="center">
 ![Years](https://img.shields.io/badge/years-2023--2025-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
-[![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](IMAGES_POLICY.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](docs/IMAGES_POLICY.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
 ![Last commit](https://img.shields.io/github/last-commit/{USER}/{REPO})
 ![Stars](https://img.shields.io/github/stars/{USER}/{REPO}?style=social)
 
@@ -103,7 +103,7 @@ HTML/CSS/JS, no build step, works offline.
 一个可搜索、可筛选的 Figure 1 / Teaser 画廊，纯静态、零构建、双击即开。
 
 [🌐 Live gallery 在线画廊]({PAGES}) · [📚 Methodology 数据与方法](docs/METHODOLOGY.md) ·
-[⚖️ Image policy 版权 / 下架](IMAGES_POLICY.md) · [🤝 Contributing 贡献指南](CONTRIBUTING.md)
+[⚖️ Image policy 版权 / 下架](docs/IMAGES_POLICY.md) · [🤝 Contributing 贡献指南](.github/CONTRIBUTING.md) · [📁 文档目录](docs/README.md)
 
 </div>
 
@@ -149,12 +149,12 @@ back to its source paper and records venue, year, authors and a visual-pattern t
 
 The easiest way is to open a **[Suggest a figure](https://github.com/{USER}/{REPO}/issues/new?template=add-figure-request.md)**
 issue with the paper link — no coding required. If you'd like to open a PR,
-[CONTRIBUTING.md](CONTRIBUTING.md) describes the metadata format and the quality bar.
+[CONTRIBUTING.md](.github/CONTRIBUTING.md) describes the metadata format and the quality bar.
 Community contributions (new papers, better crops, new venues such as CHI / RSS / CoRL)
 are the intended growth path after the 2023–2025 baseline.
 
 Image files remain attributed to their authors and publishers; see
-[IMAGES_POLICY.md](IMAGES_POLICY.md) for the educational-use and 72-hour takedown policy.
+[IMAGES_POLICY.md](docs/IMAGES_POLICY.md) for the educational-use and 72-hour takedown policy.
 
 ---
 
@@ -256,7 +256,10 @@ python -m http.server 8000
 │   ├── figures.json         # 画廊唯一权威清单：标题/作者/模式/链接/来源
 │   └── pool/                # 全量候选论文池（复现用）
 ├── scripts/                 # 完整数据管线（见 docs/METHODOLOGY.md）
-├── docs/                    # 方法文档、banner、演示 GIF
+├── docs/                    # 文档入口：docs/README.md
+│   ├── i18n/                # English / Français / Русский / 한국어 / 日本語
+│   ├── operations/          # 历史运维记录
+│   └── *.md                 # 方法、更新记录与图片版权说明
 └── .github/workflows/       # GitHub Pages 自动部署
 ```
 
@@ -296,7 +299,7 @@ python scripts/sheet_qa.py 31
 
 欢迎补图、修标签、修 bug、扩展新会议。**不会写代码也没关系**：直接开一个
 [Suggest a figure](https://github.com/{USER}/{REPO}/issues/new?template=add-figure-request.md)
-Issue，贴上论文链接和你推荐的图即可，维护者会处理。提 PR 前请先看 [CONTRIBUTING.md](CONTRIBUTING.md)，
+Issue，贴上论文链接和你推荐的图即可，维护者会处理。提 PR 前请先看 [CONTRIBUTING.md](.github/CONTRIBUTING.md)，
 特别注意**收录标准**：不要纯照片墙和默认图表。提 PR 即代表你确认图片来自正式出版论文、
 且仅用于署名的学术参考。
 
@@ -306,7 +309,7 @@ Issue，贴上论文链接和你推荐的图即可，维护者会处理。提 PR
 ICLR / ICML(PMLR) / NeurIPS / CVPR(CVF) / ACL Anthology 正式出版论文多为 CC BY 4.0，
 AAAI 论文版权归 AAAI 与作者所有（fair-use 学术参考）。
 版权方若要求下架，请提 Issue 或邮件 **939123836@qq.com**，核实后 72 小时内删除。
-详见 [IMAGES_POLICY.md](IMAGES_POLICY.md)。
+详见 [IMAGES_POLICY.md](docs/IMAGES_POLICY.md)。
 
 ## 📌 引用
 

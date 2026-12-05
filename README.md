@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center">🌐 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <strong>简体中文</strong> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.ja.md">日本語</a></p>
 
 <img src="docs/banner.jpg" alt="顶会论文主图灵感画廊横幅" width="920">
 
@@ -39,12 +39,12 @@
 ![Years](https://img.shields.io/badge/years-2023--2026-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
-[![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](IMAGES_POLICY.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](docs/IMAGES_POLICY.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](.github/CONTRIBUTING.md)
 ![Last commit](https://img.shields.io/github/last-commit/qwdwqfwq/topconf-paper-figure-gallery)
 ![Stars](https://img.shields.io/github/stars/qwdwqfwq/topconf-paper-figure-gallery?style=social)
 
-<p align="center">🌐 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <strong>简体中文</strong> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.ja.md">日本語</a></p>
 
 <p align="center">
   <a href="https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery"><img src="https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery/star/new_badge.svg" alt="AtomGit G-Star selected by" height="80" align="middle"></a>
@@ -58,7 +58,7 @@
 一个可搜索、可筛选的 Figure 1 / Teaser 画廊。纯静态、零构建、可离线打开。
 
 [🌐 在线画廊](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/) · [🛠️ FigureForge 画图](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/forge) · [🎬 演示视频](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [📚 数据与方法](docs/METHODOLOGY.md) ·
-[⚖️ 版权 / 下架](IMAGES_POLICY.md) · [🤝 贡献指南](CONTRIBUTING.md)
+[⚖️ 版权 / 下架](docs/IMAGES_POLICY.md) · [🤝 贡献指南](.github/CONTRIBUTING.md) · [📁 文档目录](docs/README.md)
 
 </div>
 
@@ -168,9 +168,9 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
 ### 补充论文或图片
 
-不会写代码也可以：开一个 [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/issues/new?template=add-figure-request.md) Issue，贴上论文链接。提 PR 前看 [CONTRIBUTING.md](CONTRIBUTING.md)，含元数据格式和收录标准。欢迎 CHI / RSS / CoRL 等新会议。
+不会写代码也可以：开一个 [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/issues/new?template=add-figure-request.md) Issue，贴上论文链接。提 PR 前看 [CONTRIBUTING.md](.github/CONTRIBUTING.md)，含元数据格式和收录标准。欢迎 CHI / RSS / CoRL 等新会议。
 
-图片版权归原作者和出版方；教育用途与 72 小时下架政策见 [IMAGES_POLICY.md](IMAGES_POLICY.md)。
+图片版权归原作者和出版方；教育用途与 72 小时下架政策见 [IMAGES_POLICY.md](docs/IMAGES_POLICY.md)。
 
 ---
 
@@ -228,7 +228,10 @@ python -m http.server 8000
 │   ├── figures.json         # 画廊唯一权威清单
 │   └── pool/                # 全量候选论文池
 ├── scripts/                 # 数据管线，见 docs/METHODOLOGY.md
-├── docs/                    # 方法文档、banner、演示
+├── docs/                    # 文档入口：docs/README.md
+│   ├── i18n/                # English / Français / Русский / 한국어 / 日本語
+│   ├── operations/          # 历史运维记录
+│   └── *.md                 # 方法、更新记录与图片版权说明
 ├── forge/                   # FigureForge：浏览器端检索与初稿生成
 └── .github/workflows/       # GitHub Pages 自动部署
 ```
@@ -261,7 +264,7 @@ python scripts/sheet_qa.py 31         # 随机抽样复核
 
 ## ⚠️ 版权
 
-图片版权归原作者与出版方，本仓库仅作非商业教育、研究用途的署名索引。ICLR / ICML(PMLR) / NeurIPS / CVPR(CVF) / ACL 正式出版论文多为 CC BY 4.0；AAAI 论文为 fair-use 学术参考。如需下架，请提 Issue 或邮件 **939123836@qq.com**，核实后 72 小时内删除。详见 [IMAGES_POLICY.md](IMAGES_POLICY.md)。
+图片版权归原作者与出版方，本仓库仅作非商业教育、研究用途的署名索引。ICLR / ICML(PMLR) / NeurIPS / CVPR(CVF) / ACL 正式出版论文多为 CC BY 4.0；AAAI 论文为 fair-use 学术参考。如需下架，请提 Issue 或邮件 **939123836@qq.com**，核实后 72 小时内删除。详见 [IMAGES_POLICY.md](docs/IMAGES_POLICY.md)。
 
 ## 📌 引用
 

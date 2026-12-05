@@ -25,5 +25,5 @@ labels: figure-request
 
 ---
 
-收录标准（详见 [CONTRIBUTING.md](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/blob/main/CONTRIBUTING.md)）：
+收录标准（详见 [CONTRIBUTING.md](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/blob/main/.github/CONTRIBUTING.md)）：
 只收体现作者排版与设计投入的主图，不收纯结果照片墙、默认样式图表、纯表格与软件截图。

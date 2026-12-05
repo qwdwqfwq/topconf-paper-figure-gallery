@@ -8,7 +8,7 @@
 
 - 想推荐某篇论文 / 某张主图：开一个 **[Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/issues/new?template=add-figure-request.md)** Issue，贴上论文链接（最好注明是 Figure 1 / Teaser），维护者会按收录标准评估并处理。
 - 发现某张图裁剪不完整、标错作者或标签：直接开 Bug report Issue，注明图片 id（卡片灯箱里可见，形如 `neurips2024-19`）。
-- 版权问题：使用 Image removal request 模板，见 [IMAGES_POLICY.md](IMAGES_POLICY.md)。
+- 版权问题：使用 Image removal request 模板，见 [IMAGES_POLICY.md](../docs/IMAGES_POLICY.md)。
 
 **方式二：直接提 PR**
 
@@ -48,7 +48,7 @@ python -m http.server 8000   # 然后访问 http://localhost:8000
 
 - 网页是纯静态的：`index.html` + `assets/`，数据在 `assets/figures.js`（由 `data/figures.json` 生成）。
 - 修改数据后重新装配：`python scripts/assemble_gallery.py 1000`，再 `python scripts/clean_stale.py`
-  （完整管线见 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)）。
+  （完整管线见 [docs/METHODOLOGY.md](../docs/METHODOLOGY.md)）。
 
 ## 提交规范
 
@@ -62,4 +62,4 @@ python -m http.server 8000   # 然后访问 http://localhost:8000
 ## 版权
 
 提交即表示你理解图片版权归原作者所有；发现侵权请按
-[IMAGES_POLICY.md](IMAGES_POLICY.md) 的下架流程处理。
+[IMAGES_POLICY.md](../docs/IMAGES_POLICY.md) 的下架流程处理。

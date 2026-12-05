@@ -4,7 +4,7 @@
 
 The original code, scripts, website, data-processing tools, documentation, and visual design created for this repository are copyright © 2026 Top-Conf Figure Gallery contributors, unless a file states otherwise.
 
-The code in this repository is licensed under the MIT License. The complete license text and its conditions are in [`LICENSE`](LICENSE).
+The code in this repository is licensed under the MIT License. The complete license text and its conditions are in [`LICENSE`](../LICENSE).
 
 ## Third-party figures and paper materials
 
@@ -16,7 +16,7 @@ This repository does not grant permission to redistribute third-party figures, u
 
 When copying, forking, mirroring, modifying, or redistributing this repository, please:
 
-1. retain [`LICENSE`](LICENSE), this [`NOTICE.md`](NOTICE.md), and the original copyright and attribution notices;
+1. retain [`LICENSE`](../LICENSE), this [`NOTICE.md`](NOTICE.md), and the original copyright and attribution notices;
 2. clearly identify substantial modifications and state that the resulting project is an independent fork or derivative;
 3. do not claim that the original project, its code, its data curation, or its documentation was created by the redistributor; and
 4. preserve the paper, author, publisher, and source attribution attached to third-party materials.

@@ -18,4 +18,4 @@ labels: removal-request
 ---
 
 我们会在核实后 72 小时内删除对应图片及其在网页、README、数据文件中的全部引用，
-并在 CHANGELOG 中记录。详见 IMAGES_POLICY.md。
+并在 [CHANGELOG](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/blob/main/docs/CHANGELOG.md) 中记录。详见 [图片使用政策](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/blob/main/docs/IMAGES_POLICY.md)。
