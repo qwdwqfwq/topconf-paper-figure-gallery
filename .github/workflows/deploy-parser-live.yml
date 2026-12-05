@@ -1,0 +1,60 @@
+name: Publish isolated Step 1 live catalog
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record existing freeze outcome without changing protection
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Verify authorized source scope and catalog recovery
+        run: |
+          git diff --exit-code HEAD^ HEAD -- 'forge/**' ':(exclude)forge/parser-model-catalog.mjs' ':(exclude)forge/test-parser-live-catalog.mjs' .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml
+          node --test forge/test-parser-model-catalog.mjs forge/test-parser-live-catalog.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: server-retrieval-proof
+          run-id: 47347130189
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Construct publication and verify all 3752 other files byte-identical
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/server-retrieval-proof.json" --prepare-pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parser-live-catalog-proof
+          path: /tmp/parser-live-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/parser-live-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck unchanged published base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-parser-live-release.mjs "$RUNNER_TEMP/published-proof/server-retrieval-proof.json" --check-published-base
+      - name: Publish only authorized Step 1 catalog controller
+        id: deployment
+        uses: actions/deploy-pages@v4

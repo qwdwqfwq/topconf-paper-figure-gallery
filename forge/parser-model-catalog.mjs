@@ -48,13 +48,13 @@ const messages={
 
 export function createParserModelCatalog({select,status,readConfig,readSaved,isParserModel,onLiveModels=()=>{},
   storage=globalThis.localStorage,fetchImpl=globalThis.fetch,transportOptions={},debounceMs=650,
-  language=()=>document.documentElement.lang,now=()=>Date.now(),autoRefreshMs=300000}){
-  let revision=0,scheduled,lastIdentity='',state,lastRefresh=0,officialKinds={};
+  language=()=>document.documentElement.lang,now=()=>Date.now(),autoRefreshMs=300000,retryMs=2000}){
+  let revision=0,scheduled,lastIdentity='',state,lastRefresh=0,officialKinds={},retryTimer,retryAttempt=0,failedOfficial=false,disposed=false;
   const display=createModelListDisplay(select,language);
   const inflight=new Map();
   const text=(zh,en)=>String(language()).startsWith('en')?en:zh;
   const identity=c=>JSON.stringify([c.provider,c.base,c.proto,c.key]); // Memory only; never persisted.
-  const current=(id,version)=>version===revision&&identity(readConfig())===id;
+  const current=(id,version)=>!disposed&&version===revision&&identity(readConfig())===id;
   const parserList=list=>[...new Set(list.filter(id=>Object.hasOwn(officialKinds,id)?officialKinds[id]==='chat':isParserModel(id)))];
   const cacheKey=async id=>{
     if(!globalThis.crypto?.subtle)return null;
@@ -82,7 +82,8 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
     };
   }
   async function refreshOfficial(config,id,version){
-    const fallback=initial(config),publicKey='ff_step3_official_v1_'+config.provider;
+    // Step 1 owns this cache; never change the shared Step 3 catalog cache.
+    const fallback=initial(config),publicKey=config.provider==='nonelinear'?'ff_parser_official_v2_nonelinear':'ff_step3_official_v1_'+config.provider;
     let publicResult,keyResult,publicCache,keyCache,fingerprint;
     const valid=cache=>cache&&now()-cache.updated>=0&&now()-cache.updated<24*60*60*1000;
     try{
@@ -99,20 +100,63 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
       const published=publicResult?.ok?publicResult:publicCache,permitted=keyResult?.ok?keyResult:keyCache;
       officialKinds=published?.kinds||{};
       const list=parserList([...(published?.list||[]),...(permitted?.list||[])]);
-      const source=publicResult?.ok?text('官网实时目录 + Key 目录','Live official catalog + key catalog'):
+      const source=publicResult?.ok?(keyResult?.ok?text('官网实时目录 + Key 目录','Live official catalog + key catalog'):
+        keyCache?text('官网实时目录 + Key 缓存','Live official catalog + cached key catalog'):text('官网实时目录','Live official catalog')):
         publicCache?text('官网缓存（非实时）','Official cache (not live)'):
         keyResult?.ok?text('Key 实时目录','Live key catalog'):keyCache?text('Key 缓存（非实时）','Key cache (not live)'):fallback.source;
       const message=publicResult?.ok?text(`已同步官网最新目录：${list.length} 个解析模型。`,`Official catalog synchronized: ${list.length} parser models.`):
-        publicResult?text('官网目录暂时无法读取，显示上次目录或预设模型。','Official catalog unavailable; showing the last catalog or presets.'):
+        publicResult?(config.provider==='nonelinear'?text('官网目录暂时无法读取，显示缓存或预设模型；将自动重试，网络恢复后自动同步。','Official catalog unavailable; showing cached models or presets. Retrying automatically and when connectivity returns.'):
+          text('官网目录暂时无法读取，显示上次目录或预设模型。','Official catalog unavailable; showing the last catalog or presets.')):
         text('正在同步官网最新目录…','Synchronizing the official catalog…');
       render(config,source,list.length?list:fallback.list,message+' '+permissionNote());
     }
     if(!current(id,version))return;
     show();
+    async function publicCatalog(){
+      const timeoutMs=transportOptions.officialTimeoutMs||6000;
+      if(config.provider!=='nonelinear')return fetchOfficialCatalog(config,{fetchImpl,timeoutMs});
+      const relay='https://analysis.topconf-paper-figure-gallery.cn/providers/';
+      // The official API currently allows CORS only from its own website. The
+      // existing gallery relay forwards these public GETs without credentials.
+      const metadata=fetchOfficialCatalog(config,{timeoutMs,fetchImpl:(url,options)=>{
+        const target=new URL(url);
+        return fetchImpl(target.hostname==='nonelinear.com.cn'?relay+'nonelinear/models'+target.search:url,options);
+      }});
+      const api=(async()=>{
+        for(const url of [relay+'nonelinear-api/v1/models','https://api.nonelinear.com.cn/v1/models']){
+          const controller=new AbortController();let timer;
+          try{
+            const work=(async()=>{
+              const response=await fetchImpl(url,{method:'GET',credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:controller.signal});
+              if(!response.ok)throw new Error('http-'+response.status);
+              return normalizeModels(await response.json());
+            })();
+            const list=await Promise.race([work,new Promise((_,reject)=>{timer=setTimeout(()=>{controller.abort();reject(new Error('timeout'));},timeoutMs);})]);
+            return {ok:true,list};
+          }catch{}finally{clearTimeout(timer);}
+        }
+        return {ok:false};
+      })();
+      const [models,details]=await Promise.all([api,metadata]);
+      if(!models.ok)return details;
+      // API membership is authoritative; use the website's modality and order
+      // so image/audio models stay out of this paper parser's selector.
+      const available=new Set(models.list);
+      return {ok:true,list:[...new Set([...(details.ok?details.list:[]).filter(name=>available.has(name)),...models.list])],
+        kinds:details.ok?details.kinds:publicCache?.kinds||{}};
+    }
     await Promise.all([
-      fetchOfficialCatalog(config,{fetchImpl,timeoutMs:transportOptions.officialTimeoutMs||6000}).then(result=>{
+      publicCatalog().then(result=>{
         if(!current(id,version))return;
         publicResult=result;
+        if(config.provider==='nonelinear'){
+          failedOfficial=!result.ok;
+          if(result.ok)retryAttempt=0;
+          else if(retryMs>0){
+            retryTimer=setTimeout(()=>{if(current(id,version)&&globalThis.document?.visibilityState!=='hidden')refresh();},Math.min(retryMs*2**Math.min(retryAttempt++,5),60000));
+            retryTimer?.unref?.();
+          }
+        }
         if(result.ok)try{storage.setItem(publicKey,JSON.stringify({updated:now(),models:result.list,kinds:result.kinds,visual:result.visual}));}catch{}
         show();
       }),
@@ -125,7 +169,8 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
     ]);
   }
   async function refresh(){
-    clearTimeout(scheduled);
+    if(disposed)return;
+    clearTimeout(scheduled);clearTimeout(retryTimer);
     const version=++revision,config=readConfig(),id=identity(config);lastRefresh=now();officialKinds={};
     onLiveModels(null);
     const initialState=initial(config);
@@ -163,16 +208,19 @@ export function createParserModelCatalog({select,status,readConfig,readSaved,isP
       render(config,source,fallback,text(...reason)+'。'+text('当前显示'+source+'；可点击“刷新模型列表”重试。',' Showing '+source+'; click “Refresh models” to retry.')+' '+permissionNote());
     }
   }
-  const checkFreshness=()=>{if(globalThis.document?.visibilityState!=='hidden'&&officialCatalogUrls(readConfig()).length&&now()-lastRefresh>=60000)refresh();};
+  const checkFreshness=()=>{if(!disposed&&globalThis.document?.visibilityState!=='hidden'&&officialCatalogUrls(readConfig()).length&&(failedOfficial||now()-lastRefresh>=60000))refresh();};
+  const online=()=>{if(!disposed&&readConfig().provider==='nonelinear'&&officialCatalogUrls(readConfig()).length)refresh();};
   const timer=autoRefreshMs>0?setInterval(checkFreshness,autoRefreshMs):null;
   timer?.unref?.();
   globalThis.addEventListener?.('focus',checkFreshness);
+  globalThis.addEventListener?.('online',online);
   globalThis.document?.addEventListener('visibilitychange',checkFreshness);
   return {
     refresh,
-    dispose(){++revision;display.dispose();clearTimeout(scheduled);clearInterval(timer);globalThis.removeEventListener?.('focus',checkFreshness);globalThis.document?.removeEventListener('visibilitychange',checkFreshness);},
+    dispose(){disposed=true;++revision;display.dispose();clearTimeout(scheduled);clearTimeout(retryTimer);clearInterval(timer);globalThis.removeEventListener?.('focus',checkFreshness);globalThis.removeEventListener?.('online',online);globalThis.document?.removeEventListener('visibilitychange',checkFreshness);},
     schedule(){
-      ++revision;clearTimeout(scheduled);onLiveModels(null);officialKinds={};
+      if(disposed)return;
+      ++revision;clearTimeout(scheduled);clearTimeout(retryTimer);retryAttempt=0;failedOfficial=false;onLiveModels(null);officialKinds={};
       const config=readConfig(),preview=initial(config);
       render(config,preview.source,preview.list,text('设置已更新，即将刷新解析模型…','Settings updated; refreshing parser models shortly…')+' '+permissionNote());
       scheduled=setTimeout(refresh,debounceMs);

@@ -1,0 +1,98 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {createParserModelCatalog} from './parser-model-catalog.mjs';
+
+const base={provider:'nonelinear',base:'https://api.nonelinear.com.cn/v1',key:'',proto:'oai',defaults:['saved-chat'],snapshotAllowed:false};
+const relay='https://analysis.topconf-paper-figure-gallery.cn/providers/';
+const table=(rows)=>({headers:Array(11).fill('column'),total:rows.length,data:rows.map(([id,kind])=>[id,...Array(9).fill(''),kind])});
+const details=()=>Response.json(table([['fresh-chat','LLM'],['fresh-image','image'],['website-only-old','LLM'],['fresh-audio','audio']]));
+const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function until(predicate){for(let i=0;i<100;i++){if(predicate())return;await wait(5);}assert.fail('Expected catalog transition');}
+function fixture(options={}){
+  const doc=Object.assign(new EventTarget(),{createElement:()=>({append(){}})});
+  const select=Object.assign(new EventTarget(),{ownerDocument:doc,value:'',getAttribute:()=>null,replaceChildren(){this.value='';},append(){}});
+  const status={dataset:{},textContent:''},values=new Map(),writes=[];
+  let config={...base};
+  const controller=createParserModelCatalog({select,status,readConfig:()=>config,readSaved:()=> 'saved-chat',language:()=> 'zh',
+    isParserModel:id=>!id.includes('image')&&!id.includes('audio'),autoRefreshMs:0,retryMs:0,
+    storage:{getItem:key=>values.get(key),setItem:(key,value)=>{writes.push(key);values.set(key,value);}},...options});
+  return {controller,status,select,values,writes,setConfig:value=>{config=value;}};
+}
+test('no-key discovery uses the official API through the relay, with website modality and API membership',async()=>{
+  const calls=[];
+  const f=fixture({fetchImpl:async(url,options)=>{
+    calls.push(url);assert.equal(options.credentials,'omit');assert.equal(options.cache,'no-store');assert.equal(options.headers,undefined);
+    if(url===relay+'nonelinear-api/v1/models')return Response.json({data:['fresh-chat','fresh-image','fresh-audio','brand-new-chat']});
+    assert.equal(url,relay+'nonelinear/models?offset=0&limit=500');return details();
+  }});
+  try{
+    await f.controller.refresh();
+    assert.equal(calls.length,2);
+    assert.deepEqual(f.controller.getState().list,['fresh-chat','brand-new-chat']);
+    assert.equal(f.controller.getState().source,'官网实时目录');assert.equal(f.select.value,'saved-chat');
+    assert.deepEqual(f.writes,['ff_parser_official_v2_nonelinear']);
+  }finally{f.controller.dispose();}
+});
+test('a failed key catalog cannot prevent live public discovery or claim a successful key catalog',async()=>{
+  const key='private-fixture-key';
+  const f=fixture({fetchImpl:async(url)=>url===base.base+'/models'?new Response('',{status:401}):url.includes('nonelinear-api')?Response.json({data:['fresh-chat']}):details()});
+  f.setConfig({...base,key});
+  try{
+    await f.controller.refresh();assert.equal(f.controller.getState().source,'官网实时目录');
+    assert.deepEqual(f.controller.getState().list,['fresh-chat']);
+    assert.ok(!JSON.stringify([...f.values]).includes(key));assert.ok(!f.status.textContent.includes(key));
+  }finally{f.controller.dispose();}
+});
+test('offline cache stays explicitly non-live and automatically recovers without a manual refresh',async()=>{
+  let healthy=false;
+  const f=fixture({retryMs:20,fetchImpl:async url=>{if(!healthy)throw Error('network');return url.includes('/v1/models')?Response.json({data:['fresh-chat']}):details();}});
+  const shared=JSON.stringify({updated:Date.now(),models:['step3-only']});
+  f.values.set('ff_step3_official_v1_nonelinear',shared);
+  f.values.set('ff_parser_official_v2_nonelinear',JSON.stringify({updated:Date.now(),models:['cached-chat'],kinds:{'cached-chat':'chat'}}));
+  try{
+    await f.controller.refresh();assert.equal(f.controller.getState().source,'官网缓存（非实时）');assert.match(f.status.textContent,/自动重试/);
+    healthy=true;await until(()=>f.controller.getState().source==='官网实时目录');
+    assert.deepEqual(f.controller.getState().list,['fresh-chat']);assert.equal(f.values.get('ff_step3_official_v1_nonelinear'),shared);
+  }finally{f.controller.dispose();}
+});
+test('public API failure falls back to a live official website instead of a stale snapshot',async()=>{
+  const f=fixture({fetchImpl:async url=>{if(url.includes('/v1/models'))throw Error('CORS');return details();}});
+  try{await f.controller.refresh();assert.equal(f.controller.getState().source,'官网实时目录');assert.deepEqual(f.controller.getState().list,['fresh-chat','website-only-old']);}
+  finally{f.controller.dispose();}
+});
+test('public API remains live when the website metadata endpoint is unavailable',async()=>{
+  const f=fixture({fetchImpl:async url=>{if(!url.includes('/v1/models'))throw Error('offline metadata');return Response.json({data:['brand-new-chat','fresh-image']});}});
+  try{await f.controller.refresh();assert.equal(f.controller.getState().source,'官网实时目录');assert.deepEqual(f.controller.getState().list,['brand-new-chat']);}
+  finally{f.controller.dispose();}
+});
+test('public fetch and body deadlines are bounded, and dispose cancels pending retry',async()=>{
+  for(const phase of ['fetch','body']){
+    let calls=0;const never=new Promise(()=>{});
+    const f=fixture({retryMs:25,transportOptions:{officialTimeoutMs:12},fetchImpl:async url=>{
+      calls++;return phase==='fetch'?never:{ok:true,json:()=>never,text:()=>never};
+    }});
+    const started=Date.now();await f.controller.refresh();assert.ok(Date.now()-started<400);
+    assert.match(f.status.textContent,/自动重试/);f.controller.dispose();
+    const before=calls;await wait(50);assert.equal(calls,before);
+  }
+});
+test('an old provider request cannot overwrite the new configuration or persist a stale result',async()=>{
+  let resolveApi;const api=new Promise(resolve=>{resolveApi=resolve;});
+  const f=fixture({fetchImpl:async url=>url.includes('/v1/models')?api:details()});
+  const pending=f.controller.refresh();await wait(0);
+  f.setConfig({...base,provider:'custom',base:'https://custom.invalid/v1',defaults:['custom-chat']});
+  await f.controller.refresh();resolveApi(Response.json({data:['fresh-chat']}));await pending;
+  try{assert.deepEqual(f.controller.getState().list,['custom-chat']);assert.equal(f.writes.length,0);}
+  finally{f.controller.dispose();}
+});
+test('connectivity restoration triggers immediate synchronization and dispose removes the listener',async()=>{
+  const events=new EventTarget(),originalAdd=globalThis.addEventListener,originalRemove=globalThis.removeEventListener;
+  globalThis.addEventListener=events.addEventListener.bind(events);globalThis.removeEventListener=events.removeEventListener.bind(events);
+  let healthy=false,calls=0;
+  const f=fixture({fetchImpl:async url=>{calls++;if(!healthy)throw Error('offline');return url.includes('/v1/models')?Response.json({data:['fresh-chat']}):details();}});
+  try{
+    await f.controller.refresh();healthy=true;events.dispatchEvent(new Event('online'));
+    await until(()=>f.controller.getState().source==='官网实时目录');f.controller.dispose();
+    const before=calls;events.dispatchEvent(new Event('online'));await wait(5);assert.equal(calls,before);
+  }finally{f.controller.dispose();globalThis.addEventListener=originalAdd;globalThis.removeEventListener=originalRemove;}
+});
