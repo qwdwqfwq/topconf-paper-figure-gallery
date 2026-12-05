@@ -5,6 +5,14 @@
 <img src="docs/banner.jpg" alt="顶会论文主图灵感画廊横幅" width="920">
 
 # 🎨 顶会论文主图灵感画廊
+
+<a href="https://www.star-history.com/qwdwqfwq/topconf-paper-figure-gallery">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=qwdwqfwq/topconf-paper-figure-gallery&amp;type=trending&amp;theme=dark" />
+    <img alt="GitHub Trending · Repository of the Day" src="https://api.star-history.com/badge?repo=qwdwqfwq/topconf-paper-figure-gallery&amp;type=trending" />
+  </picture>
+</a>
+
 ### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
 
 ### 💖 寻求赞助与资源支持
