@@ -117,7 +117,7 @@ Décrivez votre article et utilisez 3 452 figures comme références de composit
 
    ![Dessiner avec FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **Exporter pour modifier** : choisissez pptx, vsdx, svg ou draw.io.
+5. **Exporter pour modifier** : choisissez pptx, vsdx, svg ou draw.io. Utilisez le modèle GPT de la galerie pour une reproduction d’une très grande fidélité.
 
 > FigureForge s’appuie sur des figures de conférence pour conserver la grille des panneaux, la narration comparative et une palette sobre.
 

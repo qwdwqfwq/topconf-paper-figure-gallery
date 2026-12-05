@@ -117,7 +117,7 @@ Describe your paper and use 3,452 conference figures as layout references for yo
 
    ![Draw with FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
 
-5. **Export for editing**: Choose pptx, vsdx, svg, or draw.io.
+5. **Export for editing**: Choose pptx, vsdx, svg, or draw.io. Use the gallery's GPT model for extremely high-fidelity replication.
 
 > FigureForge uses top-conference figures as layout references to preserve panel grids, comparison narratives and restrained palettes in the draft.
 
