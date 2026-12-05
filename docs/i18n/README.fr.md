@@ -103,7 +103,7 @@ Décrivez votre article et utilisez 3 452 figures comme références de composit
 
 **[▶ Démonstration complète · 3 min 23 · avec son](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
-[![Démonstration complète · 3 min 23 · avec son](../../assets/figureforge-demo-poster-en.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
+[![Démonstration complète · 3 min 23 · avec son](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
 1. **Décrire l’article :** collez titre et résumé, importez un PDF que le modèle de l’étape 1 lit pour résumer les sections pertinentes, ou décrivez entrée → méthode → sortie.
 

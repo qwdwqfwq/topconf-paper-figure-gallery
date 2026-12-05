@@ -103,7 +103,7 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
 **[▶ 完全デモ動画 · 3分23秒 · 音声あり](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
-[![完全デモ動画 · 3分23秒 · 音声あり](../../assets/figureforge-demo-poster-en.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
+[![完全デモ動画 · 3分23秒 · 音声あり](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
 1. **論文を入力：** タイトルと要旨を貼り付けるか、PDFをアップロードしてステップ1のモデルに概要・構造・処理・結果の関連箇所を要約させます。「入力 → 手法 → 出力」を一文で書いても構いません。
 

@@ -103,7 +103,7 @@ Describe your paper and use 3,452 conference figures as layout references for yo
 
 **[▶ Full demo video · 3:23 · with audio](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
-[![Full demo video · 3:23 · with audio](../../assets/figureforge-demo-poster-en.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
+[![Full demo video · 3:23 · with audio](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
 1. **Describe the paper:** paste the title and abstract, upload a PDF for the Step 1 model to read and summarize relevant overview, architecture, pipeline and results sections, or state the input → method → output story.
 

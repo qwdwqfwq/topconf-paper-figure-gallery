@@ -103,7 +103,7 @@
 
 **[▶ Полная демонстрация · 3:23 · со звуком](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
-[![Полная демонстрация · 3:23 · со звуком](../../assets/figureforge-demo-poster-en.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
+[![Полная демонстрация · 3:23 · со звуком](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
 1. **Опишите статью:** вставьте название и аннотацию, загрузите PDF для чтения моделью первого шага и резюме нужных разделов либо опишите вход → метод → выход.
 

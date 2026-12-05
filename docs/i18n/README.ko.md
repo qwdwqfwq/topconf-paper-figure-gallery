@@ -103,7 +103,7 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
 **[▶ 전체 시연 영상 · 3분 23초 · 소리 포함](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
-[![전체 시연 영상 · 3분 23초 · 소리 포함](../../assets/figureforge-demo-poster-en.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
+[![전체 시연 영상 · 3분 23초 · 소리 포함](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
 1. **논문 입력:** 제목과 초록을 붙여 넣거나 PDF를 올려 1단계 모델이 개요·구조·흐름·결과 관련 부분을 요약하게 합니다. 입력 → 방법 → 출력을 한 문장으로 적어도 됩니다.
 

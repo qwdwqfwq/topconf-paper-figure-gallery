@@ -1,0 +1,62 @@
+name: Publish isolated demo video poster
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Record existing freeze outcome without changing protection
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Preserve all FigureForge files and existing protection
+        env:
+          ORIGINAL_OUTCOME: ${{ steps.original_lock.outcome }}
+        run: |
+          echo "Original freeze outcome = $ORIGINAL_OUTCOME; only the demo HTML poster reference and new image may change online." >> "$GITHUB_STEP_SUMMARY"
+          git diff --exit-code HEAD^ HEAD -- forge .github/forge-workflow-lock.json scripts/check-forge-workflow-lock.mjs .github/workflows/deploy.yml
+      - uses: actions/download-artifact@v4
+        with:
+          name: parser-live-catalog-proof
+          run-id: 47505143767
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Verify poster references and preserve every other published byte
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-demo-poster-release.mjs "$RUNNER_TEMP/published-proof/parser-live-proof.json" --prepare-pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: demo-poster-proof
+          path: /tmp/demo-poster-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/demo-poster-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck unchanged published base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-demo-poster-release.mjs "$RUNNER_TEMP/published-proof/parser-live-proof.json" --check-published-base
+      - name: Publish only the demo page and poster image
+        id: deployment
+        uses: actions/deploy-pages@v4
