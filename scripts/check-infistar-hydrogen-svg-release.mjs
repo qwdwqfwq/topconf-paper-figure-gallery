@@ -9,18 +9,18 @@ import {join,resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('..',import.meta.url));
 export const baseCommit='287a14cdc818506cd4177f511a33774fe7c8ac6f';
-const publishedCommit='287a14cdc818506cd4177f511a33774fe7c8ac6f';
-const baseRun=48768333825;
-const baseTree='a4a8ee76cb4ddfad1f0b02a09f18ae90e863bbed';
-const baseProofSha256='c4c563f504717808f2cb622a0661861b4b3ec363b965a3f9b54de8272ca59cf9';
+export const publishedCommit='8fbd44a5f727578fe29649c52ed6c5037df72354';
+const baseRun=48772254167;
+const baseTree='5606fa303ff5d39c4d909fc234511a7c236b65f8';
+const baseProofSha256='05e2acdb13db6e3a7cdd3f11a5bd7021957eb4ff0077f32f293160ae74ef4ee9';
 export const payload=["forge/index.html", "forge/infistar-hydrogen-svg.mjs"];
 export const allowed=[".github/workflows/deploy-infistar-hydrogen-svg.yml", "forge/index.html", "forge/infistar-hydrogen-svg.mjs", "forge/test-infistar-hydrogen-svg.cjs", "scripts/check-infistar-hydrogen-svg-release.mjs", "scripts/test-infistar-hydrogen-svg-release.mjs"];
 const reviewed={
-  ".github/workflows/deploy-infistar-hydrogen-svg.yml": "e0b21936d1a7e51027d7215bcb62351da445bb764b4be57f105f1b9aba615b55",
-  "forge/index.html": "6ecb0a9612ce494e80e0a58d86f5f40f1c50e6995b54d42e901cbf6734d0cce8",
-  "forge/infistar-hydrogen-svg.mjs": "d0dd996ce6f009eecc7095248cb76c3b73c51f893200283a83658bfbe6d4027f",
-  "forge/test-infistar-hydrogen-svg.cjs": "063723f6481f06e6f83d8f14644d67bb074379b3404f435737332a7850fffafd",
-  "scripts/test-infistar-hydrogen-svg-release.mjs": "6ca166ec4cd98a0382984738c309e00687f1b5a193b880315caeee460a20c56b"
+  ".github/workflows/deploy-infistar-hydrogen-svg.yml": "4eb19b76bc6c7063c2179a4fd6a654c9fd7378f772bc0d6209ee40d7e9cedb14",
+  "forge/index.html": "8080f31e0b9841b7beb423a3f121696ec3707d6e98ed457faae9ca133092862f",
+  "forge/infistar-hydrogen-svg.mjs": "eaf2aca6309ead5b2eeaae640ff279c0bccb650b7c2805c1342c869a178946dd",
+  "forge/test-infistar-hydrogen-svg.cjs": "75a7aa7fc68d08497d88086e9c060fb0d50696670b47a75882996299d233225d",
+  "scripts/test-infistar-hydrogen-svg-release.mjs": "fc2ab920115cc3dd271a28752ca7f6ba663860674157547824515db0e83e1607"
 };
 const gitBytes=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:40*1024*1024});
 const git=(...args)=>gitBytes(...args).toString().trim();
@@ -30,7 +30,7 @@ export function assertScope(paths){assert.deepEqual([...paths].sort(),allowed,'O
 export function assertArtifact(paths){assert.deepEqual([...paths].sort(),payload,'Every other published file must remain byte-identical');}
 export function verifyReviewed(path,bytes){assert.ok(reviewed[path],'Unreviewed path');assert.equal(createHash('sha256').update(normalized(bytes)).digest('hex'),reviewed[path],'Unreviewed content: '+path);}
 export function verifyPrevious(bytes){assert.equal(createHash('sha256').update(bytes).digest('hex'),baseProofSha256,'Previous publication proof changed');const p=JSON.parse(bytes);assert.equal(p.artifactTree,baseTree);assert.equal(p.allOtherPublishedBytesIdentical,true);return p;}
-export function patchPublishedEntry(original){
+function patchInitialEntry(original){
   let expected=normalized(original);
   const edits=[
    ["import {svgChatResponse} from './svg-chat-response.mjs?v=20261112';", "import {svgChatResponse} from './svg-chat-response.mjs?v=20261112';\nimport {hydrogenSvgBody,hydrogenSvgResponse} from './infistar-hydrogen-svg.mjs?v=20261211';"],
@@ -40,10 +40,25 @@ export function patchPublishedEntry(original){
   for(const [before,after] of edits){assert.equal(expected.split(before).length,2,'Entry anchor must be unique');expected=expected.replace(before,after);}
   return Buffer.from(expected);
 }
+export function patchPublishedEntry(original){
+ let expected=normalized(original);
+ const edits=[
+  [
+    "import {hydrogenSvgBody,hydrogenSvgResponse} from './infistar-hydrogen-svg.mjs?v=20261211';",
+    "import {hydrogenSvgBody,hydrogenSvgResponse,requestHydrogenSvg} from './infistar-hydrogen-svg.mjs?v=20261211-long-output';"
+  ],
+  [
+    "  }else{\n    let r;\n    try{ r = await postJSON(base,'/chat/completions',body,key); }",
+    "  }else if(hydrogen){\n    parsed=await requestHydrogenSvg({base,body,\n      parseXML:code=>new DOMParser().parseFromString(code,'image/svg+xml'),\n      chinese:(window.GAL_I18N?.lang||'en').startsWith('zh'),\n      onContinue:({segment})=>setGenNote((window.GAL_I18N?.lang||'en').startsWith('zh')\n        ? `正在接收 Gemini SVG 第 ${segment} 段（总预算 288000）...`\n        : `Receiving Gemini SVG segment ${segment} (total budget 288000)...`),\n      request:async(requestBase,path,payload)=>{\n        let response;\n        try{response=await postJSON(requestBase,path,payload,key);}\n        catch(e){\n          if(e.name==='TimeoutError') throw new Error(tt('svg.timeout'));\n          const diag=await diagnoseConnection(base,key,model);\n          throw new Error(diag || tt('svg.blocked'));\n        }\n        const text=await response.text();\n        if(!response.ok) throw new Error(friendlyHttp(response.status,text));\n        return new Response(text,{headers:response.headers});\n      }});\n  }else{\n    let r;\n    try{ r = await postJSON(base,'/chat/completions',body,key); }"
+  ]
+];
+ for(const [before,after] of edits){assert.equal(expected.split(before).length,2,'Entry anchor must be unique');expected=expected.replace(before,after);}
+ return Buffer.from(expected);
+}
 export function verifyPatch(path,original,candidate){
  verifyReviewed(path,candidate);
  assert.ok(payload.includes(path),'Only SVG entry and independent adapter are publishable');
- if(path==='forge/index.html') assert.equal(normalized(candidate),patchPublishedEntry(original).toString(),'Changes outside narrowly approved SVG entry');
+ if(path==='forge/index.html') assert.equal(normalized(candidate),patchPublishedEntry(patchInitialEntry(original)).toString(),'Changes outside narrowly approved SVG entry');
  else assert.equal(original.length,0,'Adapter must be new and independent');
 }
 

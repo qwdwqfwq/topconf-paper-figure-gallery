@@ -37,15 +37,15 @@ jobs:
         run: echo "Historical lock = $ORIGINAL_OUTCOME. Owner explicitly authorized only the Hydrogen SVG entry and adapter. Historical manifest and checker remain unchanged; separate exact patch guard enforces this authorization." >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/download-artifact@v4
         with:
-          name: step3-reference-proof
-          run-id: 48768333825
+          name: infistar-hydrogen-svg-proof
+          run-id: 48772254167
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-proof
       - name: Download pinned previous Pages bytes
         uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 48768333825
+          run-id: 48772254167
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-pages
       - name: Check authorized patch and preserve shared behavior
@@ -65,7 +65,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PUBLISHED_PAGES_ARCHIVE: ${{ runner.temp }}/published-pages/artifact.tar
-        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/step3-reference-proof.json" --prepare-pages
+        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/infistar-hydrogen-svg-proof.json" --prepare-pages
       - uses: actions/upload-artifact@v4
         with:
           name: infistar-hydrogen-svg-proof
@@ -79,7 +79,7 @@ jobs:
       - name: Recheck pinned publication before deployment
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/step3-reference-proof.json" --check-published-base
+        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/infistar-hydrogen-svg-proof.json" --check-published-base
       - name: Deploy authorized Hydrogen SVG compatibility
         id: deployment
         uses: actions/deploy-pages@v4

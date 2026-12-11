@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {baseCommit,allowed,payload,assertScope,assertArtifact,verifyPrevious,verifyPatch,patchPublishedEntry,archivedBlob} from './check-infistar-hydrogen-svg-release.mjs';
+import {baseCommit,publishedCommit,allowed,payload,assertScope,assertArtifact,verifyPrevious,verifyPatch,patchPublishedEntry,archivedBlob} from './check-infistar-hydrogen-svg-release.mjs';
 test('publication rejects unrelated, bitmap, export, dependency and freeze changes',()=>{
  assertScope(allowed);assertArtifact(payload);
  assert.deepEqual(payload,['forge/index.html','forge/infistar-hydrogen-svg.mjs']);
@@ -27,7 +27,7 @@ test('only reviewed SVG entry patch and new adapter are accepted',()=>{
 });
 
 test('published entry patch preserves previous overlays and rejects duplicate anchors',()=>{
- const original=execFileSync('git',['show',baseCommit+':forge/index.html']);
+ const original=execFileSync('git',['show',publishedCommit+':forge/index.html']);
  const overlay=Buffer.from(original.toString().replace('<head>','<head>\n<!-- earlier published overlay -->'));
  const patched=patchPublishedEntry(overlay).toString();
  const sourcePatched=patchPublishedEntry(original).toString();
