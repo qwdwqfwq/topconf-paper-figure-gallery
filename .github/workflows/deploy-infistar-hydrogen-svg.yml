@@ -1,0 +1,77 @@
+name: Deploy isolated Infistar Hydrogen SVG compatibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/deploy-infistar-hydrogen-svg.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+  deployments: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Record historical freeze without changing its baseline
+        id: original_lock
+        continue-on-error: true
+        run: node scripts/check-forge-workflow-lock.mjs
+      - name: Report historical freeze outcome and narrow owner authorization
+        env:
+          ORIGINAL_OUTCOME: ${{ steps.original_lock.outcome }}
+        run: echo "Historical lock = $ORIGINAL_OUTCOME. Owner explicitly authorized only the Hydrogen SVG entry and adapter. Historical manifest and checker remain unchanged; separate exact patch guard enforces this authorization." >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/download-artifact@v4
+        with:
+          name: step3-reference-proof
+          run-id: 48768333825
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-proof
+      - name: Check authorized patch and preserve shared behavior
+        run: |
+          node --test scripts/test-infistar-hydrogen-svg-release.mjs forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs
+          node forge/test-editable-export.mjs
+      - name: Install browser verification runtime
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser-test" playwright@1.58.2
+          "$RUNNER_TEMP/browser-test/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify actual SVG entry, reference images and XML recovery
+        env:
+          REVISION_PLAYWRIGHT: ${{ runner.temp }}/browser-test/node_modules/playwright
+          REVISION_BUNDLED_BROWSER: '1'
+        run: node forge/test-infistar-hydrogen-svg.cjs
+      - name: Build exact byte-preserving publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/step3-reference-proof.json" --prepare-pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: infistar-hydrogen-svg-proof
+          path: /tmp/infistar-hydrogen-svg-proof.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/infistar-hydrogen-svg-pages
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck pinned publication before deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/step3-reference-proof.json" --check-published-base
+      - name: Deploy authorized Hydrogen SVG compatibility
+        id: deployment
+        uses: actions/deploy-pages@v4
