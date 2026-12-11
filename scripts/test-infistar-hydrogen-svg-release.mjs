@@ -8,7 +8,7 @@ import {execFileSync} from 'node:child_process';
 import {baseCommit,publishedCommit,allowed,payload,assertScope,assertArtifact,verifyPrevious,verifyPatch,patchPublishedEntry,archivedBlob} from './check-infistar-hydrogen-svg-release.mjs';
 test('publication rejects unrelated, bitmap, export, dependency and freeze changes',()=>{
  assertScope(allowed);assertArtifact(payload);
- assert.deepEqual(payload,['forge/index.html','forge/infistar-hydrogen-svg.mjs']);
+ assert.deepEqual(payload,['forge/index.html','forge/infistar-hydrogen-svg.mjs','forge/step3-svg-stream.mjs']);
  for(const path of ['forge/image-api.mjs','forge/step3-svg-request.mjs','forge/svg-chat-response.mjs','forge/bitmap-scene.mjs','.github/forge-workflow-lock.json','scripts/check-forge-workflow-lock.mjs']){
   assert.throws(()=>assertScope([...allowed,path]));assert.throws(()=>assertArtifact([...payload,path]));
  }

@@ -770,6 +770,7 @@ import {createRevisionGallery,generateRevision} from './revision-gallery.mjs?v=2
 import {revisionCredential} from './revision-credentials.mjs';
 import {svgChatResponse} from './svg-chat-response.mjs?v=20261112';
 import {hydrogenSvgBody,hydrogenSvgResponse,requestHydrogenSvg} from './infistar-hydrogen-svg.mjs?v=20261211-long-output';
+import {STEP3_OUTPUT_BUDGET,requestStep3SvgStream,step3ImageBudget} from './step3-svg-stream.mjs?v=20261211-all-models';
 import {requestStep3Svg} from './step3-svg-request.mjs?v=20261112-svg-recovery';
 import {svgVersion,generateSVGRevision} from './svg-revision.mjs?v=20261112';
 import {ImageRoutes, safeImageFailover} from './image-routes.mjs?v=20261020';
@@ -2522,7 +2523,7 @@ $('#genBtn').onclick = async ()=>{
 async function genOaiSVG(base,model,key,content,p,refIds,layoutGuide){
   const useIds = refIds||[...refs];
   const prompt = buildPrompt(content,layoutGuide,useIds);
-  let body = normalizeChatTokenLimit({model,temperature:0.3,max_tokens:96000}), usedVision=false;
+  let body = normalizeChatTokenLimit({model,temperature:0.3,max_tokens:STEP3_OUTPUT_BUDGET}), usedVision=false;
   const hydrogen = p==='infistar' && model==='gemini-4-hydrogen';
   if(hydrogen) body = hydrogenSvgBody(body);
   if(p==='ark' && !relayBase()) body.thinking={type:'disabled'};
@@ -2562,19 +2563,17 @@ async function genOaiSVG(base,model,key,content,p,refIds,layoutGuide){
         return new Response(text,{headers:response.headers});
       }});
   }else{
-    let r;
-    try{ r = await postJSON(base,'/chat/completions',body,key); }
-    catch(e){
-      if(e.name==='TimeoutError') throw new Error(tt('svg.timeout'));
-      const diag=await diagnoseConnection(base,key,model);
-      throw new Error(diag || tt('svg.blocked'));
-    }
-    let txt = await r.text();
-    // Preserve references on provider failures; never silently switch to text-only.
-    if(!r.ok) throw new Error(friendlyHttp(r.status,txt));
-    const d = JSON.parse(txt);
-    parsed = (hydrogen ? hydrogenSvgResponse : svgChatResponse)(d, {parseXML:code=>new DOMParser().parseFromString(code,'image/svg+xml'),
-      chinese:(window.GAL_I18N?.lang||'en').startsWith('zh')});
+    parsed=await requestStep3SvgStream({body,
+      parseXML:code=>new DOMParser().parseFromString(code,'image/svg+xml'),
+      httpError:friendlyHttp,
+      request:async payload=>{
+        try{return await postJSON(base,'/chat/completions',payload,key);}
+        catch(e){
+          if(e.name==='TimeoutError') throw new Error(tt('svg.timeout'));
+          const diag=await diagnoseConnection(base,key,model);
+          throw new Error(diag || tt('svg.blocked'));
+        }
+      }});
   }
   const code = parsed.code;
   if(!code) throw new Error(tt('svg.none'));
@@ -2597,27 +2596,15 @@ async function genAnthropicSVG(base,model,key,content,refIds,layoutGuide){
     usedVision = blocks.length>0;
   }
   blocks.push({type:'text',text:prompt});
-  let body = {model,max_tokens:96000,temperature:0.3,system:SVG_SYS,messages:[{role:'user',content:blocks}]};
-  let r;
-  try{
-    r = await fetchWithTimeout(base.replace(/\/+$/,'')+'/v1/messages',{method:'POST',
-      headers:anthropicHeaders(key),
-      body:JSON.stringify(body)});
-  }catch(e){ throw new Error(tt(e.name==='TimeoutError'?'svg.timeout':'svg.claudeConn')); }
-  let txt = await r.text();
-  if(!r.ok && usedVision){
-    body.messages=[{role:'user',content:prompt}]; usedVision=false;
-    try{
-      r = await fetchWithTimeout(base.replace(/\/+$/,'')+'/v1/messages',{method:'POST',
-        headers:anthropicHeaders(key),
-        body:JSON.stringify(body)});
-      txt=await r.text();
-    }catch(e){}
-  }
-  if(!r.ok) throw new Error(friendlyHttp(r.status,txt));
-  const d = JSON.parse(txt);
-  const out = (d.content||[]).filter(b=>b.type==='text').map(b=>b.text).join('');
-  const parsed = extractSvgCode(out, true);
+  const body = {model,max_tokens:STEP3_OUTPUT_BUDGET,temperature:0.3,system:SVG_SYS,messages:[{role:'user',content:blocks}]};
+  const parsed=await requestStep3SvgStream({body,anthropic:true,
+    parseXML:code=>new DOMParser().parseFromString(code,'image/svg+xml'),
+    httpError:friendlyHttp,
+    request:async payload=>{
+      try{return await fetchWithTimeout(base.replace(/\/+$/,'')+'/v1/messages',{method:'POST',
+        headers:anthropicHeaders(key),body:JSON.stringify(payload)});}
+      catch(e){throw new Error(tt(e.name==='TimeoutError'?'svg.timeout':'svg.claudeConn'));}
+    }});
   const code = parsed.code;
   if(!code) throw new Error(tt('svg.claudeNone'));
   const auditRes = await auditAndRepair(code, {base, model, key, provider:'claude', anthropic:true},
@@ -6297,7 +6284,7 @@ async function genOaiImage(base,model,key,content,p,refIds,layoutGuide,attempted
   }
   let r;
   try{
-    body=prepareStep3ImageBody(body,model,nativeGemini);
+    body=step3ImageBudget(prepareStep3ImageBody(body,model,nativeGemini),nativeGemini);
     r=usesInfistarImageJob(base+endpoint,model)
       ? await requestInfistarImageJob({url:base+endpoint,body,key,usedReferences:usedRefs,onProgress:showInfistarJobProgress})
       : await requestStep3ImageStream({url:base+endpoint,body,key,usedReferences:usedRefs,fetchImpl:protocolFetch()});

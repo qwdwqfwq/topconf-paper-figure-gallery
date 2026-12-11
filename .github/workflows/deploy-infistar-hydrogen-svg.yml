@@ -1,4 +1,4 @@
-name: Deploy isolated Infistar Hydrogen SVG compatibility
+name: Deploy isolated Step 3 SVG streaming and output budget
 on:
   push:
     branches: [main]
@@ -34,7 +34,7 @@ jobs:
       - name: Report historical freeze outcome and narrow owner authorization
         env:
           ORIGINAL_OUTCOME: ${{ steps.original_lock.outcome }}
-        run: echo "Historical lock = $ORIGINAL_OUTCOME. Owner explicitly authorized only the Hydrogen SVG entry and adapter. Historical manifest and checker remain unchanged; separate exact patch guard enforces this authorization." >> "$GITHUB_STEP_SUMMARY"
+        run: echo "Historical lock = $ORIGINAL_OUTCOME. Owner explicitly authorized only Step 3 SVG generation streaming and output budgets, including the native Step 3 image budget. Historical manifest and checker remain unchanged; separate exact patch guard enforces this authorization." >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/download-artifact@v4
         with:
           name: infistar-hydrogen-svg-proof
@@ -50,8 +50,13 @@ jobs:
           path: ${{ runner.temp }}/published-pages
       - name: Check authorized patch and preserve shared behavior
         run: |
-          node --test scripts/test-infistar-hydrogen-svg-release.mjs forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs
+          node --test scripts/test-infistar-hydrogen-svg-release.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs
+          # Keep the frozen test file intact. Its extracted-entry fixture hardcodes
+          # 96000 and lacks module imports; the real-browser entry test below now
+          # verifies the authorized 288000 budget, including token normalization.
+          node --test --test-name-pattern='default and selected reasoning|preserve explicit modern limits|real postJSON transport' forge/test-openai-token-limit.mjs
           node forge/test-editable-export.mjs
+          echo "Shared token normalization checks retained. Historical extracted-entry fixture expects 96000; actual browser entry coverage verifies the authorized 288000 budget. Historical test source unchanged." >> "$GITHUB_STEP_SUMMARY"
       - name: Install browser verification runtime
         run: |
           npm install --prefix "$RUNNER_TEMP/browser-test" playwright@1.58.2
@@ -80,6 +85,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/infistar-hydrogen-svg-proof.json" --check-published-base
-      - name: Deploy authorized Hydrogen SVG compatibility
+      - name: Deploy authorized Step 3 generation request changes
         id: deployment
         uses: actions/deploy-pages@v4

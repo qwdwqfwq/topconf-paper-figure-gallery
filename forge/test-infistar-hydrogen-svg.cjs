@@ -10,7 +10,7 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
  try{
   browser=await chromium.launch({headless:true,...(process.env.REVISION_BUNDLED_BROWSER==='1'?{}:{executablePath:process.env.CHROME_PATH||'C:/Program Files/Google/Chrome/Application/chrome.exe'})});
   const context=await browser.newContext({serviceWorkers:'block'}),page=await context.newPage();
-  const calls=[],nativeCalls=[],errors=[];let reply,segments=[];
+  const calls=[],nativeCalls=[],errors=[];let reply,segments=[],httpReplies=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.route('**/*',async route=>{
    const req=route.request(),url=new URL(req.url());
@@ -25,13 +25,13 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
        renderSVG=(svg,vision,ids,truncated)=>{rendered={svg,vision,ids,truncated};};
        const canvas=document.createElement('canvas');canvas.width=64;canvas.height=32;
        uploadedRefs.set('svg-fixture',{id:'svg-fixture',title:'Reference',venue:'upload',year:'',pattern:'reference',localURL:canvas.toDataURL('image/png')});
-       try{await genOaiSVG('${origin}/fixture',''+model,'fixture-key','Two modules: input and output.',provider,withReference?['svg-fixture']:[],'');return {rendered,audited};}
+       try{if(provider==='claude-native')await genAnthropicSVG('${origin}/fixture',''+model,'fixture-key','Two modules: input and output.',withReference?['svg-fixture']:[],'');else await genOaiSVG('${origin}/fixture',''+model,'fixture-key','Two modules: input and output.',provider,withReference?['svg-fixture']:[],'');return {rendered,audited};}
        catch(e){return {error:e.message,code:e.code,rendered,audited};}
       };`);
     return route.fulfill({response,body:html});
    }
-   if(url.origin===origin&&url.pathname==='/fixture/chat/completions'){
-    calls.push(req.postDataJSON());return route.fulfill({json:reply});
+   if(url.origin===origin&&['/fixture/chat/completions','/fixture/v1/messages'].includes(url.pathname)){
+    calls.push(req.postDataJSON());return route.fulfill(httpReplies.length?httpReplies.shift():{contentType:'text/event-stream',body:reply});
    }
    if(url.origin===origin&&url.pathname==='/fixture/v1beta/models/gemini-4-hydrogen:streamGenerateContent'){
     assert.equal(url.searchParams.get('alt'),'sse');nativeCalls.push(req.postDataJSON());
@@ -87,12 +87,39 @@ const {chromium}=require(process.env.REVISION_PLAYWRIGHT||'C:/Users/黎枭/.cach
   }
   segments=[{http:{status:402,contentType:'application/json',body:JSON.stringify({error:{message:'insufficient balance'}})}}];
   const before=nativeCalls.length;result=await run();assert.equal(result.audited,0);assert.equal(nativeCalls.length,before+1);assert.equal(segments.length,0);
-  reply=response('<svg></svg>');
-  result=await page.evaluate(()=>window.__hydrogenTest('infistar','gpt-6-sol',false));assert.equal(result.audited,1);assert.equal(calls.at(-1).max_completion_tokens,96000);assert.equal(calls.at(-1).reasoning_effort,undefined);
-  reply=response('<svg></svg>','length');
-  result=await page.evaluate(()=>window.__hydrogenTest('infistar','gpt-6-sol',false));assert.equal(result.audited,0);assert.equal(result.code,'unfinished');
-  result=await page.evaluate(()=>window.__hydrogenTest('openai','gemini-4-hydrogen',false));assert.equal(result.audited,0);assert.equal(result.code,'unfinished');assert.equal(calls.at(-1).max_tokens,96000);
-  assert.equal(calls.length,3,'Other models retain their existing request path');assert.deepEqual(errors,[]);
-  console.log('PASS: actual Step 3 entry, native SSE, exact three-segment continuation, references, 288000 total budget, XML validation, missing/repeated tokens, interrupted/error streams, HTTP failures, and unchanged GPT/other-provider behavior (synthetic responses; no paid calls).');
+
+  const sse=events=>events.map(e=>'data: '+JSON.stringify(e)+'\r\n\r\n').join('')+'data: [DONE]\r\n\r\n';
+  const chatReply=(text,finish='stop')=>sse([{choices:[{index:0,delta:{reasoning_content:'ignore thoughts'}}]},...Array.from(text).map(c=>({choices:[{index:0,delta:{content:c}}]})),{choices:[{index:0,delta:{},finish_reason:finish}]},{choices:[],usage:{completion_tokens:100}}]);
+  const valid='<svg xmlns="http://www.w3.org/2000/svg"><svg><text>中文 &amp; test</text></svg></svg>';
+  for(const [provider,model] of [['infistar','gpt-6-sol'],['openai','gemini-4-hydrogen'],['ark','doubao-vision'],['ds','deepseek-chat'],['nonelinear','gpt-6-sol'],['custom','claude-opus']]){
+    reply=chatReply(valid);result=await page.evaluate(([p,m])=>window.__hydrogenTest(p,m,true),[provider,model]);
+    assert.equal(result.audited,1,JSON.stringify(result));assert.equal(result.rendered.svg,valid);
+    const body=calls.at(-1);assert.equal(body.stream,true);assert.equal(body.max_completion_tokens??body.max_tokens,288000);
+    if(provider!=='ds'){assert.equal(result.rendered.vision,true);assert.ok(body.messages[1].content[0].image_url.url.startsWith('data:image/'));}
+  }
+  reply=chatReply(valid,'length');result=await page.evaluate(()=>window.__hydrogenTest('infistar','gpt-6-sol',false));assert.equal(result.audited,0);assert.equal(result.code,'unfinished');
+  for(const value of [sse([{choices:[{delta:{content:valid}}]}]),chatReply('<svg><g></svg>'),sse([{error:{message:'stream failed'}}])]){
+    reply=value;result=await page.evaluate(()=>window.__hydrogenTest('openai','gemini-4-hydrogen',false));assert.equal(result.audited,0);assert.equal(result.rendered,null);
+  }
+  httpReplies=[{status:400,json:{error:{message:'max_completion_tokens is too large: 288000. This model supports at most 128000 completion tokens.'}}},{contentType:'text/event-stream',body:chatReply(valid)}];
+  const capStart=calls.length;result=await page.evaluate(()=>window.__hydrogenTest('infistar','gpt-6-sol',true));assert.equal(result.audited,1);assert.equal(calls.length,capStart+2);assert.equal(calls.at(-2).max_completion_tokens,288000);assert.equal(calls.at(-1).max_completion_tokens,128000);assert.deepEqual(calls.at(-1).messages,calls.at(-2).messages);
+  reply=sse([{type:'message_start',message:{role:'assistant'}},{type:'content_block_start',index:0,content_block:{type:'text',text:''}},{type:'content_block_delta',index:1,delta:{type:'thinking_delta',thinking:'hidden'}},{type:'content_block_delta',index:0,delta:{type:'text_delta',text:valid}},{type:'message_delta',delta:{stop_reason:'end_turn'}},{type:'message_stop'}]);
+  result=await page.evaluate(()=>window.__hydrogenTest('claude-native','claude-opus',true));assert.equal(result.audited,1,JSON.stringify(result));assert.equal(result.rendered.svg,valid);assert.equal(calls.at(-1).stream,true);assert.equal(calls.at(-1).max_tokens,288000);assert.equal(calls.at(-1).messages[0].content[0].type,'image');
+  reply=sse([{type:'content_block_delta',delta:{type:'text_delta',text:valid}},{type:'message_delta',delta:{stop_reason:'max_tokens'}},{type:'message_stop'}]);result=await page.evaluate(()=>window.__hydrogenTest('claude-native','claude-opus',true));assert.equal(result.audited,0);
+  httpReplies=[{status:400,json:{error:{message:'vision unavailable'}}}];const noDrop=calls.length;result=await page.evaluate(()=>window.__hydrogenTest('claude-native','claude-opus',true));assert.equal(result.audited,0);assert.equal(calls.length,noDrop+1);assert.equal(calls.at(-1).messages[0].content[0].type,'image');
+  const parserChecks=await page.evaluate(async valid=>{
+    const {readStep3SvgStream,step3ImageBudget,supportedBudget}=await import('./step3-svg-stream.mjs');
+    const parseXML=code=>new DOMParser().parseFromString(code,'image/svg+xml');
+    const wire=': heartbeat\r\n\r\ndata: '+JSON.stringify({choices:[{index:0,delta:{content:valid}}]})+'\r\n\r\ndata: '+JSON.stringify({choices:[{index:0,delta:{},finish_reason:'stop'}]})+'\r\n\r\ndata: [DONE]\r\n\r\n';
+    const bytes=new TextEncoder().encode(wire);let i=0;
+    const response=new Response(new ReadableStream({pull(c){if(i===bytes.length)c.close();else c.enqueue(bytes.slice(i,i+++1));}}),{headers:{'content-type':'text/event-stream'}});
+    const parsed=await readStep3SvgStream(response,{parseXML});
+    const image={prompt:'keep',size:'1536x1024',generationConfig:{responseModalities:['IMAGE'],imageConfig:{aspectRatio:'3:2'}},contents:[{parts:[{inlineData:{data:'reference'}}]}]};
+    const native=step3ImageBudget(image,true),rest=step3ImageBudget(image,false);
+    return {exact:parsed.code===valid,native,restIdentity:rest===image,unchanged:!image.generationConfig.maxOutputTokens,contentsIdentity:native.contents===image.contents,limits:[supportedBudget(400,'max_tokens: 288000 > 64000, which is the maximum allowed',288000),supportedBudget(422,'max_tokens must be in range [1, 65536]',288000),supportedBudget(402,'max_tokens maximum 64000',288000)]};
+  },valid);
+  assert.ok(parserChecks.exact&&parserChecks.restIdentity&&parserChecks.unchanged&&parserChecks.contentsIdentity);assert.equal(parserChecks.native.generationConfig.maxOutputTokens,288000);assert.deepEqual(parserChecks.native.generationConfig.imageConfig,{aspectRatio:'3:2'});assert.deepEqual(parserChecks.limits,[64000,65536,null]);
+  assert.deepEqual(errors,[]);
+  console.log('PASS: all Step 3 SVG providers request SSE and 288000; native Hydrogen continuation, OAI/Anthropic streaming, UTF-8 packet splits, nested XML, reference preservation, explicit cap negotiation, interrupted/error rejection, and native-image budget with unchanged Images REST schema (synthetic responses; no paid calls).');
  }finally{await browser?.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
