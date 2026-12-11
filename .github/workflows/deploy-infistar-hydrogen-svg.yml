@@ -41,6 +41,13 @@ jobs:
           run-id: 48768333825
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-proof
+      - name: Download pinned previous Pages bytes
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 48768333825
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/published-pages
       - name: Check authorized patch and preserve shared behavior
         run: |
           node --test scripts/test-infistar-hydrogen-svg-release.mjs forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs
@@ -57,6 +64,7 @@ jobs:
       - name: Build exact byte-preserving publication
         env:
           GH_TOKEN: ${{ github.token }}
+          PUBLISHED_PAGES_ARCHIVE: ${{ runner.temp }}/published-pages/artifact.tar
         run: node scripts/check-infistar-hydrogen-svg-release.mjs "$RUNNER_TEMP/published-proof/step3-reference-proof.json" --prepare-pages
       - uses: actions/upload-artifact@v4
         with:

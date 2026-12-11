@@ -1,8 +1,11 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {readFileSync,mkdtempSync,writeFileSync,unlinkSync,rmdirSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {baseCommit,allowed,payload,assertScope,assertArtifact,verifyPrevious,verifyPatch,patchPublishedEntry} from './check-infistar-hydrogen-svg-release.mjs';
+import {baseCommit,allowed,payload,assertScope,assertArtifact,verifyPrevious,verifyPatch,patchPublishedEntry,archivedBlob} from './check-infistar-hydrogen-svg-release.mjs';
 test('publication rejects unrelated, bitmap, export, dependency and freeze changes',()=>{
  assertScope(allowed);assertArtifact(payload);
  assert.deepEqual(payload,['forge/index.html','forge/infistar-hydrogen-svg.mjs']);
@@ -31,4 +34,18 @@ test('published entry patch preserves previous overlays and rejects duplicate an
  assert.equal(patched,sourcePatched.replace('<head>','<head>\n<!-- earlier published overlay -->'));
  assert.throws(()=>patchPublishedEntry(Buffer.from(original.toString()+'\n'+original.toString())));
  assert.throws(()=>patchPublishedEntry(Buffer.from('unrecognized entry')));
+});
+
+test('previous artifact recovery requires exact bytes and a unique named entry',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'hydrogen-archive-test-'));
+ const archive=join(dir,'artifact.tar'),file=join(dir,'fixture.txt');
+ const bytes=Buffer.from('previous published bytes\r\n');
+ const entry={path:'fixture.txt',blob:createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')};
+ try{
+  writeFileSync(file,bytes);execFileSync('tar',['-cf',archive,'-C',dir,'./fixture.txt']);
+  assert.deepEqual(archivedBlob(archive,entry,['./fixture.txt']),bytes);
+  assert.throws(()=>archivedBlob(archive,{...entry,blob:'0'.repeat(40)},['./fixture.txt']));
+  assert.throws(()=>archivedBlob(archive,entry,[]));
+  assert.throws(()=>archivedBlob(archive,entry,['fixture.txt','./fixture.txt']));
+ }finally{unlinkSync(archive);unlinkSync(file);rmdirSync(dir);}
 });

@@ -16,11 +16,11 @@ const baseProofSha256='c4c563f504717808f2cb622a0661861b4b3ec363b965a3f9b54de8272
 export const payload=["forge/index.html", "forge/infistar-hydrogen-svg.mjs"];
 export const allowed=[".github/workflows/deploy-infistar-hydrogen-svg.yml", "forge/index.html", "forge/infistar-hydrogen-svg.mjs", "forge/test-infistar-hydrogen-svg.cjs", "scripts/check-infistar-hydrogen-svg-release.mjs", "scripts/test-infistar-hydrogen-svg-release.mjs"];
 const reviewed={
-  ".github/workflows/deploy-infistar-hydrogen-svg.yml": "db98f94142c1d3aa5574ed6dcd6822903673ff59993e66516d1c421c9ac63d43",
+  ".github/workflows/deploy-infistar-hydrogen-svg.yml": "e0b21936d1a7e51027d7215bcb62351da445bb764b4be57f105f1b9aba615b55",
   "forge/index.html": "6ecb0a9612ce494e80e0a58d86f5f40f1c50e6995b54d42e901cbf6734d0cce8",
   "forge/infistar-hydrogen-svg.mjs": "d0dd996ce6f009eecc7095248cb76c3b73c51f893200283a83658bfbe6d4027f",
   "forge/test-infistar-hydrogen-svg.cjs": "063723f6481f06e6f83d8f14644d67bb074379b3404f435737332a7850fffafd",
-  "scripts/test-infistar-hydrogen-svg-release.mjs": "e173eeedf60ab36cb7b13f503132307e997004679380bad8c7c4385a55865e84"
+  "scripts/test-infistar-hydrogen-svg-release.mjs": "6ca166ec4cd98a0382984738c309e00687f1b5a193b880315caeee460a20c56b"
 };
 const gitBytes=(...args)=>execFileSync('git',args,{cwd:root,maxBuffer:40*1024*1024});
 const git=(...args)=>gitBytes(...args).toString().trim();
@@ -49,8 +49,18 @@ export function verifyPatch(path,original,candidate){
 
 async function api(suffix){
  assert.ok(process.env.GH_TOKEN,'GitHub read token required');
- const r=await fetch('https://api.github.com/repos/qwdwqfwq/topconf-paper-figure-gallery'+suffix,{headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(30000)});
- assert.ok(r.ok,'GitHub HTTP '+r.status);return r.json();
+ try{
+  const r=await fetch('https://api.github.com/repos/qwdwqfwq/topconf-paper-figure-gallery'+suffix,{headers:{Authorization:'Bearer '+process.env.GH_TOKEN,Accept:'application/vnd.github+json'},signal:AbortSignal.timeout(30000)});
+  assert.ok(r.ok,'GitHub HTTP '+r.status);return await r.json();
+ }catch(cause){throw new Error('Published-base API check failed: '+suffix,{cause});}
+}
+export function archivedBlob(archive,entry,names){
+ const matches=names.filter(name=>name===entry.path||name==='./'+entry.path);
+ assert.equal(matches.length,1,'Missing or duplicate archive entry: '+entry.path);
+ // Read to stdout; never extract archive paths, links or metadata onto disk.
+ const bytes=execFileSync('tar',['-xOf',archive,'--',matches[0]],{maxBuffer:128*1024*1024});
+ assert.equal(blobId(bytes),entry.blob,'Pinned artifact blob differs: '+entry.path);
+ return bytes;
 }
 async function main(){
  const working=process.argv.includes('--working');
@@ -82,16 +92,19 @@ async function main(){
   const seen=new Set();
   for(const e of previous.entries){assert.ok(['100644','100755'].includes(e.mode));assert.match(e.blob,/^[0-9a-f]{40}$/);assert.ok(!/[\t\r\n\\]/.test(e.path)&&!e.path.startsWith('/')&&!e.path.split('/').some(p=>p==='..'||p==='.git'));assert.ok(!seen.has(e.path));seen.add(e.path);}
   // Reconstruct exact published blobs, including earlier isolated artifact overlays.
-  // Fetching cannot change the base: every byte must match its pinned Git blob ID.
+  // The pinned GitHub Pages artifact supplies overlays not present in source Git.
+  // Every restored byte must still match the independent pinned proof's blob ID.
   const checked=execFileSync('git',['cat-file','--batch-check'],{cwd:root,input:previous.entries.map(e=>e.blob+'\n').join(''),encoding:'utf8',maxBuffer:128*1024*1024}).trim().split('\n');
-  const missing=previous.entries.filter((e,i)=>checked[i].endsWith(' missing'));let next=0;
-  await Promise.all(Array.from({length:Math.min(8,missing.length)},async()=>{
-   while(next<missing.length){
-    const e=missing[next++];const response=await fetch('https://topconf-paper-figure-gallery.cn/'+e.path.split('/').map(encodeURIComponent).join('/')+'?release='+baseCommit,{signal:AbortSignal.timeout(30000)});
-    assert.ok(response.ok,'Missing published blob: '+e.path);const bytes=Buffer.from(await response.arrayBuffer());assert.equal(blobId(bytes),e.blob,'Online base differs: '+e.path);
+  const missing=previous.entries.filter((e,i)=>checked[i].endsWith(' missing'));
+  if(missing.length){
+   const archive=process.env.PUBLISHED_PAGES_ARCHIVE;assert.ok(archive&&existsSync(archive),'Pinned previous Pages artifact required');
+   const names=execFileSync('tar',['-tf',archive],{encoding:'utf8',maxBuffer:40*1024*1024}).trim().split('\n').map(n=>n.replace(/\r$/,''));
+   console.log('Restoring '+missing.length+' independently hash-verified published blobs from pinned Pages artifact.');
+   for(const e of missing){
+    const bytes=archivedBlob(archive,e,names);
     assert.equal(execFileSync('git',['hash-object','-w','--stdin'],{cwd:root,input:bytes}).toString().trim(),e.blob);
    }
-  }));
+  }
   // Apply exactly the approved entry edits to the published file, preserving
   // every earlier isolated overlay rather than replacing it with source HEAD.
   const candidates=new Map();
