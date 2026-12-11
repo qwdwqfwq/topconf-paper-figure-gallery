@@ -27,11 +27,13 @@ const nonelinear = [
   'doubao-seedream-4-5-251128', 'doubao-seedream-4-0-250828',
   // https://docs.nonelinear.com/models/images/qwen
   'qwen-image-3.0-pro', 'qwen-image-3.0', 'qwen-image-2.0-pro', 'qwen-image-2.0',
-  'qwen-image-edit-max', 'qwen-image-edit-plus', 'Qwen-Image-Edit',
+  'qwen-image-edit-max', 'qwen-image-edit-plus',
+  // Legacy Qwen-Image-Edit has no documented canvas size control. Step 3
+  // promises a selected ratio/resolution, so it needs a separate adapter first.
 ];
 const policies = {
   infistar: {hosts:['infistar.cc','infistar.ai'],models:new Set(infistar)},
-  nonelinear: {hosts:['api.nonelinear.com.cn','gallery-nonelinear-relay.lixiao-gallery.workers.dev'],models:new Set(nonelinear)},
+  nonelinear: {hosts:['api.nonelinear.com.cn','gallery-nonelinear-relay.lixiao-gallery.workers.dev','analysis.topconf-paper-figure-gallery.cn'],models:new Set(nonelinear)},
   oai: {hosts:['api.openai.com'],models:new Set(openai)},
   ark: {hosts:['ark.cn-beijing.volces.com'],models:new Set(seedream)},
 };

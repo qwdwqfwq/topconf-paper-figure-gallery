@@ -3,8 +3,37 @@ import {imageRequestDimensions} from './aspect-ratio.mjs';
 import {nonelinearImageDimensions} from './nonelinear-image.mjs';
 
 const resolutions=['1K','2K','4K'];
+// NoneLinear Qwen uses pixel sizes, not the Gemini 1K/2K/4K presets.
+// Keep this correction private to Step 3; the shared Step 4 serializer is frozen.
+// https://docs.nonelinear.com/models/images/qwen
+const qwenPixels={
+  '1K':{'16:9':'1280*720','3:2':'1152*768','4:3':'1024*768','1:1':'1024*1024'},
+  '2K':{'16:9':'2048*1152','3:2':'2040*1360','4:3':'2048*1536','1:1':'2048*2048'},
+};
+const qwenNative={'16:9':'1664x928','3:2':'1584x1056','4:3':'1472x1140','1:1':'1328x1328'};
+const qwenMaxNative={'16:9':'1664*928','4:3':'1472*1104','1:1':'1328*1328'};
+const qwenEditable=/^qwen-image-(?:[23]\.0(?:-pro)?|edit-(?:max|plus))$/i;
+// NoneLinear publishes discrete Seedream canvases. Do not substitute generic
+// 2K/4K pixel pairs that the upstream may reject.
+// https://docs.nonelinear.com/models/images/seedream
+const seedreamPixels={
+  '1K':{'16:9':'1280x720','3:2':'1248x832','4:3':'1152x864','1:1':'1024x1024'},
+  '2K':{'16:9':'2848x1600','3:2':'2496x1664','4:3':'2304x1728','1:1':'2048x2048'},
+  '4K':{'16:9':'5504x3040','3:2':'4992x3328','4:3':'4704x3520','1:1':'4096x4096'},
+};
+const seedreamDiscrete=/^(?:doubao-)?seedream-(?:4[.-][05]|5[.-]0-lite)(?:$|-)/i;
+const seedreamPro=/^doubao-seedream-5-0-pro(?:$|-)/i;
 export function step3ImageResolutions(provider,model,ratio,nativeGemini=false){
   if(!model||!['16:9','3:2','4:3','1:1'].includes(ratio))return [];
+  if(provider==='nonelinear'){
+    if(/^qwen-image$/i.test(model))return ['1K'];
+    if(/^qwen-image-(?:max|plus)$/i.test(model))return qwenMaxNative[ratio]?['1K']:[];
+    if(qwenEditable.test(model))return ['1K','2K'];
+    // Legacy Edit has no documented size control; do not send it a preset.
+    if(/^qwen-image-edit$/i.test(model))return [];
+    if(/^doubao-seedream-5[.-]0-lite(?:$|-)/i.test(model))return ['2K'];
+    if(seedreamPro.test(model))return ratio==='1:1'?['1K','2K']:ratio==='16:9'?['1K']:[];
+  }
   // Selection follows published model specifications, never audit results or
   // whether the existing request serializer recognizes a newly listed model.
   // https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite-image
@@ -26,6 +55,13 @@ export function step3ImageResolutions(provider,model,ratio,nativeGemini=false){
 
 export function step3ImageDimensions(provider,model,ratio,resolution,nativeGemini=false){
   assertStep3ImageResolution(provider,model,ratio,resolution,nativeGemini);
+  if(provider==='nonelinear'){
+    if(/^qwen-image$/i.test(model))return {field:'size',value:qwenNative[ratio]};
+    if(/^qwen-image-(?:max|plus)$/i.test(model))return {field:'size',value:qwenMaxNative[ratio]};
+    if(qwenEditable.test(model))return {field:'size',value:qwenPixels[resolution][ratio]};
+    if(seedreamDiscrete.test(model))return {field:'size',value:seedreamPixels[resolution][ratio]};
+    if(seedreamPro.test(model))return {field:'size',value:ratio==='16:9'?'1280x720':resolution==='2K'?'2048x2048':'1024x1024'};
+  }
   if(/^gemini-2\.5-flash-image(?:$|-)/i.test(model)){
     if(resolution!=='1K')throw Error('1K only');
     return nativeGemini?{field:'gemini',aspectRatio:ratio}: {field:'aspect_ratio',value:ratio};
@@ -49,9 +85,14 @@ export function step3ImageDimensions(provider,model,ratio,resolution,nativeGemin
   return value;
 }
 
-// Gemini 2.5 uses native discrete pixel sizes rather than mathematically exact
-// aspect ratios. Accept those documented pixels without relaxing other models.
+// Some models use discrete native canvases rather than exact aspect ratios.
+// Accept only the documented pixel pairs without relaxing other dimensions.
 export function step3NativePixelsMatch(model,ratio,width,height){
+  if(seedreamDiscrete.test(model))return Object.values(seedreamPixels).some(t=>t[ratio]===`${width}x${height}`);
+  if(/^qwen-image$/i.test(model)){
+    const pixels=qwenNative[ratio]?.split('x').map(Number);
+    return !!pixels&&pixels[0]===width&&pixels[1]===height;
+  }
   if(!/^gemini-2\.5-flash-image(?:$|-)/i.test(model))return false;
   const pixels={'1:1':[1024,1024],'3:2':[1248,832],'4:3':[1184,864],'16:9':[1344,768]}[ratio];
   return !!pixels&&pixels[0]===width&&pixels[1]===height;

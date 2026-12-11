@@ -1,4 +1,4 @@
-name: Deploy reference-only Step 3 catalog
+name: Deploy isolated domestic Step 3 image fix
 on:
   push:
     branches: [main]
@@ -43,8 +43,8 @@ jobs:
           path: ${{ runner.temp }}/upload-proof
       - uses: actions/download-artifact@v4
         with:
-          name: revision-editor-layout-proof
-          run-id: 44080978615
+          name: no-vpn-notice-proof
+          run-id: 47982505768
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/published-proof
       - uses: actions/download-artifact@v4
@@ -62,10 +62,9 @@ jobs:
           git worktree remove "$historical"
           git worktree add --detach "$historical" bfc24b841652081d13b4dd866c4e3b279b5d53c5
           (cd "$historical" && node scripts/check-revision-editor-layout-release.mjs "$RUNNER_TEMP/upload-proof/revision-upload-proof.json" && node --test scripts/test-revision-editor-layout-release.mjs)
-      - name: Verify reference filtering and exact publication scope
+      - name: Verify domestic dimensions, reference filtering and exact publication scope
         run: |
-          node --test scripts/test-step3-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs forge/test-revision-durable-task.mjs services/revision-image-jobs/test-worker.mjs
-          node forge/test-revision-entry-durable.mjs
+          node --test forge/test-step3-domestic-sizes.mjs forge/test-step3-nonelinear-dimensions.mjs scripts/test-step3-reference-release.mjs forge/test-step3-reference-models.mjs forge/test-step3-official-catalog.mjs
       - name: Preserve input size, token parameters and editable exports
         run: |
           node --test forge/test-openai-token-limit.mjs forge/test-bitmap-composition.mjs forge/test-generation-intent.mjs forge/test-svg-chat-response.mjs
@@ -79,12 +78,15 @@ jobs:
           REVISION_PLAYWRIGHT: ${{ runner.temp }}/browser-test/node_modules/playwright
           REVISION_BUNDLED_BROWSER: '1'
         run: |
-          node forge/test-step3-official-catalog-browser.cjs
-          node forge/test-revision-task-browser.cjs
+          node forge/test-step3-domestic-browser.cjs
+          historical="$RUNNER_TEMP/step3-historical-acceptance"
+          trap 'git worktree remove --force "$historical"' EXIT
+          git worktree add --detach "$historical" df52628252f29458bcdddcaf2ccc85af50b82a73
+          (cd "$historical" && node --test forge/test-revision-durable-task.mjs revision-image-jobs/test-worker.mjs && node forge/test-revision-entry-durable.mjs && node forge/test-step3-official-catalog-browser.cjs && node forge/test-revision-task-browser.cjs)
       - name: Build byte-preserving artifact
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/check-step3-reference-release.mjs "$RUNNER_TEMP/published-proof/revision-editor-layout-proof.json" --prepare-pages
+        run: node scripts/check-step3-reference-release.mjs "$RUNNER_TEMP/published-proof/no-vpn-notice-proof.json" --prepare-pages
       - uses: actions/upload-artifact@v4
         with:
           name: step3-reference-proof
@@ -93,6 +95,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: /tmp/step3-reference-pages
-      - name: Deploy authorized Step 3 reference filter
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
+      - name: Recheck unchanged published base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/check-step3-reference-release.mjs "$RUNNER_TEMP/published-proof/no-vpn-notice-proof.json" --check-published-base
+      - name: Deploy authorized domestic Step 3 image fix
         id: deployment
         uses: actions/deploy-pages@v4

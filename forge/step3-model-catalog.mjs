@@ -34,7 +34,7 @@ export function createStep3ModelCatalog({select,analysisSelect,status,readConfig
   const Observer=select.ownerDocument?.defaultView?.MutationObserver;
   const recommendationObserver=Observer?new Observer(updateRecommendationLabels):null;
   recommendationObserver?.observe(select,{childList:true});
-  const selectableImage=(m,c)=>c.provider==='nonelinear'||(c.provider==='infistar'?!/^gpt-image-2\.6(?:-|$)/i.test(m):supportsStep3ReferenceImage(c,m));
+  const selectableImage=(m,c)=>c.provider==='infistar'?!/^gpt-image-2\.6(?:-|$)/i.test(m):supportsStep3ReferenceImage(c,m);
   const filter=(list,c,analysis=false)=>{
     const models=unique(list.filter(m=>analysis?(Object.hasOwn(officialVisual,m)?officialVisual[m]:isVisualModel(m,c.vision||[])):modelKind(m,c)===(c.mode==='svg'?'chat':'image')&&(c.mode!=='image'||selectableImage(m,c))));
     if(analysis||!conciseImage(c))return models;
