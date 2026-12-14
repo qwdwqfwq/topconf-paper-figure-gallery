@@ -87,25 +87,6 @@
       </details>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.aiyoyoo.com/register?aff=SAD34WPXTQWU"><strong>CrazyToken</strong></a><br>
-      <a href="https://www.aiyoyoo.com/register?aff=SAD34WPXTQWU"><img src="docs/crazytoken-banner.png" alt="CrazyToken 大模型 API 平台，点击专属注册链接" width="430"></a><br>
-      <sub>多模型 API · 科研创作｜<a href="https://www.aiyoyoo.com/register?aff=SAD34WPXTQWU"><strong>专属注册领 $20 ↗</strong></a></sub>
-      <details>
-        <summary><sub>详细介绍与活动说明</sub></summary>
-        <p>感谢 CrazyToken 对本项目的赞助支持！</p>
-        <ul>
-          <li><strong>超低成本</strong>：最低 0.05× 倍率，低至官方定价的 5%，Token 级账单透明可查。</li>
-          <li><strong>全模型支持</strong>：支持 Claude、GPT、Gemini、Kimi、GLM、DeepSeek、Qwen、Grok，辅助论文理解、代码绘图与英文润色。</li>
-          <li><strong>满血输出</strong>：官方原生通道，不掺水、不混模、不压缩长上下文。</li>
-          <li><strong>高效出图</strong>：稳定高速，结合顶会主图参考与 FigureForge，加速版式分析、主图生成与迭代。</li>
-          <li><strong>科研福利</strong>：注册即送 $20 体验额度，充值额外加赠，提供 1 对 1 远程配置服务。</li>
-        </ul>
-        <a href="https://www.aiyoyoo.com/register?aff=SAD34WPXTQWU">专属注册 · 领取福利 ↗</a>
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://nonelinear.com.cn/"><strong>非线智能 API</strong></a><br>
       <a href="https://nonelinear.com.cn/"><img src="docs/nonelinear-banner.png" alt="非线智能 API — nonelinear.com.cn" width="430"></a><br>
       <sub>多模型一站接入 · 科研绘图</sub><br>
@@ -122,7 +103,6 @@
         <p>接入与使用教程：<a href="https://docs.nonelinear.com.cn/scenes/overview">非线智能 API 快速接入指南 ↗</a></p>
       </details>
     </td>
-    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
