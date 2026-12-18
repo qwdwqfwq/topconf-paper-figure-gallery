@@ -7,6 +7,7 @@
 | [analytics](analytics/) | 匿名访问统计 |
 | [infistar-image-relay](infistar-image-relay/) | 步骤三生图请求与任务恢复 |
 | [nonelinear-relay](nonelinear-relay/) | NoneLinear 请求转发与流式响应 |
+| [pdf-region](pdf-region/) | 从画廊卡片一键导出 PPTX，或上传 PDF 手动框选（可选） |
 | [reference-analysis-backend](reference-analysis-backend/) | 参考图分析与访问入口 |
 | [revision-image-jobs](revision-image-jobs/) | 图片修改任务、上传与结果恢复 |
 | [revision-image-receiver](revision-image-receiver/) | 图片修改结果接收 |

@@ -68,6 +68,16 @@
   const empty = $("#empty");
   const sentinel = $("#sentinel");
   const endHint = $("#end-hint");
+  // A plain static checkout (including file://) needs no conversion service.
+  if (location.protocol === "http:" || location.protocol === "https:") {
+    fetch("./pdf-region/health", { cache: "no-store" })
+      .then((r) => {
+        if (!r.ok || r.headers.get("X-PDF-Region") !== "1") return;
+        document.querySelectorAll("[data-pdf-region]").forEach((el) => el.hidden = false);
+        $("#lb-export-pptx").hidden = r.headers.get("X-Card-Export") !== "1";
+      })
+      .catch(() => {}); // The optional service may be absent.
+  }
   const countEl = $("#result-count");
   $("#total-figures").textContent = figures.length.toLocaleString();
   const nBest = figures.filter((f) => f.award).length;
@@ -408,7 +418,7 @@
 
   function lightboxControls() {
     return Array.from(lbDialog.querySelectorAll("a[href], button:not([disabled])"))
-      .filter((element) => getComputedStyle(element).visibility !== "hidden");
+      .filter((element) => element.getClientRects().length && getComputedStyle(element).visibility !== "hidden");
   }
 
   function trapLightboxFocus(e) {
@@ -441,6 +451,72 @@
     target.style.top = `${(image.top + image.bottom + paper.top + paper.bottom) / 4 - actions.top}px`;
   }
 
+  // Jobs belong to figures, not to the currently visible lightbox. Browsing
+  // another card while a conversion is pending must not change its download.
+  const exportsByFigure = new Map();
+  const exportButton = $("#lb-export-pptx");
+  function showExport(id) {
+    if (id !== currentId) return;
+    const state = exportsByFigure.get(id);
+    const status = $("#lb-export-status");
+    const busy = Boolean(state && !state.done && !state.error);
+    const label = busy ? state.stage : state?.error ? "retry" : state?.done ? "again" : "export";
+    exportButton.textContent = GAL_I18N.t("pdf." + label);
+    exportButton.disabled = busy;
+    status.hidden = !state;
+    status.classList.toggle("failed", Boolean(state?.error));
+    if (state) status.textContent = GAL_I18N.t("pdf." + (state.error || (busy ? "working" : state.result || "done")));
+  }
+
+  exportButton.addEventListener("click", async () => {
+    const id = currentId;
+    if (!id || exportButton.disabled) return;
+    const state = { stage: "queued" };
+    exportsByFigure.set(id, state);
+    showExport(id);
+    try {
+      const base = "./pdf-region/api/";
+      const start = await fetch(base + "cards/" + encodeURIComponent(id), {
+        method: "POST", headers: { "X-FigureSlide": "1" }
+      });
+      if (!start.ok) throw Error(start.status === 409 ? "busy" : "error");
+      const job = await start.json();
+      const url = base + "docs/" + job.id;
+      let retries = 0;
+      for (;;) {
+        let result;
+        try {
+          const response = await fetch(url, { cache: "no-store" });
+          if (!response.ok) throw Error("error");
+          result = await response.json();
+          const kind = response.headers.get("X-Card-Result");
+          if (kind === "pictures" || kind === "heatmap") state.result = kind;
+          retries = 0;
+        } catch (e) {
+          if (++retries > 3) throw e;
+          await new Promise(resolve => setTimeout(resolve, 1500));
+          continue;
+        }
+        if (result.job !== job.job) throw Error("error");
+        if (result.state === "error") throw Error(result.error);
+        if (result.state === "done") break;
+        state.stage = result.state;
+        showExport(id);
+        await new Promise(resolve => setTimeout(resolve, 1500));
+      }
+      const link = document.createElement("a");
+      link.href = url + "/jobs/" + job.job + "/final.pptx";
+      link.download = id + ".pptx";
+      document.body.append(link);
+      link.click();
+      link.remove();
+      state.done = true;
+    } catch (e) {
+      state.error = ["no_pdf", "no_match", "busy", "timeout"].includes(e.message) ? e.message : "error";
+    }
+    showExport(id);
+  });
+
   function setFigureContent(f) {
     currentId = f.id;
     lbImg.src = f.image;
@@ -470,6 +546,8 @@
     $("#lb-title").textContent = f.title;
     $("#lb-authors").textContent = (f.authors || []).join(", ");
     $("#lb-paper").href = f.paper || "#";
+    $("#lb-pdf-region").href = "./pdf-region/?figure=" + encodeURIComponent(f.id);
+    showExport(f.id);
     $("#lb-image").href = f.image;
     const i = currentIndex();
     $("#lb-prev").style.visibility = i > 0 ? "visible" : "hidden";
