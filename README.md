@@ -193,6 +193,12 @@ python -m http.server 8000
 
 上述方式只提供静态页面，不会启动 FigureForge 后端。使用 FigureForge 的完整功能，推荐访问[在线工具](https://topconf-paper-figure-gallery.cn/forge/)，并按页面提示配置所选服务商的 API Key；自行部署还需配置相应后端服务与接口。
 
+### 从 PDF 提取可编辑组件（可选）
+
+按[本地启动说明](services/pdf-region/)启用转换服务后，打开参考图详情，点击「一键导出 PPTX」。服务会查找论文 PDF、对照画廊图片定位原图并自动下载单页 PPTX。没有找到匹配的原图时，可以点「手动框选」上传 PDF。首页的「PDF 取图转 PPT」也支持选取自己的论文中的任意组件。
+
+转换在本机 CPU 上运行，无需配置 API Key。PDF 里的文字和矢量路径会尽量还原为可编辑对象，扫描页和位图仍以图片保留。纯静态部署默认隐藏该入口。
+
 ## 🗃️ 仓库结构
 
 ```
