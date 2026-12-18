@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="title">PDF → PowerPoint</title>
+  <link rel="stylesheet" href="./static/editor.css">
+  <script defer src="../assets/i18n.js"></script>
+  <script defer src="./static/editor.js"></script>
+</head>
+<body>
+  <header>
+    <a class="back" href="../{% if ref %}#f={{ ref.id }}{% endif %}"><span>←</span> <span data-i18n="gallery"></span></a>
+    <h1>PDF <span>→</span> PowerPoint</h1>
+    <button id="lang"></button>
+    <button class="primary" id="open" data-i18n="upload"></button>
+    <input hidden id="file" type="file" accept="application/pdf,.pdf">
+  </header>
+  <main>
+    <aside id="pages" hidden>
+      <h2><span data-i18n="pages"></span><span id="count"></span></h2>
+      <div id="thumbs"></div>
+    </aside>
+    <section id="workspace">
+      <div id="tools" hidden>
+        <strong id="filename"></strong>
+        <div class="controls">
+          <button id="prev" data-i18n-aria="prev">‹</button>
+          <input id="number" inputmode="numeric" data-i18n-aria="pages">
+          <span id="total"></span>
+          <button id="next" data-i18n-aria="next">›</button>
+          <div class="sep"></div>
+          <button id="out" data-i18n-aria="zoomOut">−</button>
+          <button id="fit" data-i18n-title="fit"></button>
+          <button id="in" data-i18n-aria="zoomIn">+</button>
+          <button id="pan" aria-pressed="false" data-i18n="pan"></button>
+        </div>
+        <button id="remove" data-i18n="remove" data-i18n-title="removeTitle"></button>
+      </div>
+      <div id="viewport">
+        <section id="blank">
+          <div class="upload-icon">
+            <svg width="35" height="35" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15v4q0 1 1 1h14q1 0 1-1v-4M7 9l5-5 5 5M12 4v11"/></svg>
+          </div>
+          <h2 data-i18n="drop"></h2>
+          <p data-i18n="intro"></p>
+          <button class="primary" id="browse" data-i18n="choose"></button>
+          <button class="link" id="demo" data-i18n="demo"></button>
+          <small data-i18n="limit"></small>
+        </section>
+        <div id="paper" hidden>
+          <img alt="PDF" id="page" draggable="false">
+          <div tabindex="0" id="box" data-i18n-aria="adjust" hidden>
+            {% for grip in ['nw','ne','sw','se'] %}<i data-grip="{{ grip }}"></i>{% endfor %}
+          </div>
+        </div>
+      </div>
+      <div id="loading" hidden data-i18n="loading"></div>
+    </section>
+    <aside id="panel">
+      {% if ref %}
+      <section id="reference">
+        <h2 data-i18n="ref"></h2>
+        <a href="../{{ ref.image }}" target="_blank" rel="noopener"><img src="../{{ ref.image }}" alt="{{ ref.title }}"></a>
+        <p>{{ ref.title }}</p>
+        {% if ref.link %}<a href="{{ ref.link }}" target="_blank" rel="noopener noreferrer" data-i18n="source"></a>{% endif %}
+      </section>
+      {% endif %}
+      <section>
+        <h2><span data-i18n="selection"></span><button id="clear" class="link" data-i18n="clear"></button></h2>
+        <p data-i18n="hint"></p>
+        <button id="preview" data-i18n-aria="preview">
+          <span id="empty" data-i18n="noSelection"></span>
+          <canvas id="crop" hidden></canvas>
+          <img id="render" alt="PowerPoint" hidden>
+        </button>
+        <div class="row"><small id="size">—</small><button id="full" class="link" data-i18n="full"></button></div>
+      </section>
+      <div id="status" role="status" hidden></div>
+      <div id="error" role="alert" hidden></div>
+      <button class="primary action" id="convert" data-i18n="convert" disabled></button>
+      <a class="primary action" id="download" data-i18n="download" download hidden></a>
+      <button id="again" class="action" data-i18n="again" hidden></button>
+      <footer>
+        <p data-i18n="limits"></p>
+        <p data-i18n="privacy"></p>
+      </footer>
+    </aside>
+  </main>
+  <dialog id="compare">
+    <h2><span data-i18n="preview"></span><button id="close" data-i18n-aria="close">×</button></h2>
+    <div class="pair">
+      <figure><figcaption data-i18n="selection"></figcaption><img id="original" alt="PDF"></figure>
+      <figure id="result"><figcaption>PowerPoint</figcaption><img id="final" alt="PPTX"></figure>
+    </div>
+  </dialog>
+</body>
+</html>
