@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/social-preview.png">
 <meta name="twitter:image:alt" content="Top-Conf Figure Gallery — Figure 1 / teaser figures from six top AI conferences, 2023–2026">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ccircle cx='36' cy='38' r='10' fill='white'/%3E%3Crect x='28' y='54' width='44' height='7' rx='3.5' fill='%23a5b4fc'/%3E%3Crect x='28' y='67' width='30' height='7' rx='3.5' fill='%23a5b4fc'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261218c">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -99,14 +99,21 @@
       </div>
     </div>
   <p class="intro" data-i18n-html="intro" hidden></p>
-    <a class="forge-cta" href="./forge/">
-      <span class="fc-ic" aria-hidden="true">🛠️</span>
-      <span class="fc-main">
-        <span class="fc-t">FigureForge Beta</span>
-        <span class="fc-s" data-i18n="cta.sub"></span>
-      </span>
-      <span class="fc-go" data-i18n="cta.go"></span>
-    </a>
+    <div class="gallery-tools">
+      <a class="forge-cta" href="./forge/">
+        <span class="fc-ic" aria-hidden="true">🛠️</span>
+        <span class="fc-main">
+          <span class="fc-t">FigureForge Beta</span>
+          <span class="fc-s" data-i18n="cta.sub"></span>
+        </span>
+        <span class="fc-go" data-i18n="cta.go"></span>
+      </a>
+      <a class="pdf-cta" href="./pdf-region/" data-pdf-region hidden>
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13M3 6h13a2 2 0 0 1 2 2v13"/></svg>
+        <span><strong data-i18n="pdf.title"></strong><small data-i18n="pdf.subtitle"></small></span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -206,15 +213,20 @@
           <a id="lb-paper" class="primary-btn" target="_blank" rel="noopener" data-i18n="lb.openPaper"></a>
           <span id="lb-separator-target" class="lb-separator-target" aria-hidden="true">/</span>
         </div>
+        <div class="lb-export" data-pdf-region hidden>
+          <button id="lb-export-pptx" class="primary-btn" hidden></button>
+          <a id="lb-pdf-region" data-i18n="pdf.manual"></a>
+          <span id="lb-export-status" role="status" hidden></span>
+        </div>
       </div>
     </div>
   </div>
 </div>
 
 <script src="assets/i18n.js"></script>
-<script src="assets/i18n_gallery.js"></script>
+<script src="assets/i18n_gallery.js?v=20261218c"></script>
 <script src="assets/figures.js"></script>
-<script src="assets/app.js?v=20261001"></script>
+<script src="assets/app.js?v=20261218c"></script>
 <dialog id="support-dialog" class="support-dialog" aria-labelledby="support-heading">
   <button id="support-close" class="support-close" type="button" aria-label="关闭支持作者弹窗">×</button>
   <h2 id="support-heading">请作者喝杯咖啡 ☕</h2>

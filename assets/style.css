@@ -95,7 +95,17 @@ h1 { margin: 0; font-size: 20px; letter-spacing: .2px; font-weight: 800; }
   background: rgba(79, 70, 229, .09); border-radius: 6px; padding: 1px 7px; margin-right: 2px;
 }
 
-/* ---------- FigureForge entry ---------- */
+/* ---------- Gallery tools ---------- */
+.gallery-tools { display: flex; align-items: stretch; flex-wrap: wrap; gap: 0 12px; }
+.gallery-tools .forge-cta { flex: 2 1 600px; min-width: 0; }
+.pdf-cta {
+  flex: 1 1 280px; display: flex; align-items: center; gap: 14px; margin: 13px 0 2px;
+  padding: 12px 18px; border: 1px solid #c9c8f8; border-radius: 14px; background: #f5f5ff;
+}
+.pdf-cta:hover { background: #edecff; border-color: var(--accent); text-decoration: none; }
+.pdf-cta strong { display: block; font-size: 15px; }
+.pdf-cta small { display: block; margin-top: 2px; color: var(--ink-soft); font-size: 12.5px; }
+.pdf-cta > :last-child { margin-left: auto; }
 .forge-cta {
   display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
   margin: 13px 0 2px; padding: 13px 20px; border-radius: 14px;
@@ -330,6 +340,18 @@ h1 { margin: 0; font-size: 20px; letter-spacing: .2px; font-weight: 800; }
 .lightbox-meta h2 { margin: 0; font-size: 17px; line-height: 1.4; }
 .lb-authors { margin: 0; font-size: 13px; color: var(--ink-soft); }
 .lb-actions { position: relative; margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; padding-top: 14px; }
+.lb-export { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 15px; font-size: 13px; }
+.lb-export button { font-family: inherit; line-height: 1.5; }
+.lb-export button:disabled { cursor: progress; background: #edebff; border-color: transparent; color: #4338ca; }
+.lb-export button:disabled::before {
+  content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px;
+  border: 2px solid #c8c3fe; border-top-color: currentColor; border-radius: 50%;
+  animation: pdf-progress .9s linear infinite; vertical-align: -2px;
+}
+@keyframes pdf-progress { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .lb-export button:disabled::before { animation: none; } }
+#lb-export-status { width: 100%; font-size: 12px; color: var(--ink-soft); }
+#lb-export-status.failed { color: #a43120; }
 .lb-separator-target {
   position: absolute; transform: translate(-50%, -50%);
   font-size: 12px; font-weight: 600; opacity: 0; pointer-events: none;

@@ -1,0 +1,7 @@
+Flask>=3.1,<4
+PyMuPDF>=1.26.5,<2
+python-pptx>=1.0.2,<2
+Pillow>=10.4
+numpy>=2.0
+opencv-python-headless>=4.10
+shapely>=2.0,<3
