@@ -409,7 +409,10 @@
 
   function figureHash() {
     const match = /^#f=([A-Za-z0-9._-]+)$/.exec(location.hash);
-    return match ? match[1] : null;
+    if (!match) return null;
+    // A shared link may predate the selection of a different figure for this paper.
+    const figure = figures.find((f) => f.source_id === match[1]);
+    return figure ? figure.id : match[1];
   }
 
   /* ---------- lightbox with prev/next over the filtered list ---------- */
