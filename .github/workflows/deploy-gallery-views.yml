@@ -62,13 +62,30 @@ jobs:
           retention-days: 90
           if-no-files-found: error
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-artifact@v4
+      - name: Stage only the verified public files
+        run: |
+          mkdir "$RUNNER_TEMP/site"
+          tar -mxf "$RUNNER_TEMP/gallery/artifact.tar" -C "$RUNNER_TEMP/site"
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/gallery/artifact.tar
+          path: ${{ runner.temp }}/site
           retention-days: 30
-          compression-level: 0
-          if-no-files-found: error
+      - name: Verify final Pages archive against the approved public file manifest
+        run: |
+          python - <<'PY'
+          import os, runpy, tarfile
+          release = runpy.run_path('scripts/publish-gallery-views.py')
+          entries = []
+          with tarfile.open(os.path.join(os.environ['RUNNER_TEMP'], 'artifact.tar')) as archive:
+              for member in archive:
+                  if member.isdir():
+                      continue
+                  release['require'](member.isfile() and member.mode == 0o644, 'unexpected Pages member')
+                  entries.append(release['entry'](member.name.removeprefix('./'), archive.extractfile(member).read()))
+          entries.sort(key=lambda e: e['path'])
+          release['require'](release['digest'](entries) == release['AFTER'], 'Pages archive mismatch')
+          print('Verified all', len(entries), 'public files in the final Pages archive.')
+          PY
       - name: Wait for artifact metadata
         run: sleep 25
       - name: Verify both production baselines immediately before deployment
