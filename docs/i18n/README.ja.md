@@ -15,15 +15,6 @@
 
 <img src="../demo.gif" alt="オンラインギャラリー" width="920">
 
-### ✨ FigureForgeの生成例
-
-FigureForgeで実際に生成した図です。細部を編集できる形式で書き出せます。
-
-<table>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/robot-policy.png"><img src="../figureforge-examples/robot-policy.png" alt="ロボットの方策と実行" width="430"></a><br><strong>ロボットの方策と実行</strong></td><td width="50%" align="center"><a href="../figureforge-examples/controllable-video-generation.jpg"><img src="../figureforge-examples/controllable-video-generation.jpg" alt="時空間拡散Transformerによる制御可能な動画生成" width="430"></a><br><strong>時空間拡散Transformerによる制御可能な動画生成</strong></td></tr>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="湿式粉砕したヨシ茎スラリーの安定性とレオロジー制御" width="430"></a><br><strong>湿式粉砕したヨシ茎スラリーの安定性とレオロジー制御</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="LLMの迎合行動の因果分析" width="430"></a><br><strong>LLMの迎合行動の因果分析</strong></td></tr>
-</table>
-
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3413-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
@@ -48,7 +39,7 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 
 論文のメイン図を描く前に、主要学会の図の構成を見てみましょう。メイン図やティーザー図を検索・絞り込みできます。ギャラリーのフロントエンドはビルド不要で、ローカルでのオフライン閲覧に対応しています。FigureForgeのオンライン検索とモデル機能にはインターネット接続が必要です。
 
-[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/) · [FigureForgeで作図](https://topconf-paper-figure-gallery.cn/forge/) · [デモ動画](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [データと手法](../METHODOLOGY.md) · [画像の権利・削除](../IMAGES_POLICY.md) · [貢献ガイド](../../.github/CONTRIBUTING.md)
+[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/) · [FigureForgeで作図](https://topconf-paper-figure-gallery.cn/forge/) · [データと手法](../METHODOLOGY.md) · [画像の権利・削除](../IMAGES_POLICY.md) · [貢献ガイド](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -90,34 +81,6 @@ FigureForgeで実際に生成した図です。細部を編集できる形式で
 - 論文本文にある複数の候補を、キャプションや本文中の説明と照らし合わせます。*Overview*、*Framework*、*Architecture*、*Pipeline* などを手がかりに、図番号にかかわらず研究の要点を伝える図を優先します。
 - 折れ線グラフ、棒グラフ、データ表などの単独掲載は対象外です。手法の説明を補うグラフを含む模式図は候補に残します。同じ論文で別の図を探し、適切な図がなければその論文を除外します。タグは切り抜き後の図に合わせます。
 - ギャラリーの基本的な閲覧・絞り込み・キーワード検索は、フロントエンドのビルドなしでローカルでオフライン利用できます。FigureForgeのオンライン機能はバックエンドサービスとモデルAPIを使用します。
-
-### 🛠️ FigureForge Beta
-
-論文を説明すると、学会論文の図をレイアウトの参考にしてFigure 1の下書きを作成します。ブラウザで操作し、意味検索はバックエンドサービスが提供します。論文の解析、参考図の分析、画像生成などのモデル機能には、インターネット経由のAPI呼び出しが必要です。 **[FigureForgeを試す →](https://topconf-paper-figure-gallery.cn/forge/)**
-
-<p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
-
-**[▶ 完全デモ動画 · 3分23秒 · 音声あり](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
-
-[![完全デモ動画 · 3分23秒 · 音声あり](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
-
-1. **論文を入力：** タイトルと要旨を貼り付けるか、PDFをアップロードしてステップ1のモデルに概要・構造・処理・結果の関連箇所を要約させます。「入力 → 手法 → 出力」を一文で書いても構いません。
-
-2. **パターンを選択：** システムやエージェントは`framework`、処理フローは`pipeline`、モデル内部は`architecture`、視覚的比喩は`conceptual`を選びます。`teaser`と`taxonomy`もあります。
-
-3. **参考図を選択：** CLIP + BM25で参考図を検索し、関連度を表示します。二段階モードは同じ型を最低4枚、最大10枚、直接モードは2〜4枚選びます。
-
-   ![FigureForgeで作図](../../forge/tutorial/02_pick_refs.png)
-
-4. **分析してから生成：** 視覚モデルが配置、要素、配色、階層を整理し、代表的な4〜6枚を選んでから下書きを生成します。
-
-   ![FigureForgeで作図](../../forge/tutorial/03_analyze.png?v=20261002)
-
-5. **編集用に書き出す**：pptx、vsdx、svg、draw.io から選べます。ギャラリーのGPTモデルを使えば、極めて高い精度で再現できます。
-
-> 図の作成にはseedreamを使用しています。実際にはギャラリー内のGemini bananaを使用してください。
-
-> ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 
 ### 論文・画像を提案
 
@@ -166,7 +129,7 @@ python -m http.server 8000
 
 リポジトリ全体をクローンし、`assets/`や`images/`などのリソースを残しておけば、`index.html`をダブルクリックしてギャラリーの閲覧・絞り込み・ローカルデータの検索をオフラインで利用できます。論文などの外部リンクを開くにはインターネット接続が必要です。
 
-上記の方法は静的ページを提供するだけで、FigureForgeのバックエンドは起動しません。FigureForgeの全機能を使うには[オンラインツール](https://topconf-paper-figure-gallery.cn/forge/)を推奨します。画面の案内に従って、選択したサービス提供元のAPIキーを設定してください。独自にデプロイする場合は、対応するバックエンドサービスとAPIエンドポイントの設定も必要です。
+このリポジトリにはギャラリーが含まれています。FigureForge のリンクはどちらも[オンラインサービス](https://topconf-paper-figure-gallery.cn/forge/)を開きます。FigureForge の利用と PPT のダウンロードにはインターネット接続が必要です。
 
 ## 🗃️ リポジトリ構成
 
@@ -182,8 +145,7 @@ python -m http.server 8000
 ├── curation/
 ├── scripts/
 ├── docs/
-├── forge/                   # FigureForgeフロントエンド（バックエンドサービス・モデルAPIと併用）
-├── services/                # バックエンドサービス（意味検索、モデルリクエストの転送など）
+├── services/analytics/
 └── .github/workflows/
 ```
 

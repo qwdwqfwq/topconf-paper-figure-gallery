@@ -15,15 +15,6 @@ Aidez à maintenir une source ouverte d’inspiration pour les figures scientifi
 
 <img src="../demo.gif" alt="Galerie en ligne" width="920">
 
-### ✨ Exemples générés avec FigureForge
-
-Figures réellement produites avec FigureForge, avec export des détails modifiables.
-
-<table>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/robot-policy.png"><img src="../figureforge-examples/robot-policy.png" alt="Politique robotique et exécution" width="430"></a><br><strong>Politique robotique et exécution</strong></td><td width="50%" align="center"><a href="../figureforge-examples/controllable-video-generation.jpg"><img src="../figureforge-examples/controllable-video-generation.jpg" alt="Génération vidéo contrôlable par Transformer de diffusion spatiotemporelle" width="430"></a><br><strong>Génération vidéo contrôlable par Transformer de diffusion spatiotemporelle</strong></td></tr>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="Stabilité et rhéologie de suspensions de tiges de roseau broyées par voie humide" width="430"></a><br><strong>Stabilité et rhéologie de suspensions de tiges de roseau broyées par voie humide</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="Analyse causale de la complaisance des LLM" width="430"></a><br><strong>Analyse causale de la complaisance des LLM</strong></td></tr>
-</table>
-
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3413-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
@@ -48,7 +39,7 @@ Figures réellement produites avec FigureForge, avec export des détails modifia
 
 Avant de dessiner votre figure principale, découvrez la composition des figures des grandes conférences. La recherche et les filtres permettent de retrouver des schémas et des vues d’ensemble. L’interface de la galerie ne nécessite aucune compilation et permet une consultation locale hors ligne ; les fonctions de recherche en ligne et les modèles de FigureForge nécessitent une connexion Internet.
 
-[Galerie en ligne](https://topconf-paper-figure-gallery.cn/) · [Dessiner avec FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Vidéo de démonstration](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Données et méthode](../METHODOLOGY.md) · [Droits / retrait](../IMAGES_POLICY.md) · [Guide de contribution](../../.github/CONTRIBUTING.md)
+[Galerie en ligne](https://topconf-paper-figure-gallery.cn/) · [Dessiner avec FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Données et méthode](../METHODOLOGY.md) · [Droits / retrait](../IMAGES_POLICY.md) · [Guide de contribution](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -90,34 +81,6 @@ Cette galerie rassemble les figures principales et les vues d’ensemble de six 
 - Nous comparons les figures du corps de l’article avec leurs légendes et les passages qui les commentent. Les mots *Overview*, *Framework*, *Architecture* et *Pipeline* aident à repérer les candidates. Nous privilégions la figure qui explique le mieux les travaux, quel que soit son numéro.
 - Nous écartons les tableaux de données et les graphiques isolés, notamment les courbes et les diagrammes en barres. Un schéma explicatif peut intégrer un graphique. Nous cherchons une autre figure dans le même article et retirons celui-ci si aucune ne convient. Le type visuel dépend du cadrage final.
 - La consultation de base, les filtres et la recherche par mots-clés fonctionnent localement hors ligne, sans compilation de l’interface ; les fonctions en ligne de FigureForge dépendent de services backend et d’API de modèles.
-
-### 🛠️ FigureForge Beta
-
-Décrivez votre article et utilisez des figures comme références de composition pour créer une première version. Vous utilisez l’interface dans le navigateur ; la recherche sémantique est assurée par des services backend. Les fonctions de modèles, comme l’analyse de l’article et des figures de référence ou la génération d’images, nécessitent des appels API en ligne. **[Essayer FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
-
-<p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
-
-**[▶ Démonstration complète · 3 min 23 · avec son](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
-
-[![Démonstration complète · 3 min 23 · avec son](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
-
-1. **Décrire l’article :** collez titre et résumé, importez un PDF que le modèle de l’étape 1 lit pour résumer les sections pertinentes, ou décrivez entrée → méthode → sortie.
-
-2. **Choisir un type :** `framework` pour les systèmes et agents, `pipeline` pour les processus, `architecture` pour les structures internes, `conceptual` pour les métaphores ; également `teaser` et `taxonomy`.
-
-3. **Sélectionner des références :** recherche CLIP + BM25 dans la collection de référence, avec score de pertinence. Au moins 4 références du même type en mode deux phases, jusqu’à 10 ; 2–4 en mode direct.
-
-   ![Dessiner avec FigureForge](../../forge/tutorial/02_pick_refs.png)
-
-4. **Analyser puis générer :** le modèle visuel résume composition, éléments, couleurs et hiérarchie, sélectionne 4–6 figures représentatives, puis génère.
-
-   ![Dessiner avec FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
-
-5. **Exporter pour modifier** : choisissez pptx, vsdx, svg ou draw.io. Utilisez le modèle GPT de la galerie pour une reproduction d’une très grande fidélité.
-
-> L’exemple a été généré avec seedream ; veuillez utiliser Gemini banana dans la galerie.
-
-> ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 
 ### Proposer un article ou une figure
 
@@ -166,7 +129,7 @@ python -m http.server 8000
 
 Après avoir cloné tout le dépôt et conservé les ressources comme `assets/` et `images/`, vous pouvez aussi ouvrir `index.html` par un double-clic pour consulter la galerie, filtrer et rechercher les données locales hors ligne. Les liens externes, notamment vers les articles, nécessitent toujours une connexion Internet.
 
-Ces méthodes ne fournissent que des pages statiques et ne démarrent pas le backend de FigureForge. Pour utiliser toutes les fonctions de FigureForge, privilégiez l’[outil en ligne](https://topconf-paper-figure-gallery.cn/forge/) et configurez la clé API du fournisseur choisi selon les indications de la page. Un déploiement autonome nécessite aussi les services backend et les points d’accès correspondants.
+Ce dépôt contient la galerie. Les deux liens FigureForge ouvrent le [service en ligne](https://topconf-paper-figure-gallery.cn/forge/). FigureForge et le téléchargement de PPT nécessitent une connexion Internet.
 
 ## 🗃️ Structure du dépôt
 
@@ -182,8 +145,7 @@ Ces méthodes ne fournissent que des pages statiques et ne démarrent pas le bac
 ├── curation/
 ├── scripts/
 ├── docs/
-├── forge/                   # Interface FigureForge (avec services backend et API de modèles)
-├── services/                # Services backend (recherche sémantique, relais des requêtes de modèles, etc.)
+├── services/analytics/
 └── .github/workflows/
 ```
 

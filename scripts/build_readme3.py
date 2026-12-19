@@ -260,7 +260,7 @@ python -m http.server 8000
 │   ├── i18n/                # English / Français / Русский / 한국어 / 日本語
 │   ├── operations/          # 历史运维记录
 │   └── *.md                 # 方法、更新记录与图片版权说明
-└── .github/workflows/       # GitHub Pages 自动部署
+└── .github/workflows/       # 画廊数据校验
 ```
 
 ## 🔧 数据管线与复现

@@ -15,15 +15,6 @@ Keep research figure inspiration open and help the tools grow. Individuals and o
 
 <img src="../demo.gif" alt="Live gallery" width="920">
 
-### ✨ FigureForge generated examples
-
-Actual figures generated with FigureForge. Export with editable details.
-
-<table>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/robot-policy.png"><img src="../figureforge-examples/robot-policy.png" alt="Robot policy and execution" width="430"></a><br><strong>Robot policy and execution</strong></td><td width="50%" align="center"><a href="../figureforge-examples/controllable-video-generation.jpg"><img src="../figureforge-examples/controllable-video-generation.jpg" alt="Controllable video generation with a spatiotemporal diffusion Transformer" width="430"></a><br><strong>Controllable video generation with a spatiotemporal diffusion Transformer</strong></td></tr>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="Stability and rheology control of wet-milled reed straw slurries" width="430"></a><br><strong>Stability and rheology control of wet-milled reed straw slurries</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="Causal analysis of sycophancy in LLMs" width="430"></a><br><strong>Causal analysis of sycophancy in LLMs</strong></td></tr>
-</table>
-
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3413-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
@@ -48,7 +39,7 @@ Actual figures generated with FigureForge. Export with editable details.
 
 Explore how authors at leading conferences illustrate their main ideas. Search and filter the gallery for overviews, diagrams and teasers. The gallery frontend requires no build and supports local offline browsing; FigureForge's online search and model features require an internet connection.
 
-[Live gallery](https://topconf-paper-figure-gallery.cn/) · [Draw with FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Demo video](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Data and methodology](../METHODOLOGY.md) · [Image policy / takedown](../IMAGES_POLICY.md) · [Contribution guide](../../.github/CONTRIBUTING.md)
+[Live gallery](https://topconf-paper-figure-gallery.cn/) · [Draw with FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Data and methodology](../METHODOLOGY.md) · [Image policy / takedown](../IMAGES_POLICY.md) · [Contribution guide](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -90,34 +81,6 @@ Top-Conf Figure Gallery collects representative figures and teasers from six ML/
 - We compare candidate figures in the main text with their captions and the passages that refer to them. Terms such as *Overview*, *Framework*, *Architecture* and *Pipeline* help identify promising figures. We choose the visual that best explains the work, regardless of figure number.
 - We exclude standalone plots and data tables, including line and bar charts. A diagram can still qualify if a chart supports its explanation. We look for a replacement in the same paper and omit the paper if none qualifies. Tags describe the final crop.
 - Basic gallery browsing, filtering and keyword search work locally offline, with no frontend build required; FigureForge's online features depend on backend services and model APIs.
-
-### 🛠️ FigureForge Beta
-
-Describe your paper and use conference figures as layout references for your Figure 1 draft. You interact through the browser; backend services provide semantic search, while model features such as paper parsing, reference figure analysis and image generation require online API calls. **[Try FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
-
-<p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
-
-**[▶ Full demo video · 3:23 · with audio](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
-
-[![Full demo video · 3:23 · with audio](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
-
-1. **Describe the paper:** paste the title and abstract, upload a PDF for the Step 1 model to read and summarize relevant overview, architecture, pipeline and results sections, or state the input → method → output story.
-
-2. **Choose a pattern:** `framework` for systems or agents, `pipeline` for end-to-end flows, `architecture` for internal model structure, `conceptual` for visual metaphors, or `teaser` / `taxonomy`.
-
-3. **Select references:** CLIP + BM25 searches the reference collection and shows relevance scores. Two-stage mode uses at least 4 same-pattern references, up to 10; direct mode uses 2–4.
-
-   ![Draw with FigureForge](../../forge/tutorial/02_pick_refs.png)
-
-4. **Two stages — analyze, then generate:** a vision model summarizes layout, elements, palette and hierarchy, selects 4–6 representative figures, then generates the draft.
-
-   ![Draw with FigureForge](../../forge/tutorial/03_analyze.png?v=20261002)
-
-5. **Export for editing**: Choose pptx, vsdx, svg, or draw.io. Use the gallery's GPT model for extremely high-fidelity replication.
-
-> The example was generated with seedream; please use Gemini banana in the gallery.
-
-> ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 
 ### Suggest a paper or figure
 
@@ -166,7 +129,7 @@ python -m http.server 8000
 
 After cloning the full repository and keeping resources such as `assets/` and `images/`, you can also double-click `index.html` to browse the gallery, filter and search local data offline. External links, including papers, still require an internet connection.
 
-These methods only serve static pages and do not start the FigureForge backend. For the full FigureForge experience, use the [online tool](https://topconf-paper-figure-gallery.cn/forge/) and configure your selected provider's API key as prompted. Self-hosting also requires the corresponding backend services and endpoints.
+This repository contains the gallery. Both FigureForge links open the [online service](https://topconf-paper-figure-gallery.cn/forge/). FigureForge and PPT downloads require an internet connection.
 
 ## 🗃️ Repository structure
 
@@ -182,8 +145,7 @@ These methods only serve static pages and do not start the FigureForge backend. 
 ├── curation/
 ├── scripts/
 ├── docs/
-├── forge/                   # FigureForge frontend (uses backend services and model APIs)
-├── services/                # Backend services (semantic search, model request forwarding, etc.)
+├── services/analytics/
 └── .github/workflows/
 ```
 

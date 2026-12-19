@@ -15,15 +15,6 @@
 
 <img src="../demo.gif" alt="온라인 갤러리" width="920">
 
-### ✨ FigureForge 생성 예시
-
-FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 있도록 내보낼 수 있습니다.
-
-<table>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/robot-policy.png"><img src="../figureforge-examples/robot-policy.png" alt="로봇 정책과 실행" width="430"></a><br><strong>로봇 정책과 실행</strong></td><td width="50%" align="center"><a href="../figureforge-examples/controllable-video-generation.jpg"><img src="../figureforge-examples/controllable-video-generation.jpg" alt="시공간 확산 Transformer를 이용한 제어 가능한 영상 생성" width="430"></a><br><strong>시공간 확산 Transformer를 이용한 제어 가능한 영상 생성</strong></td></tr>
-<tr><td width="50%" align="center"><a href="../figureforge-examples/reed-straw-slurry.jpg"><img src="../figureforge-examples/reed-straw-slurry.jpg" alt="습식 분쇄 갈대 줄기 슬러리의 안정성과 유변 특성 제어" width="430"></a><br><strong>습식 분쇄 갈대 줄기 슬러리의 안정성과 유변 특성 제어</strong></td><td width="50%" align="center"><a href="../figureforge-examples/sycophancy-analysis.png"><img src="../figureforge-examples/sycophancy-analysis.png" alt="LLM 아첨 행동의 인과 분석" width="430"></a><br><strong>LLM 아첨 행동의 인과 분석</strong></td></tr>
-</table>
-
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
 ![Figures](https://img.shields.io/badge/figures-3413-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
@@ -48,7 +39,7 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 
 논문 대표 그림을 그리기 전에 주요 학회 논문의 구성을 살펴보세요. 대표 그림과 티저 그림을 검색하고 필터링할 수 있습니다. 갤러리 프런트엔드는 빌드 없이 로컬에서 오프라인으로 탐색할 수 있으며, FigureForge의 온라인 검색과 모델 기능은 인터넷 연결이 필요합니다.
 
-[온라인 갤러리](https://topconf-paper-figure-gallery.cn/) · [FigureForge로 그리기](https://topconf-paper-figure-gallery.cn/forge/) · [시연 영상](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [데이터와 방법](../METHODOLOGY.md) · [이미지 권리 / 삭제](../IMAGES_POLICY.md) · [기여 안내](../../.github/CONTRIBUTING.md)
+[온라인 갤러리](https://topconf-paper-figure-gallery.cn/) · [FigureForge로 그리기](https://topconf-paper-figure-gallery.cn/forge/) · [데이터와 방법](../METHODOLOGY.md) · [이미지 권리 / 삭제](../IMAGES_POLICY.md) · [기여 안내](../../.github/CONTRIBUTING.md)
 
 </div>
 
@@ -90,34 +81,6 @@ FigureForge로 실제 생성한 그림입니다. 세부 요소를 편집할 수 
 - 논문 본문에 실린 여러 그림을 캡션과 본문 설명에 비추어 검토합니다. *Overview*, *Framework*, *Architecture*, *Pipeline* 등의 표현을 단서로 삼아 그림 번호와 관계없이 연구의 핵심을 가장 잘 보여 주는 그림을 우선합니다.
 - 꺾은선그래프, 막대그래프, 데이터 표 등으로만 구성된 그림은 제외합니다. 방법을 설명하는 도식에 보조 그래프가 포함된 경우는 유지할 수 있습니다. 같은 논문에서 대체할 그림을 찾고, 적합한 그림이 없으면 해당 논문을 제외합니다. 최종 이미지의 내용에 맞춰 유형을 지정합니다.
 - 갤러리의 기본 탐색, 필터링과 키워드 검색은 프런트엔드 빌드 없이 로컬에서 오프라인으로 사용할 수 있습니다. FigureForge의 온라인 기능은 백엔드 서비스와 모델 API를 사용합니다.
-
-### 🛠️ FigureForge Beta
-
-논문을 설명하면 학회 논문 그림의 배치를 참고해 Figure 1 초안을 만듭니다. 브라우저에서 조작하며 의미 검색은 백엔드 서비스가 제공합니다. 논문 파싱, 참고 그림 분석과 이미지 생성 등의 모델 기능은 인터넷을 통한 API 호출이 필요합니다. **[FigureForge 사용하기 →](https://topconf-paper-figure-gallery.cn/forge/)**
-
-<p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
-
-**[▶ 전체 시연 영상 · 3분 23초 · 소리 포함](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
-
-[![전체 시연 영상 · 3분 23초 · 소리 포함](../../assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
-
-1. **논문 입력:** 제목과 초록을 붙여 넣거나 PDF를 올려 1단계 모델이 개요·구조·흐름·결과 관련 부분을 요약하게 합니다. 입력 → 방법 → 출력을 한 문장으로 적어도 됩니다.
-
-2. **유형 선택:** 시스템·에이전트는 `framework`, 전체 흐름은 `pipeline`, 모델 내부는 `architecture`, 시각적 비유는 `conceptual`을 선택합니다. `teaser`, `taxonomy`도 지원합니다.
-
-3. **참고 그림 선택:** CLIP + BM25로 참고 그림을 검색하고 관련도 점수를 표시합니다. 2단계 모드는 같은 유형 최소 4개, 최대 10개이며 직접 모드는 2–4개입니다.
-
-   ![FigureForge로 그리기](../../forge/tutorial/02_pick_refs.png)
-
-4. **분석 후 생성:** 시각 모델이 배치·요소·색상·계층을 정리하고 대표 그림 4–6개를 고른 다음 초안을 생성합니다.
-
-   ![FigureForge로 그리기](../../forge/tutorial/03_analyze.png?v=20261002)
-
-5. **편집용으로 내보내기**: pptx, vsdx, svg, draw.io 중에서 선택할 수 있습니다. 갤러리의 GPT 모델을 사용하면 매우 높은 정확도로 재현할 수 있습니다.
-
-> 예시 이미지는 seedream으로 생성했습니다. 실제로는 갤러리의 Gemini banana를 사용해 주세요.
-
-> ![FigureForge](../../forge/tutorial/compare.png?v=20261002)
 
 ### 논문 또는 그림 제안
 
@@ -166,7 +129,7 @@ python -m http.server 8000
 
 저장소 전체를 복제하고 `assets/`, `images/` 등의 리소스를 유지하면 `index.html`을 더블클릭해 갤러리 탐색, 필터링과 로컬 데이터 검색을 오프라인으로 사용할 수 있습니다. 논문 등 외부 링크를 열려면 인터넷 연결이 필요합니다.
 
-위 방법은 정적 페이지만 제공하며 FigureForge 백엔드를 시작하지 않습니다. FigureForge의 전체 기능은 [온라인 도구](https://topconf-paper-figure-gallery.cn/forge/)에서 사용하는 것을 권장하며, 페이지 안내에 따라 선택한 서비스 제공자의 API 키를 설정하세요. 직접 배포하려면 해당 백엔드 서비스와 API 엔드포인트도 구성해야 합니다.
+이 저장소는 갤러리를 제공합니다. 두 FigureForge 링크 모두 [온라인 서비스](https://topconf-paper-figure-gallery.cn/forge/)로 연결됩니다. FigureForge 이용과 PPT 다운로드에는 인터넷 연결이 필요합니다.
 
 ## 🗃️ 저장소 구조
 
@@ -182,8 +145,7 @@ python -m http.server 8000
 ├── curation/
 ├── scripts/
 ├── docs/
-├── forge/                   # FigureForge 프런트엔드(백엔드 서비스 및 모델 API와 함께 사용)
-├── services/                # 백엔드 서비스(의미 검색, 모델 요청 전달 등)
+├── services/analytics/
 └── .github/workflows/
 ```
 

@@ -18,7 +18,7 @@ data/selected_prev.json
 # Python
 __pycache__/
 *.pyc
-forge/infistar_matrix_results.json
+/forge/
 
 # OS / editor
 .DS_Store
