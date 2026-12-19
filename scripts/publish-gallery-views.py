@@ -19,6 +19,10 @@ BEFORE = '1b58ea15a95856baf3dc5642df017fae37b4b3b28170db70c0bf4c92c33db8f0'
 AFTER = '6734d6b3417e5dbb2f9193ee9e0fe45b8995daa484a7e41098cdd87e7cdb0a0d'
 
 
+TENCENT = '28b7cf2881e8479c4d560b68030ff2cd3c52ac56dcca3b87c7ef62a33608bbf8'
+PPT_LIST = '36a3d8e545b0a0a621497af2f6df4d5c545ccaa967d2e294f11434079b1b5990'
+
+
 def require(ok, message):
     if not ok:
         raise ValueError(message)
@@ -126,24 +130,58 @@ def check_base():
             break
     else:
         raise ValueError('no successful Pages publication found')
+    receipt = tencent_receipt()
+    require(all(receipt.get(k) == v for k, v in PREVIOUS.items()) and
+            receipt['tencentGalleryOverlay']['pagesTree'] == BEFORE, 'Tencent upstream has changed')
+    print('Verified previous Pages deployment and the separate Tencent gallery release.')
+
+
+def tencent_receipt():
     with tempfile.TemporaryDirectory() as directory:
         key = Path(directory) / 'id_ed25519'
-        key.write_text(os.environ.pop('TENCENT_STATIC_SSH_KEY').strip() + '\n')
+        key.write_text(os.environ['TENCENT_STATIC_SSH_KEY'].strip() + '\n')
         key.chmod(0o600)
         ssh = ['ssh', '-i', str(key), '-o', 'BatchMode=yes', '-o', 'IdentitiesOnly=yes',
                '-o', 'StrictHostKeyChecking=yes', '-o', 'ConnectTimeout=20', '-o', 'ServerAliveInterval=15',
                '-o', 'UserKnownHostsFile=' + str(Path('.github/tencent-known-hosts').resolve()),
                'gallery-publish@111.229.41.153', 'inventory']
         inventory = json.loads(subprocess.check_output(ssh, timeout=180))
-    require(inventory['verified'] and inventory['tree'] == digest(inventory['entries']) == BEFORE and
-            all(inventory['receipt'].get(k) == v for k, v in PREVIOUS.items()), 'Tencent live bytes changed')
-    print('Verified previous Pages deployment and all 3746 live Tencent files.')
+    receipt = inventory['receipt']
+    require(inventory['verified'] and inventory['tree'] == digest(inventory['entries']) == receipt['tree'] == TENCENT,
+            'Tencent live bytes changed')
+    extra = receipt['tencentGalleryOverlay']
+    require(extra['gallerySource'] == SOURCE and extra['sha256sumListDigest'] == PPT_LIST and
+            extra['extraFiles'] == 3452 and extra['extraDirectory'] == 'ppt-download-v1', 'PPT overlay changed')
+    # Verify the only difference from the Pages manifest is the Tencent download script.
+    entries = inventory['entries']
+    index = next(i for i, e in enumerate(entries) if e['path'] == 'index.html')
+    html = subprocess.check_output(['git', 'show', 'HEAD:index.html'])
+    button = b'<script defer src="ppt-download-v1/button.js"></script>\n'
+    require(entries[index] == entry('index.html', html.replace(b'</body>', button + b'</body>')), 'Tencent home')
+    entries[index] = entry('index.html', html)
+    require(digest(entries) == AFTER, 'unexpected difference between origins')
+    return receipt
+
+
+def confirm_tencent():
+    import time
+    for _ in range(32):
+        receipt = tencent_receipt()
+        if receipt['commit'] == os.environ['GITHUB_SHA'] and receipt['run'] == int(os.environ['GITHUB_RUN_ID']):
+            require(receipt['tencentGalleryOverlay']['pagesTree'] == AFTER, 'wrong upstream tree')
+            print('Both origins verified. Tencent retains its local PPT download script.')
+            return
+        require(all(receipt.get(k) == v for k, v in PREVIOUS.items()), 'unexpected publication')
+        time.sleep(15)
+    raise ValueError('Tencent publication has not been confirmed')
 
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['check-base']:
         check_base()
+    elif sys.argv[1:] == ['confirm-tencent']:
+        confirm_tencent()
     elif len(sys.argv) == 4 and sys.argv[1] == 'build':
         build(*sys.argv[2:])
     else:
-        sys.exit('Use check-base or build PROOF NEW_DIRECTORY')
+        sys.exit('Use check-base, confirm-tencent or build PROOF NEW_DIRECTORY')

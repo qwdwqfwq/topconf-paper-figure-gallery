@@ -96,3 +96,20 @@ jobs:
       - name: Publish verified gallery controls
         id: deployment
         uses: actions/deploy-pages@v4
+  verify-tencent:
+    needs: deploy
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+            .github
+      - name: Confirm the independently published Tencent homepage and its download integration
+        env:
+          TENCENT_STATIC_SSH_KEY: ${{ secrets.TENCENT_STATIC_SSH_KEY }}
+        run: python scripts/publish-gallery-views.py confirm-tencent
