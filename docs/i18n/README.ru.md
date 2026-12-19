@@ -205,12 +205,13 @@ python scripts/sheet_qa.py 31
 
 ### 🌟 Участники
 
-Принятые вклады сообщества в порядке включения в проект.
+Благодарим участников сообщества за улучшения галереи и предложения новых функций.
 
 | Участник | Вклад | PR |
 |---|---|---|
 | [@timelic](https://github.com/timelic) | Анимация общих элементов в просмотрщике; списки авторов, ссылки на изображения и статьи, значки уровней, скругления и разделители. | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | Ограничение фокуса просмотрщиком, sandbox для SVG, выбор образцов с клавиатуры и состояния ARIA, проверка данных в CI. | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@Superb-piggy](https://github.com/Superb-piggy) | Прототип экспорта в PPTX автоматически находит иллюстрацию из галереи в PDF статьи или позволяет выделить область вручную. Конвертация выполняется на локальном процессоре без ключа API. Текст и векторные контуры по возможности остаются редактируемыми, а сканы и растровые изображения сохраняются как картинки. | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17) (пока не объединён) |
 
 ## ⚠️ Авторские права
 

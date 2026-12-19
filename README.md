@@ -233,12 +233,13 @@ python scripts/sheet_qa.py 31         # 随机抽样复核
 
 ### 🌟 贡献者
 
-感谢以下社区贡献者（按贡献采纳时间排序），他们的实现均已合入当前版本：
+感谢以下社区贡献者为画廊带来的改进和新方案。
 
 | 贡献者 | 贡献内容 | PR |
 |---|---|---|
 | [@timelic](https://github.com/timelic) | 画廊灯箱共享元素过渡动画（View Transitions），以及作者名单、查看图片 / 论文链接、等级角标、圆角与分隔符等细节打磨 | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | 灯箱 Tab 焦点限制、生成 SVG 预览的 `sandbox` 隔离、参考图卡片键盘选择与 ARIA 状态、数据校验 CI（`scripts/validate_gallery.py` + workflow） | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@Superb-piggy](https://github.com/Superb-piggy) | 提交了从论文 PDF 导出 PPTX 的原型，支持自动定位画廊主图或手动框选区域。转换在本机 CPU 上运行，无需配置 API Key。PDF 里的文字和矢量路径会尽量还原为可编辑对象，扫描页和位图仍以图片保留。 | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17)（尚未合并） |
 
 ## ⚠️ 版权
 

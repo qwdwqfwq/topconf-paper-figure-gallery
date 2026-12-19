@@ -205,12 +205,13 @@ python scripts/sheet_qa.py 31
 
 ### 🌟 Contributeurs
 
-Contributions communautaires intégrées, par ordre d’adoption.
+Merci aux membres de la communauté qui ont amélioré la galerie ou proposé de nouvelles fonctionnalités.
 
 | Contributeur | Contribution | PR |
 |---|---|---|
 | [@timelic](https://github.com/timelic) | Transitions d’éléments partagés de la visionneuse ; auteurs, liens image / article, badges, coins arrondis et séparateurs. | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | Gestion du focus, isolation sandbox des aperçus SVG, sélection au clavier et états ARIA des références, validation des données en CI. | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@Superb-piggy](https://github.com/Superb-piggy) | Prototype d’export vers PPTX qui repère automatiquement une figure de la galerie dans le PDF d’un article ou permet de sélectionner une zone. La conversion s’effectue sur le processeur local sans clé API. Le texte et les tracés vectoriels restent modifiables dans la mesure du possible. Les pages numérisées et les images matricielles restent des images. | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17) (en attente de fusion) |
 
 ## ⚠️ Droits d’auteur
 

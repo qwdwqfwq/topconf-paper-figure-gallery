@@ -205,12 +205,13 @@ python scripts/sheet_qa.py 31
 
 ### 🌟 Contributors
 
-Community contributions below have been merged, in order of adoption.
+Thank you to everyone who has improved the gallery or proposed new features.
 
 | Contributor | Contribution | PR |
 |---|---|---|
 | [@timelic](https://github.com/timelic) | Lightbox shared-element View Transitions; author lists, image / paper links, tier badges, rounded corners and separators. | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | Lightbox focus trapping, SVG preview sandboxing, keyboard reference-card selection and ARIA state, and data-validation CI. | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@Superb-piggy](https://github.com/Superb-piggy) | Contributed a prototype that locates a gallery figure in a paper PDF or lets users select a region for PPTX export. It runs locally on the CPU without an API key and preserves editable text and vector paths where possible. Scans and bitmaps remain images. | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17) (not yet merged) |
 
 ## ⚠️ Copyright
 
