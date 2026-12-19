@@ -246,7 +246,7 @@
       <span class="card-close-target" aria-hidden="true"></span>
       <div class="img-slot" style="${ratio}">
         ${ribbonHtml(f)}
-        <img class="card-img${eager ? " loaded" : ""}" ${imgAttrs} alt="${escapeHtml(f.title)} Figure 1" decoding="async">
+        <img class="card-img${eager ? " loaded" : ""}" ${imgAttrs} alt="${escapeHtml(f.title)}${f.figure_number ? " Figure " + escapeHtml(String(f.figure_number)) : ""}" decoding="async">
       </div>
       <div class="card-body">
         <div class="card-badges">

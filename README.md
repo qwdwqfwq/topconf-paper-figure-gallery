@@ -34,8 +34,8 @@
 </table>
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3452-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
+![Figures](https://img.shields.io/badge/figures-3413-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2026-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
@@ -56,7 +56,7 @@
 **国内 AtomGit 托管：[访问本项目的 AtomGit 仓库](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
 画论文主图前，先看顶会论文怎么排版。
-一个可搜索、可筛选的 Figure 1 / Teaser 画廊。画廊前端无需构建，支持本地离线浏览；FigureForge 的在线检索与模型功能需联网。
+一个可搜索、可筛选的论文主图画廊。画廊前端无需构建，支持本地离线浏览。FigureForge 的在线检索与模型功能需联网。
 
 [🌐 在线画廊](https://topconf-paper-figure-gallery.cn/) · [🛠️ FigureForge 画图](https://topconf-paper-figure-gallery.cn/forge/) · [🎬 演示视频](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [📚 数据与方法](docs/METHODOLOGY.md) ·
 [⚖️ 版权 / 下架](docs/IMAGES_POLICY.md) · [🤝 贡献指南](.github/CONTRIBUTING.md) · [📁 文档目录](docs/README.md)
@@ -110,18 +110,18 @@
 
 ---
 
-**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2026 的 Figure 1 / Teaser：概念图、系统框架、流程图、架构图、任务全景。它是排版设计参考，不是论文排名。每张卡片链接原文，并记录会议、年份、作者和视觉模式标签。
+**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2026 年的 3,413 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
 
 - 按会议、年份、录取等级、视觉模式筛选；瀑布流布局，点击看灯箱大图。
 - Oral / Spotlight / Best（杰出论文）主图带金、银、红角标（ICLR、ICML、NeurIPS 2023–2026）。
 - 标题、作者、关键词全文搜索，如 `DPO`、`robot`、`gaussian`、`agent`。
-- 每张图人工复核：25 条以上规则先剔除默认 matplotlib 图、纯表格、GUI 截图和无标签照片墙，再逐页人工检查。见 [METHODOLOGY.md](docs/METHODOLOGY.md)。
+- 优先选择能说明核心方法、模型结构或任务的图片，排除单纯展示实验数值的图表。详见[主图筛选规则](#主图筛选规则)。
 - 画廊基础浏览、筛选与关键词搜索可本地离线使用，前端无需构建；FigureForge 在线功能依赖后端服务与模型 API。
-- 管线全开源：会议索引 → PDF 下载 → Figure 1 裁剪 → 质量打分 → dHash 去重 → 人工复核。
+- 可查看[复核记录](curation/reviewed.json)，了解换图、裁剪、重新分类和移出画廊的依据。
 
 ### 🛠️ FigureForge Beta
 
-FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**[立即试用 →](https://topconf-paper-figure-gallery.cn/forge/)**
+FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，用顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**[立即试用 →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center">
   <img src="docs/figureforge-examples/figureforge-workflow.gif" alt="FigureForge 流程演示：输入论文、检索参考图、生成位图初稿" width="920">
@@ -133,7 +133,7 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
 1. **输入论文**：粘贴标题和摘要、上传 PDF（步骤一的模型直接阅读，按概览、架构、流程、结果总结相关章节），或写一句话讲清「输入 → 方法 → 输出」。
 2. **选模式**：系统或多智能体总览选 `framework`，端到端流程选 `pipeline`，模型内部结构选 `architecture`，视觉隐喻选 `conceptual`；另有 `teaser`、`taxonomy`。
-3. **勾选参考图**：CLIP + BM25 混合检索全量 3,452 张图，卡片上显示相关度评分。两阶段模式勾至少 4 张同类型图（最多 10 张，越接近 10 张版式参考越充分），直接模式勾 2–4 张。
+3. **勾选参考图**：CLIP + BM25 混合检索参考图库，卡片上显示相关度评分。两阶段模式勾至少 4 张同类型图（最多 10 张，越接近 10 张版式参考越充分），直接模式勾 2–4 张。
 
    ![挑选参考图](forge/tutorial/02_pick_refs.png)
 
@@ -153,15 +153,15 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,452 张�
 
 | 会&#8288;议 | 2023 | 2024 | 2025 | 2026 | 主&#8288;图&#8288;合&#8288;计 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 等&#8288;级&#8288;合&#8288;计 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 135 | 274 | 228 | **745** | 10 | 337 | 155 | **502** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 216 | 338 | **748** | 13 | 247 | 558 | **818** |
-| 🔴&nbsp;**NeurIPS** | 236 | 363 | 367 | — | **966** | 3 | 32 | 237 | **272** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 74 | 168 | 58 | **384** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
 | 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **总&#8288;计** | | | | | **3452** | **26** | **616** | **950** | **1592** |
+| **总&#8288;计** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
 
-等级统计： ICLR、ICML 2023–2026；NeurIPS 2023–2025。— 表示未统计。
+按当前展示清单统计。每篇论文只计入一个等级，优先计入 Best / Outstanding，其次计入口头报告或焦点论文。— 表示画廊没有对应记录。
 
 ## 🧭 视觉模式
 
@@ -200,11 +200,12 @@ python -m http.server 8000
 ├── assets/
 │   ├── style.css / app.js   # 样式与交互
 │   └── figures.js           # 图片元数据（由 data/figures.json 生成）
-├── images/<venue>/final/    # 画廊图片 ≤1500px JPEG
+├── images/<venue>/final/    # 画廊图片 JPEG（本次重裁图的长边约 1500 px）
 ├── data/
 │   ├── figures.json         # 画廊唯一权威清单
 │   └── pool/                # 全量候选论文池
-├── scripts/                 # 数据管线，见 docs/METHODOLOGY.md
+├── scripts/                 # 初始候选池与数据校验
+├── curation/                # PDF 候选图索引与选图记录
 ├── docs/                    # 文档入口：docs/README.md
 │   ├── i18n/                # English / Français / Русский / 한국어 / 日本語
 │   ├── operations/          # 历史运维记录
@@ -216,20 +217,32 @@ python -m http.server 8000
 
 ## 🔧 数据管线与复现
 
-详见 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)：
+### 主图筛选规则
+
+1. **在正文里找候选图。** 对照论文 PDF，检查主视觉图、方法框架、流程、架构、概念和任务全景图。Figure 1 只是候选之一，后面的图更能解释方法时优先换图。
+2. **结合图注和正文排序。** 从图注及正文引用中查找 `Overview`、`Framework`、`Architecture`、`Pipeline` 等线索。实验性能、消融、收敛曲线等词会降低候选优先级。关键词仅辅助排序，缺少图注、命中关键词或分数较低都不能单独决定去留。
+3. **看图的主要内容。** 排除纯折线图、柱状图、散点图、数值热力图和数据表。组合图中若有独立、完整的方法示意，可裁出该部分。小插图或少量图标不足以让结果曲线成为主图。
+4. **先换图，再决定是否收录。** 优先选择能讲清方法或任务、结构完整、文字清楚的图。检查裁边、误入的正文和图注。没有合适主图时移出展示清单。按最终画面标注视觉模式，保留论文出处。
+
+例如，DTO-KD 原先展示两组实验曲线，现改用[论文第 4 页 Figure 2](https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf#page=4) 的[方法框架图](images/iclr/final/iclr2026-0039-fig2.jpg)。
+
+### 复现本次复核
+
+3,449 条原记录中，104 条改选 Figure 2–6，93 条重裁 Figure 1，16 条只更新分类，36 条移出展示清单。其余图片和分类沿用原记录。5 篇使用同名 OpenReview 投稿版辅助核对，均保留原图。展示范围以 `data/figures.json` 为准，旧图片保留以兼容已有链接。
+
+下例在独立目录重建本次变更。请预先准备以原记录 ID 命名的 PDF，例如 `pdf/iclr2026-0039.pdf`。可重复传入 `--pdf` 指定多个目录。仅浏览画廊无需下载 PDF 或安装 Python 依赖。
 
 ```bash
-pip install -r requirements.txt
-python scripts/build_pool.py          # ICLR / ICML / NeurIPS 候选池
-python scripts/extract_all.py         # 下载 PDF、裁剪 Figure 1（断点续跑）
-python scripts/build_pool_new.py cvpr,acl,aaai
-python scripts/extract_new.py cvpr,acl,aaai 12
-python scripts/score_select.py 980    # reject 规则、设计感评分、dHash 去重、选图
-python scripts/assemble_gallery.py 1000   # 生成 figures.json / figures.js
-python scripts/clean_stale.py         # 删除无引用图片
-python scripts/enum_sheets.py iclr    # 40 格/页联系表，人工逐页复核
-python scripts/sheet_qa.py 31         # 随机抽样复核
+python -m pip install PyMuPDF==1.27.2.3
+git show d5d40ef4bed68651c48845e68a063f903f9f88de:data/figures.json > before.json
+python curation/review.py scan --input before.json --pdf pdf --out candidates
+python curation/review.py apply --input before.json --pdf pdf --out staged
 ```
+
+`scan` 检索每篇前 18 页，第 5 页起遇到参考文献标题就停止。输出包含候选图号、页码、图注块坐标、正文引用片段和排序分数。双栏排版、扫描页和特殊图注可能造成误识别或漏检，疑似数据图仍需查看页面。
+
+`apply` 读取[已复核的决定](curation/reviewed.json)，未列出的记录保持不变。只需提供涉及重裁和换图的 PDF，版本校验不符时须重新检查页码与裁剪框。输出目录须为空，生成的两份完整清单和 197 张新图需与既有图片一起使用。
+
 
 ### 🌟 贡献者
 
@@ -259,7 +272,7 @@ python scripts/sheet_qa.py 31         # 随机抽样复核
 <details>
 <summary><strong>🖼️ 精选图录</strong></summary>
 
-每会议-年份评分最高的 2 张；完整 3,452 张见[在线画廊](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/)。
+各会议与年份的主图示例。完整 3,413 张见[在线画廊](https://topconf-paper-figure-gallery.cn/)。
 
 <br>
 
@@ -295,7 +308,7 @@ python scripts/sheet_qa.py 31         # 随机抽样复核
 
 | <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.html"><img src="images/cvpr/final/cvpr2023-Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.jpg" width="230"></a><br><sub>2023 · <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.html">TrojDiff: Trojan Attacks on Diffusion Models With Diverse Targets</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.html"><img src="images/cvpr/final/cvpr2023-Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.jpg" width="230"></a><br><sub>2023 · <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.html">Detecting and Grounding Multi-Modal Media Manipulation</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.html"><img src="images/cvpr/final/cvpr2024-Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.html">Learning Large-Factor EM Image Super-Resolution with Generative Priors</a></sub> |
 |---|---|---|
-| <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html"><img src="images/cvpr/final/cvpr2024-Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html">VBench: Comprehensive Benchmark Suite for Video Generative Models</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html"><img src="images/cvpr/final/cvpr2025-Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_T…</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html"><img src="images/cvpr/final/cvpr2025-Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_Representat…</a></sub> |
+| <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html"><img src="images/cvpr/final/cvpr2024-Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html">VBench: Comprehensive Benchmark Suite for Video Generative Models</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html"><img src="images/cvpr/final/cvpr2025-Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html">EIDT-V: Exploiting Intersections in Diffusion Trajectories for Model-Agnostic, Zero-Shot, Training-Free Text-to-Video Generation</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html"><img src="images/cvpr/final/cvpr2025-Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html">FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning</a></sub> |
 
 <br>
 

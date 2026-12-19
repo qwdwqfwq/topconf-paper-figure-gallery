@@ -1,13 +1,23 @@
 # Methodology · 数据与选图方法 / Curation Pipeline
 
-> 本画廊不是"把论文里的第一张图抓下来"，而是一条**可复现的设计质量筛选管线**：
-> 候选池 → PDF 渲染裁图 → 25+ 条设计感规则打分 → 感知哈希去重 →
-> 会议/年份配额与视觉模式分层 → 人工逐页复核全部候选图。
->
-> This is not a raw figure dump: every figure passes a reproducible
-> design-quality pipeline (pool → PDF crop → 25+ heuristic rules → dHash
-> de-duplication → venue/year quotas with pattern stratification →
-> **manual page-by-page review of every candidate**).
+## 当前收录规则 / Current selection policy
+
+按论文选一张有代表性的主图。先查看正文候选图、图注及其上下文，优先展示能说明方法、任务或模型结构的图。纯结果曲线、数值表格和统计图不单独收录。有合适替代图时先换图，再按实际内容确定视觉模式。没有合适候选时移出展示清单。
+
+The gallery selects one representative figure per paper. Review candidates in context, including later figures. Favor explanatory diagrams and teasers. Replace standalone plots or tables with a suitable diagram when possible, otherwise omit the paper. Label the selected image by its visual role.
+
+[筛选和复现步骤](../README.md#主图筛选规则) · [Review tool](../curation/review.py) · [Review decisions](../curation/reviewed.json)
+
+### 本次复核 / Review of the 3,449-entry snapshot
+
+- 初筛按图表相似度排列缩略图。候选索引覆盖原清单中的 3,449 篇论文，检索范围为每篇的前 18 页，第 5 页起遇到参考文献标题就停止。5 篇参考了同名投稿版，未更换图片。
+- 图注开头 150 个字符命中方法类词语（含 Overview、Framework、Architecture、Pipeline）加 3 分。正文最多取 4 个引用片段，命中方法类词语加 1 分。图注开头 100 个字符命中结果类词语减 2 分。分数仅用于排序。
+- 104 篇改选后续图，93 篇重裁首图，16 篇仅改标签，36 篇移出展示，保留 3,413 篇。换图记录含 PDF 哈希、从 1 开始的页码和图号，裁剪坐标以 PDF 页面左上角为原点，单位为点。
+- The scan uses caption and citation cues for ranking. Visual review determines the final selection. The 3,413 entries include 104 later figures, 93 new crops of Figure 1 and 16 label-only corrections. We omitted 36 papers.
+
+## 初始数据与历史版本 / Initial dataset and earlier releases
+
+以下记录用于说明早期候选池与筛选过程。当前展示清单以 [figures.json](../data/figures.json) 为准。历史脚本单独运行无法复现此次选图，旧图片可能仍被其他链接引用。
 
 ## 1. 候选论文池 / Candidate pools
 

@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="Top-Conf Figure Gallery" width="920">
 
 # 🎨 Top-Conf Figure Gallery
-### Figure 1 design inspiration from leading AI conferences · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### Figure design inspiration from leading AI conferences · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
 
 ### 💖 Sponsorship and resource support
 
@@ -25,8 +25,8 @@ Actual figures generated with FigureForge. Export with editable details.
 </table>
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3452-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-26%C2%B7616%C2%B7950-gold)
+![Figures](https://img.shields.io/badge/figures-3413-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2026-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
@@ -46,7 +46,7 @@ Actual figures generated with FigureForge. Export with editable details.
 
 **[AtomGit mirror in China](https://atomgit.com/LiXiao-buaa/topconf-paper-figure-gallery)**
 
-Before drawing your Figure 1, see how leading conference papers organize theirs. A searchable, filterable gallery of Figure 1 and teaser figures. The gallery frontend requires no build and supports local offline browsing; FigureForge's online search and model features require an internet connection.
+Explore how authors at leading conferences illustrate their main ideas. Search and filter the gallery for overviews, diagrams and teasers. The gallery frontend requires no build and supports local offline browsing; FigureForge's online search and model features require an internet connection.
 
 [Live gallery](https://topconf-paper-figure-gallery.cn/) · [Draw with FigureForge](https://topconf-paper-figure-gallery.cn/forge/) · [Demo video](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html) · [Data and methodology](../METHODOLOGY.md) · [Image policy / takedown](../IMAGES_POLICY.md) · [Contribution guide](../../.github/CONTRIBUTING.md)
 
@@ -82,18 +82,18 @@ These partners support the project with model APIs and compute. Click a banner t
 
 ## About the gallery
 
-Top-Conf Figure Gallery collects Figure 1 and teaser figures from six ML/AI conferences in 2023–2026: concept diagrams, system frameworks, pipelines, architectures and task overviews. It provides layout inspiration rather than a paper ranking. Each card links to the paper and records its venue, year, authors and visual-pattern tag.
+Top-Conf Figure Gallery collects representative figures and teasers from six ML/AI conferences in 2023–2026: concept diagrams, system frameworks, pipelines, architectures and task overviews. It provides layout inspiration rather than a paper ranking. Each card links to the paper and records its venue, year, authors and visual-pattern tag.
 
 - Filter by venue, year, acceptance tier and visual pattern; browse a masonry layout and lightbox.
 - Oral, Spotlight and Best / Outstanding figures carry gold, silver and red badges for ICLR, ICML and NeurIPS in the indexed years.
 - Search titles, authors and keywords, including `DPO`, `robot`, `gaussian` and `agent`.
-- Each figure is manually reviewed after over 25 heuristic rules remove default matplotlib charts, plain tables, GUI screenshots and unlabeled photo sets. See [methodology](../METHODOLOGY.md).
+- We compare candidate figures in the main text with their captions and the passages that refer to them. Terms such as *Overview*, *Framework*, *Architecture* and *Pipeline* help identify promising figures. We choose the visual that best explains the work, regardless of figure number.
+- We exclude standalone plots and data tables, including line and bar charts. A diagram can still qualify if a chart supports its explanation. We look for a replacement in the same paper and omit the paper if none qualifies. Tags describe the final crop.
 - Basic gallery browsing, filtering and keyword search work locally offline, with no frontend build required; FigureForge's online features depend on backend services and model APIs.
-- Reproducible pipeline: proceedings index → PDF download → Figure 1 crop → quality scoring → dHash deduplication → manual review.
 
 ### 🛠️ FigureForge Beta
 
-Describe your paper and use 3,452 conference figures as layout references for your Figure 1 draft. You interact through the browser; backend services provide semantic search, while model features such as paper parsing, reference figure analysis and image generation require online API calls. **[Try FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
+Describe your paper and use conference figures as layout references for your Figure 1 draft. You interact through the browser; backend services provide semantic search, while model features such as paper parsing, reference figure analysis and image generation require online API calls. **[Try FigureForge →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center"><img src="../figureforge-examples/figureforge-workflow.gif" alt="FigureForge" width="920"></p>
 
@@ -105,7 +105,7 @@ Describe your paper and use 3,452 conference figures as layout references for yo
 
 2. **Choose a pattern:** `framework` for systems or agents, `pipeline` for end-to-end flows, `architecture` for internal model structure, `conceptual` for visual metaphors, or `teaser` / `taxonomy`.
 
-3. **Select references:** CLIP + BM25 searches all 3,452 figures and shows relevance scores. Two-stage mode uses at least 4 same-pattern references, up to 10; direct mode uses 2–4.
+3. **Select references:** CLIP + BM25 searches the reference collection and shows relevance scores. Two-stage mode uses at least 4 same-pattern references, up to 10; direct mode uses 2–4.
 
    ![Draw with FigureForge](../../forge/tutorial/02_pick_refs.png)
 
@@ -127,15 +127,15 @@ Open a [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-galle
 
 | Venue | 2023 | 2024 | 2025 | 2026 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Tier&nbsp;total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 135 | 274 | 228 | **745** | 10 | 337 | 155 | **502** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 216 | 338 | **748** | 13 | 247 | 558 | **818** |
-| 🔴&nbsp;**NeurIPS** | 236 | 363 | 367 | — | **966** | 3 | 32 | 237 | **272** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 74 | 168 | 58 | **384** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
 | 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **Total** | | | | | **3452** | **26** | **616** | **950** | **1592** |
+| **Total** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
 
-Tier statistics: ICLR and ICML 2023–2026; NeurIPS 2023–2025. — means not indexed.
+We count each figure in at most one tier. Best / Outstanding takes precedence over Oral or Spotlight. Tier data cover ICLR and ICML for 2023–2026 and NeurIPS for 2023–2025. A dash means no data.
 
 ## 🧭 Visual patterns
 
@@ -179,6 +179,7 @@ These methods only serve static pages and do not start the FigureForge backend. 
 ├── data/
 │   ├── figures.json
 │   └── pool/
+├── curation/
 ├── scripts/
 ├── docs/
 ├── forge/                   # FigureForge frontend (uses backend services and model APIs)
@@ -188,7 +189,9 @@ These methods only serve static pages and do not start the FigureForge backend. 
 
 ## 🔧 Data pipeline and reproduction
 
-See [docs/METHODOLOGY.md](../METHODOLOGY.md).
+We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. The gallery now contains **3,413 figures**.
+
+See the [methodology](../METHODOLOGY.md), [review script](../../curation/review.py) and [review decisions](../../curation/reviewed.json). The original extraction commands below generate candidates. Run them in a separate checkout because they can overwrite the curated dataset.
 
 ```bash
 pip install -r requirements.txt
@@ -231,7 +234,7 @@ Figures belong to their authors and publishers. This repository provides an attr
 <details>
 <summary><strong>🖼️ Curated catalog</strong></summary>
 
-The two highest-scoring figures per venue and year; browse all 3,452 in the [live gallery](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/).
+These examples cover 2023–2025. Browse all 3,413 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 
@@ -256,9 +259,9 @@ The two highest-scoring figures per venue and year; browse all 3,452 in the [liv
 **NeurIPS**
 
 
-| <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b0eea69deea512c9e2c469187643dc2-Abstract-Conference.html"><img src="../../images/neurips/final/neurips2023-1177.jpg" width="230"></a><br><sub>2023 · <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b0eea69deea512c9e2c469187643dc2-Abstract-Conference.html">SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks</a></sub> | <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/88a129e44f25a571ae80673660f8a45cc305c2-Abstract-Conference.html"><img src="../../images/neurips/final/neurips2023-0665.jpg" width="230"></a><br><sub>2023 · <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/88a129e44f25a571ae80673660f8a45cc305c2-Abstract-Conference.html">LayoutPrompter: Awaken the Design Ability of Large Language Models</a></sub> | <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe0007fcfd707673660ec0f9014bc48e-Abstract-Datasets_and_Benchmarks_Track.html"><img src="../../images/neurips/final/neurips2024-2534.jpg" width="230"></a><br><sub>2024 · <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe0007fcfd707673660ec0f9014bc48e-Abstract-Datasets_and_Benchmarks_Track.html">A survey and benchmark of high-dimensional Bayesian optimization of discrete sequences</a></sub> |
+| <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b0eea69deea512c9e2c469187643dc2-Abstract-Conference.html"><img src="../../images/neurips/final/neurips2023-1177.jpg" width="230"></a><br><sub>2023 · <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/4b0eea69deea512c9e2c469187643dc2-Abstract-Conference.html">SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks</a></sub> | <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/88a129e44f25a571ae8b838057c46855-Abstract-Conference.html"><img src="../../images/neurips/final/neurips2023-0665.jpg" width="230"></a><br><sub>2023 · <a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/88a129e44f25a571ae8b838057c46855-Abstract-Conference.html">LayoutPrompter: Awaken the Design Ability of Large Language Models</a></sub> | <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe0007fcfd707673660ec0f9014bc48e-Abstract-Datasets_and_Benchmarks_Track.html"><img src="../../images/neurips/final/neurips2024-2534.jpg" width="230"></a><br><sub>2024 · <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/fe0007fcfd707673660ec0f9014bc48e-Abstract-Datasets_and_Benchmarks_Track.html">A survey and benchmark of high-dimensional Bayesian optimization of discrete sequences</a></sub> |
 |---|---|---|
-| <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/237ffa9a473effc66d085dba7f813ba-Abstract-Datasets_and_Benchmarks_Track.html"><img src="../../images/neurips/final/neurips2024-4243.jpg" width="230"></a><br><sub>2024 · <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/237ffa9a473effc66d085dba7f813ba-Abstract-Datasets_and_Benchmarks_Track.html">Task Me Anything</a></sub> | <a href="https://arxiv.org/abs/2509.21927"><img src="../../images/neurips/final/neurips2025-1405.jpg" width="230"></a><br><sub>2025 · <a href="https://arxiv.org/abs/2509.21927">SingRef6D: Monocular Novel Object Pose Estimation with a Single RGB Reference</a></sub> | <a href="https://openreview.net/forum?id=aSfBbhUJAa"><img src="../../images/neurips/final/neurips2025-3150.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=aSfBbhUJAa">RepoMaster: Autonomous Exploration and Understanding of GitHub Repositories for Complex Tas…</a></sub> |
+| <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/237ffa9a473eff1c66d085dba7f813ba-Abstract-Datasets_and_Benchmarks_Track.html"><img src="../../images/neurips/final/neurips2024-4243.jpg" width="230"></a><br><sub>2024 · <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/237ffa9a473eff1c66d085dba7f813ba-Abstract-Datasets_and_Benchmarks_Track.html">Task Me Anything</a></sub> | <a href="https://arxiv.org/abs/2509.21927"><img src="../../images/neurips/final/neurips2025-1405.jpg" width="230"></a><br><sub>2025 · <a href="https://arxiv.org/abs/2509.21927">SingRef6D: Monocular Novel Object Pose Estimation with a Single RGB Reference</a></sub> | <a href="https://openreview.net/forum?id=aSfBbhUJAa"><img src="../../images/neurips/final/neurips2025-3150.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=aSfBbhUJAa">RepoMaster: Autonomous Exploration and Understanding of GitHub Repositories for Complex Tas…</a></sub> |
 
 <br>
 
@@ -267,7 +270,7 @@ The two highest-scoring figures per venue and year; browse all 3,452 in the [liv
 
 | <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.html"><img src="../../images/cvpr/final/cvpr2023-Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.jpg" width="230"></a><br><sub>2023 · <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Chen_TrojDiff_Trojan_Attacks_on_Diffusion_Models_With_Diverse_Targets_CVPR_2023_paper.html">TrojDiff: Trojan Attacks on Diffusion Models With Diverse Targets</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.html"><img src="../../images/cvpr/final/cvpr2023-Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.jpg" width="230"></a><br><sub>2023 · <a href="https://openaccess.thecvf.com/content/CVPR2023/html/Shao_Detecting_and_Grounding_Multi-Modal_Media_Manipulation_CVPR_2023_paper.html">Detecting and Grounding Multi-Modal Media Manipulation</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.html"><img src="../../images/cvpr/final/cvpr2024-Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Shou_Learning_Large-Factor_EM_Image_Super-Resolution_with_Generative_Priors_CVPR_2024_paper.html">Learning Large-Factor EM Image Super-Resolution with Generative Priors</a></sub> |
 |---|---|---|
-| <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html"><img src="../../images/cvpr/final/cvpr2024-Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html">VBench: Comprehensive Benchmark Suite for Video Generative Models</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html"><img src="../../images/cvpr/final/cvpr2025-Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_T…</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html"><img src="../../images/cvpr/final/cvpr2025-Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_Representat…</a></sub> |
+| <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html"><img src="../../images/cvpr/final/cvpr2024-Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.jpg" width="230"></a><br><sub>2024 · <a href="https://openaccess.thecvf.com/content/CVPR2024/html/Huang_VBench_Comprehensive_Benchmark_Suite_for_Video_Generative_Models_CVPR_2024_paper.html">VBench: Comprehensive Benchmark Suite for Video Generative Models</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html"><img src="../../images/cvpr/final/cvpr2025-Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Jagpal_EIDT-V_Exploiting_Intersections_in_Diffusion_Trajectories_for_Model-Agnostic_Zero-Shot_Training-Free_CVPR_2025_paper.html">EIDT-V: Exploiting Intersections in Diffusion Trajectories for Model-Agnostic, Zero-Shot, Training-Free Text-to-Video Generation</a></sub> | <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html"><img src="../../images/cvpr/final/cvpr2025-Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.jpg" width="230"></a><br><sub>2025 · <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_FSFM_A_Generalizable_Face_Security_Foundation_Model_via_Self-Supervised_Facial_CVPR_2025_paper.html">FSFM: A Generalizable Face Security Foundation Model via Self-Supervised Facial Representation Learning</a></sub> |
 
 <br>
 

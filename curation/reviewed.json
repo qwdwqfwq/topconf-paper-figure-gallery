@@ -1,0 +1,3222 @@
+{
+ "aaai2023-26020": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   56.5,
+   50.0,
+   555.5,
+   175.0
+  ],
+  "reason": "补齐三种部署优化框架及其下方标签",
+  "pdf_sha256": "ca4a86854e7408118750fc09398f5b350b2840294bcd7f68cd5460e90d6e68d3"
+ },
+ "aaai2023-26538": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   89.0,
+   52.0,
+   522.5,
+   253.5
+  ],
+  "reason": "补齐 TrOCR 顶端输出文字与底部输入标签",
+  "pdf_sha256": "e4c7479d7b32f40ab725c47de47dc282d652ecfbeb65e8a4aa3721984286051d"
+ },
+ "aaai2024-28755": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   76,
+   52,
+   536,
+   213
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "a67389daf47d9a771350aec3d796d2f053b6ebbe769162ccbc87a4208518cb9c"
+ },
+ "aaai2024-30008": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   65,
+   53,
+   546,
+   325
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "091a3e58c389269b467d1470cd06d6781884dc4d8372108af16744d0dddc7dd7"
+ },
+ "aaai2025-32859": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   65.5,
+   52.5,
+   546.5,
+   375.0
+  ],
+  "reason": "补回顶端的整体框架标题，保留 IFDD 所有四个子模块",
+  "pdf_sha256": "dac898baeb21f8e1b409e04a4a45716db079246be82a934f2e2f52867ae51fc9"
+ },
+ "aaai2025-34126": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   85.0,
+   50.0,
+   527.0,
+   303.5
+  ],
+  "reason": "恢复 FedZGE 的生成器、服务器及多个客户端，补齐左右两侧",
+  "pdf_sha256": "f823bbe8df9e2c09073fcc94b003302ef583289d725bfab60e321e64b3d8aab0"
+ },
+ "aaai2026-37480": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 6,
+  "figure": 3,
+  "box": [
+   58,
+   51,
+   554,
+   517
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "1e15d8a8fd61b8321d5ef2d757ee767856a4a522c6fe2bee97246ba05fb00f22"
+ },
+ "acl2023-2023.acl-long.122": {
+  "action": "keep",
+  "pattern": "taxonomy",
+  "reason": "表格之间有遗传算法的选择、交叉、变异及循环关系。"
+ },
+ "acl2023-2023.acl-long.172": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "颜色编码的三组示例与类别图例互相对应，为概念标注示意，非数据表。"
+ },
+ "acl2023-2023.acl-long.43": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   77,
+   65,
+   518,
+   237
+  ],
+  "reason": "恢复 CLCL 框架两侧被切掉的数据集、排序与损失模块。",
+  "pdf_sha256": "783dbf881d38e75462a41cf9377422f8809b777fc0136176acfe0008fca52567"
+ },
+ "acl2023-2023.findings-acl.79": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "左侧为示例表，右侧有成组的反事实预训练与任务学习示意图。"
+ },
+ "acl2024-2024.acl-long.457": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   75.0,
+   73.0,
+   520.0,
+   226.5
+  ],
+  "reason": "补全左侧删除请求与右侧遗忘模型输出。",
+  "pdf_sha256": "5147d32bae4a3bc17b7979c6f85d93c8d2fd6d6896c75a0e9412edc798924f9c"
+ },
+ "acl2024-2024.acl-long.473": {
+  "action": "keep",
+  "pattern": "framework",
+  "reason": "彩色交互轨迹分离不同角色，展示用户模拟和状态抽取关系。"
+ },
+ "acl2024-2024.acl-long.72": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 4,
+  "box": [
+   71.5,
+   71.5,
+   520.5,
+   200.0
+  ],
+  "reason": "用知识图谱反馈强化学习的训练流程替换示例表。",
+  "pdf_sha256": "04951964074616c1e2a0652d964f6f102c8b9546cd157c925adb9b081fba6c62"
+ },
+ "acl2024-2024.findings-acl.136": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "acl2024-2024.findings-acl.41": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 6,
+  "figure": 2,
+  "box": [
+   68,
+   68,
+   292,
+   267
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "f53561ebc3e80f2cbe07d46c8554aac24241b12bf8ba26fdd0b904f8f216f3a9"
+ },
+ "acl2024-2024.findings-acl.578": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   86.5,
+   77.5,
+   509.0,
+   239.5
+  ],
+  "reason": "用 Book2Dial 教材对话生成框架替换纯表格。",
+  "pdf_sha256": "e19c8cda4b54d261dcbbfb6df2deefaf3f4e75ccbeacf4b6a17f1b9be9543282"
+ },
+ "acl2024-2024.findings-acl.598": {
+  "action": "relabel",
+  "pattern": "architecture",
+  "reason": "主体为任务示意或方法图，保留原图并更新分类"
+ },
+ "acl2024-2024.findings-acl.732": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   92.0,
+   74.5,
+   517.5,
+   200.0
+  ],
+  "reason": "还原原始数据、提示词和分类器等被裁掉的两端。",
+  "pdf_sha256": "b51e270848e32055dc63a618ce904f6638190784718c44a72b39d30146775312"
+ },
+ "acl2025-2025.findings-acl.1283": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   112.0,
+   67.0,
+   482.5,
+   300.5
+  ],
+  "reason": "恢复 MIBot 会话双方与观察模块",
+  "pdf_sha256": "230e71751656c8aad6e5b1f7b80d3ca30ac74ae1cf708fc6dc64a0c5383a2552"
+ },
+ "acl2025-2025.findings-acl.416": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   68.5,
+   69.0,
+   526.5,
+   193.5
+  ],
+  "reason": "补全预测分析示例左侧的用户和模型、右侧的评估结果",
+  "pdf_sha256": "1b403b7b049aafdfe60672e1b06153e33c685aa41b2d951566985a1de6710231"
+ },
+ "acl2025-2025.findings-acl.834": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "彩色任务示例间有知识图谱、任务关联及指向关系设计。"
+ },
+ "acl2026-2026.acl-long.1458": {
+  "action": "keep",
+  "pattern": "taxonomy",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "acl2026-2026.acl-long.524": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 6,
+  "figure": 3,
+  "box": [
+   71,
+   68,
+   523,
+   272
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "00bda30fce8b52ab6758b7573dbbdebaa6dc14c65e32fb5b899f7bda720485e8"
+ },
+ "acl2026-2026.findings-acl.391": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   325.5,
+   67.0,
+   502.0,
+   209.5
+  ],
+  "reason": "原为多任务性能雷达图，改选 ReasonRec 不确定性引导推理流程",
+  "pdf_sha256": "76309563a47aad888dafd05bf641d2eb8d5d4b1cb2bca83b114d74bcc2c9e61b"
+ },
+ "cvpr2023-Wang_MHPL_Minimum_Happy_Points_Learning_for_Active_Source_Free_Domain_CVPR_2023_paper": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   119,
+   71,
+   478,
+   202
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "c80f94d469e17e5a9c87c7d63ef394f10254da65feb57fc0bdda9ddd26fdbbcb"
+ },
+ "cvpr2024-Li_Lodge_A_Coarse_to_Fine_Diffusion_Network_for_Long_Dance_CVPR_2024_paper": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   49,
+   242,
+   549,
+   417
+  ],
+  "reason": "重裁舞蹈生成流程，移除题名、作者与单位。",
+  "pdf_sha256": "50d33cb442bbbf10e53f25dbfff715486536b097d39086d472b2dfb00a517ef2"
+ },
+ "cvpr2024-Xiao_Can_I_Trust_Your_Answer_Visually_Grounded_Video_Question_Answering_CVPR_2024_paper": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 4,
+  "box": [
+   47,
+   229,
+   548,
+   337
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "77f467dd7c603d26ac574ddebac5593295cf92c4c1e982177f0889618de266fa"
+ },
+ "cvpr2024-Xiao_Towards_General_Robustness_Verification_of_MaxPool-based_Convolutional_Neural_Networks_via_CVPR_2024_paper": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "cvpr2025-Liang_IDEA-Bench_How_Far_are_Generative_Models_from_Professional_Designing_CVPR_2025_paper": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   79.5,
+   69.5,
+   532.0,
+   301.0
+  ],
+  "reason": "去除底部半行图注，保留完整的 IDEA-Bench 任务分类与样例",
+  "pdf_sha256": "4064546c81b3da0358d306127696279d01f8d4319a7f795e214e2cc0483cba34"
+ },
+ "cvpr2025-Parihar_Compass_Control_Multi_Object_Orientation_Control_for_Text-to-Image_Generation_CVPR_2025_paper": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   88,
+   208,
+   522,
+   552
+  ],
+  "reason": "重新裁取 Compass Control 首图，剔除整段标题、作者与出版页眉。",
+  "pdf_sha256": "d45a394eeda399d84c94fd4fdf47d69c3f63e1edf1f94b33e07c080d13222c93"
+ },
+ "cvpr2026-Haji-Ali_One_Model_Many_Budgets_Elastic_Latent_Interfaces_for_Diffusion_Transformers_CVPR_2026_paper": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   55,
+   69,
+   557,
+   200
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "9216c358ca1e8f00a574368c64de8457a3366e24f4aac9cc5491d2bfdb63fc91"
+ },
+ "cvpr2026-Kim_GP-4DGS_Probabilistic_4D_Gaussian_Splatting_from_Monocular_Video_via_Variational_CVPR_2026_paper": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   66.0,
+   234.5,
+   545.5,
+   442.5
+  ],
+  "reason": "移除论文标题与作者单位等文字，仅保留 GP-4DGS 方法和应用。",
+  "pdf_sha256": "5461e192c47098b9445fc921210a6c3966974619d8bcb03e5343c08a71a7127d"
+ },
+ "cvpr2026-Li_PersonaLive_Expressive_Portrait_Image_Animation_for_Live_Streaming_CVPR_2026_paper": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   56,
+   71,
+   552,
+   307
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "7bfa21bccd692ea41df3cb28d1f493cbb3a3096a843493e8ffad3d94a93a99d8"
+ },
+ "iclr2023-0144": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "iclr2023-0353": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "iclr2023-0641": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105.5,
+   67.0,
+   506.0,
+   160.5
+  ],
+  "reason": "右侧人类识别流程原被裁断，补全与神经网络识别的对比。",
+  "pdf_sha256": "5d5fb95536d4540e34127fd606cf38141fb682fc94250a0ea208b00355669696"
+ },
+ "iclr2023-0817": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   119.0,
+   440.5,
+   491.0,
+   610.5
+  ],
+  "reason": "补全左侧输入、底部卷积层及编码索引。",
+  "pdf_sha256": "e9ecc2b12b8a7dd19e64de17b038a25f9a4a3801615cd89ea475342563108c75"
+ },
+ "iclr2023-0826": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105.0,
+   78.5,
+   507.0,
+   181.5
+  ],
+  "reason": "移除页眉，补全蛋白质一维序列、三维空间结构和对应的数据表示。",
+  "pdf_sha256": "37375e8dc868f8cf3cb4d95709f8ece184945ba6a00aede800629e8490de686d"
+ },
+ "iclr2023-1109": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 1,
+  "box": [
+   102,
+   68,
+   505,
+   240
+  ],
+  "reason": "从 OpenReview 公开投稿稿件重裁 Graphair 方法总览，补回原图被截掉的输入图、公平视图和对抗网络。",
+  "pdf_sha256": "a51706c8ea2662d675e2cc036a6dcaa6143045ebccbbec1d146a54f2401e56f7"
+ },
+ "iclr2023-1144": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   156.0,
+   80.0,
+   456.5,
+   238.5
+  ],
+  "reason": "补全 LightGCL 两侧输入和对比学习部分。",
+  "pdf_sha256": "c43d7ab0431c1481ce69ba232e00c6c65ae1ac1cd9092ed12512e6883a922c53"
+ },
+ "iclr2023-1182": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   149.5,
+   77.5,
+   462.0,
+   252.0
+  ],
+  "reason": "修复 MEDFAIR 分类框图两侧被截断的模块",
+  "pdf_sha256": "e6f90bfee4051f3488062f0206c72eae5472ac98b86bdd3c12b0955a087906c8"
+ },
+ "iclr2024-0306": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   116.0,
+   184.5,
+   505.0,
+   360.5
+  ],
+  "reason": "恢复 EMU 框架左右两侧的缓存与近邻生成模块。",
+  "pdf_sha256": "f20983f55a7b012d08ccb09f8ea1eea874e227b0c969488190d90ef4c6390f3d"
+ },
+ "iclr2024-0342": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   101,
+   76,
+   510,
+   214
+  ],
+  "reason": "原图混入页眉和图注，改用 DiTi 编码器与扩散网络结构图。",
+  "pdf_sha256": "f9e7397a81921bcb5f5c6f707b4b8bd3b08c74ca6701dfc10a3f416e2da94be4"
+ },
+ "iclr2024-0469": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   113.5,
+   78.5,
+   499.0,
+   228.0
+  ],
+  "reason": "去除页眉与过量空白，保留训练框架及自适应模块",
+  "pdf_sha256": "a310dcec80fb13182e8318e498ecc34e76fceac3e54377b6e31aefcac2643a1c"
+ },
+ "iclr2024-0554": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105.0,
+   79.0,
+   503.0,
+   191.5
+  ],
+  "reason": "补齐多语种动机示意和右侧模型模块，保留子图标签。",
+  "pdf_sha256": "27804f9af85cc9751b3488fb39c5f4c6644bc30703b700dbeaee5cd9a13f39c7"
+ },
+ "iclr2024-0684": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2024-0694": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   111,
+   76,
+   501,
+   251
+  ],
+  "reason": "原对比图两侧不全，改用完整的 MUFFIN 数据构建流程。",
+  "pdf_sha256": "9f6ba032f4022bb9b93727b1f6dd56df9b35f4fce87ca42c86f773baddee9383"
+ },
+ "iclr2024-0799": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   225.0,
+   527.5,
+   506.0,
+   679.0
+  ],
+  "reason": "移除上方整段正文，仅保留 Phy-DRL 框架。",
+  "pdf_sha256": "248b1a95d5680f062447234d7fb9c9ceecf82e21edebf63929c004dc6503a1c2"
+ },
+ "iclr2024-0861": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   144.0,
+   79.5,
+   466.5,
+   188.0
+  ],
+  "reason": "去除页眉与图注，保留 RAPTOR 的树构建流程",
+  "pdf_sha256": "01319e2e6e6ecfd504ee1bbda41d023f9e060bd3505ab3c161baa1d6d696cf75"
+ },
+ "iclr2024-0879": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   136.0,
+   80.0,
+   476.0,
+   187.0
+  ],
+  "reason": "去除页眉，保留量化机制及异常值分组对比。",
+  "pdf_sha256": "f82ecebb5ebbed1fb2a6b65d3a5ee0f9ec68e0c9686b06faa982dba1c5bcde6e"
+ },
+ "iclr2024-0921": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   104.0,
+   78.0,
+   508.0,
+   236.5
+  ],
+  "reason": "补齐 SaProt 输入结构与最右侧预测结果",
+  "pdf_sha256": "69a5f9384d9c7051bd31edf8d11d522c829269d9c141cf7159cb585ca3118589",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1c42513b8895ab11fbbb5b7e8e6b6b02-Paper-Conference.pdf"
+ },
+ "iclr2024-1301": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   121.0,
+   82.5,
+   490.5,
+   273.5
+  ],
+  "reason": "恢复 BatteryML 中部流程与左右两侧数据源和模型工具的完整关系。",
+  "pdf_sha256": "072ae82d0f4297bd618f4ad0c7ade04ca2ccd06ef298928b8b958ca0c01735f7",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4048c740bec4c682b17c640f584d2762-Paper-Conference.pdf"
+ },
+ "iclr2024-1397": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   145,
+   79,
+   464,
+   162
+  ],
+  "reason": "重裁 CAM、MLP 与网格编码结构的对比图，移除图注。",
+  "pdf_sha256": "ef753cde9ec1119be41b428e0b4d1a0554a1fe160ed4364eefb100a95e83c35e"
+ },
+ "iclr2024-2188": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   123,
+   44,
+   489,
+   229
+  ],
+  "reason": "原图带残余图注且仅展示既有做法，改用完整的 BTI-DBF 方法流程。",
+  "pdf_sha256": "53e315935b80c5c77aaeb955efb13075c210199a05aae125d4b645dc84ea701e",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/880f283b408d17face934e033e58a89f-Paper-Conference.pdf"
+ },
+ "iclr2024-2226": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   106.5,
+   77.5,
+   506.0,
+   191.0
+  ],
+  "reason": "去掉会议页眉及多余留白，保留不确定性验证框架",
+  "pdf_sha256": "62a01b4cc5c4a6b5c97046de979de68445d131748575dc6ac50d7c4dd8d68dd4"
+ },
+ "iclr2025-0041": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105.5,
+   80.0,
+   506.0,
+   214.0
+  ],
+  "reason": "移除页眉，保留检索增强与纯语言模型协同框架。",
+  "pdf_sha256": "a0781d4b0e778aa1fead9eb930448b87668758d1660f58e8b7d40f7a7e6dfe9b"
+ },
+ "iclr2025-0104": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   127.5,
+   79.0,
+   480.0,
+   206.0
+  ],
+  "reason": "以浏览器和 AgentStudio 环境的图形化对照替换原文字表格。",
+  "pdf_sha256": "82056b7db9101a57c34721e4cc4a20056c5eb5e4ebc6c3a9793d1b10314023d2"
+ },
+ "iclr2025-0293": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   109,
+   83,
+   507,
+   198
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "e7499aec172362a9900f492af5bc6a13d4c603f821e6fd684a73f4b60db48088"
+ },
+ "iclr2025-0312": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 2,
+  "box": [
+   105,
+   305,
+   504,
+   386
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "ef1d760ebc4f5351aec0cf4969e759702670566a3efea9875b7e46e219e7a801"
+ },
+ "iclr2025-0430": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   102,
+   521,
+   511,
+   692
+  ],
+  "reason": "重裁 DailyDilemmas 数据生成流程，补齐下方三步说明。",
+  "pdf_sha256": "8276920e0196cfdd2c17d3ba28ce69d17ef248fe6799ac7d3766ac88847933af"
+ },
+ "iclr2025-0499": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   107.5,
+   80.5,
+   503.5,
+   279.0
+  ],
+  "reason": "补全 Diffusion Planner 的场景输入、编码器和输出端。",
+  "pdf_sha256": "e723259989e123cee3803af4b95f00e59ce271bf3c47082ad804b2d08921aa95"
+ },
+ "iclr2025-0509": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   65,
+   65,
+   547,
+   198
+  ],
+  "reason": "重裁 DPPO 方法概览，保留右侧机器人示例并清理留白。",
+  "pdf_sha256": "4b81907b0a8ea7118e4922720f2e7d269d5cf00d3725e44fc6d25f49d02413f3"
+ },
+ "iclr2025-0541": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   106,
+   78,
+   504,
+   521
+  ],
+  "reason": "CLOVER 从输入到输出的流程",
+  "pdf_sha256": "20f15cdef3ebcb77cb3c0d1a4aacb115b6d45d8ad793b9980e9513c6e1c7f438"
+ },
+ "iclr2025-0681": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "包含前后两种知识编辑结构和层间状态传播箭头。"
+ },
+ "iclr2025-0812": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   57,
+   176,
+   539,
+   478
+  ],
+  "reason": "清除作者单位及页面边缘字样，完整保留 GenEx 世界探索与动作示例。",
+  "pdf_sha256": "5f89036ba1547be9f40504a2620fec2eae5a1997a2d3cac9e5980d689dfa5846"
+ },
+ "iclr2025-0864": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   102,
+   75,
+   508,
+   260
+  ],
+  "reason": "重裁 HaDeMiF 结构图，移除页眉与大块空白。",
+  "pdf_sha256": "39f344310b197d8cf0b362c53e357df51b8e0d429a39153e0a483d2a580e8eca",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c98987c5ec4f30920d7190dc699e3daf-Paper-Conference.pdf"
+ },
+ "iclr2025-1300": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   112.0,
+   79.0,
+   499.5,
+   222.0
+  ],
+  "reason": "原图下方混入图注，改选学生偏好引导的教师优化流程",
+  "pdf_sha256": "c6706cf0b16636d7630187d7861539132eeafa754a4715642fd826e4f5a41161"
+ },
+ "iclr2025-1315": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   102,
+   111,
+   510,
+   318
+  ],
+  "reason": "补齐原图截断的两侧，剔除正文，完整展示知识编辑中的污染示例。",
+  "pdf_sha256": "b8eec546dbfa7285320930ed4055529f6236922eda421a1b3ee315adfe813d0a",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f782860c2a5d8f675b0066522b8c2cf2-Paper-Conference.pdf"
+ },
+ "iclr2025-1389": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 7,
+  "figure": 5,
+  "box": [
+   105.0,
+   79.0,
+   507.0,
+   259.0
+  ],
+  "reason": "原图混入页眉并截断底部，改选方法总览",
+  "pdf_sha256": "cc831be8e9dc0af8bb25eb29316e77e49e4499225b513b564dbdf3b3180bd5bc"
+ },
+ "iclr2025-1442": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "iclr2025-1815": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 6,
+  "figure": 3,
+  "box": [
+   105,
+   389,
+   508,
+   511
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "650fcedd6d497485876a02400a122c7f5a679ebeb70d5f03a2a4ecfdaff25661"
+ },
+ "iclr2025-1868": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   114,
+   80,
+   494,
+   240
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "a98fea309916d9b91c205a74f3fafdc4e269f0d43058018843bdbd90fae09d7e"
+ },
+ "iclr2025-1961": {
+  "action": "keep",
+  "pattern": "pipeline",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "iclr2025-2159": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "iclr2025-2395": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   111.5,
+   80.5,
+   500.5,
+   191.0
+  ],
+  "reason": "原图混入图注残边，改选完整的 AutoCGP 概念发现和策略学习流程",
+  "pdf_sha256": "75e6a62862593c9687c5188d528f66a09b79bd8cc6ce8743bc73cbe0894f0bdd",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/6eed1e1d5ed52deee53234786998245e-Paper-Conference.pdf"
+ },
+ "iclr2025-2653": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   113.5,
+   79.5,
+   494.0,
+   227.0
+  ],
+  "reason": "补齐 ECD 预训练数据与右侧 DFT 自洽循环，保留基准和评价指标。",
+  "pdf_sha256": "abad58c4048f6f61a4b462a80f15d617e95467fc8e22d7dd4c9830251c2cb6e5",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/0f4bbaaaf1e167f79134dd4cf11e3ed4-Paper-Conference.pdf"
+ },
+ "iclr2025-2684": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   111.5,
+   80.5,
+   506.5,
+   263.5
+  ],
+  "reason": "去除会议页眉，补齐 SESNN 架构和右侧空间自组织对照",
+  "pdf_sha256": "dddabcaec83ebbc27c4f1784f0088c6286dff73bdd3337a95b2bff2320b9de09",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ee657707107aa886da19ef6c4b311975-Paper-Conference.pdf"
+ },
+ "iclr2025-2964": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   108.5,
+   78.5,
+   503.0,
+   230.0
+  ],
+  "reason": "原图两侧截断，改选完整的 Lean-STaR 训练与推理流程",
+  "pdf_sha256": "39ad15a6fcdbd1009d4f3b89bd628c8ec8ab9217b45ccd5852f7576868aa09b6"
+ },
+ "iclr2025-3503": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "散点图之外有完整的架构演化、重组与变异示意。"
+ },
+ "iclr2026-0001": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "iclr2026-0009": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   110,
+   79,
+   502,
+   304
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "89830c910882968276cee74b657e10216f8f3691e95190970fe69c95ad5ae213",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/1571ce1ff735be4551db50887043726e-Paper-Conference.pdf"
+ },
+ "iclr2026-0019": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   101,
+   77,
+   501,
+   203
+  ],
+  "reason": "裁去页眉、横线与残留图注，完整保留多面体及连通图示意。",
+  "pdf_sha256": "569699d41dcbf635aa8d07570afffc4758342c366c81857c2c5458fc3543312f"
+ },
+ "iclr2026-0020": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2026-0039": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   107,
+   74,
+   505,
+   259
+  ],
+  "reason": "将冲突和主导性得分曲线换为 DTO-KD 方法框架",
+  "pdf_sha256": "d606560b33482052ac49a6d86f6addc5bbaa46d3e1d8bd6f8a3bf3e0b15cffee",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf"
+ },
+ "iclr2026-0057": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 4,
+  "box": [
+   113,
+   80,
+   504,
+   231
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "a5496c4ffb59f8defc0683e9ee0b3f0e3e43b5c1f0a4853202f9feba455a98e8"
+ },
+ "iclr2026-0061": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "iclr2026-0075": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2026-0080": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   109,
+   79,
+   502,
+   193
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "fa26fe7830652e6a139fb30e11d40561f1044287d8fff519a592b0010b494b22",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/75c411b0a06fa9e78f2a516b57b2ce62-Paper-Conference.pdf"
+ },
+ "iclr2026-0082": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   105.0,
+   64.5,
+   507.0,
+   193.0
+  ],
+  "reason": "将雷达与柱状图替换为 AgentFlow 训练和工具调用框架。",
+  "pdf_sha256": "a92f3012476e821b81beb86a1516edc9cd766cd38a0a65908e43247e88a6bfcb"
+ },
+ "iclr2026-0108": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   107,
+   79,
+   505,
+   186
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "21bc969656cea1e17e6bb538865e6a38550c0add5f1f15b5a29c7ec955b49eae"
+ },
+ "iclr2026-0118": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   102,
+   412,
+   509,
+   680
+  ],
+  "reason": "原概念对比图上方混入正文，改用完整的 MASK 知识构建与图文匹配框架。",
+  "pdf_sha256": "20ecb63b76f1f7f4b1e162b47e3957ca87dc75497fd34f1dc072b687270d0c2e",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/e48fa1c4f08fd1ae35d5df8352c3106d-Paper-Conference.pdf"
+ },
+ "iclr2026-0138": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 6,
+  "figure": 2,
+  "box": [
+   107,
+   82,
+   500,
+   305
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "27e8e92dbb07a11eb5cec3084e9168579778f4835ffa07e2248c860abfc002cc"
+ },
+ "iclr2026-0140": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2026-0143": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   138,
+   82,
+   475,
+   290
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "330c76a22417c30402d0dae93f4129c23c72463c94fadd130f08c83dab4d2300"
+ },
+ "iclr2026-0147": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   103,
+   76,
+   509,
+   187
+  ],
+  "reason": "去除论文页眉及横线，保留两种训练路径的直观对比。",
+  "pdf_sha256": "4ce7746909170af9eda5733a6786219f2eab59b272248998e36efc366e808968"
+ },
+ "iclr2026-0154": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "iclr2026-0157": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   105.0,
+   244.5,
+   507.0,
+   395.0
+  ],
+  "reason": "补全 RealPDEBench 五组真实与仿真场景下方的类别名称",
+  "pdf_sha256": "042ce7adc8444587957b1253ccea6d625497af2af0068052b34b3ac94992853b"
+ },
+ "iclr2026-0182": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   136,
+   78,
+   473,
+   147
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "3bb5fc5844f619e888e50cfc978a30ec4f1f98f2203726653abdaf7cf67877f1",
+  "pdf_source": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f6fbaf131fa71b036d7b8c49379f3af4-Paper-Conference.pdf"
+ },
+ "iclr2026-0192": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2026-0194": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   105.5,
+   79.5,
+   302.5,
+   212.0
+  ],
+  "reason": "原图仅有统计曲线，改用逐层拓扑分析流程。",
+  "pdf_sha256": "f4bc7dcdd2c1272e8e9b9b7899495ae11436bc5eb081da3ceb8532a71e8baa1c"
+ },
+ "iclr2026-0196": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 5,
+  "figure": 6,
+  "box": [
+   144,
+   80,
+   466,
+   213
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "5eaeb807839ec7d51c7d93851367cc450a1bae09c9b2ea45f360cb31c6afe132"
+ },
+ "iclr2026-0202": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "iclr2026-0204": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   135,
+   78,
+   505,
+   214
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "3513d58d623889851afe2e93ce7d95bfe67231bc99cf95126d1701d85a472d20"
+ },
+ "iclr2026-0215": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "包含位置识别方案的结构图及三项证据可视化。"
+ },
+ "iclr2026-0221": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "iclr2026-0327": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   105,
+   78,
+   490,
+   247
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "7f46b87a3365fbd8c13a9382750ce6dbf4202ef61b1562d6aeff56eb73f62ecb"
+ },
+ "iclr2026-0379": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   118,
+   89,
+   486,
+   314
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "32a2435a17e4e9fde98f947322cba796fa1aaa7ef964856e5b3c076d454f573e"
+ },
+ "iclr2026-0725": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   114,
+   83,
+   506,
+   221
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "b940311fe31d8ad256ffc7be8d4cefd0becca5ebbaddbb71533f2bd144bb2a57"
+ },
+ "iclr2026-0814": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   107.0,
+   481.5,
+   504.5,
+   605.0
+  ],
+  "reason": "移除摘要和引言标题，仅保留 4D 视频生成示意。",
+  "pdf_sha256": "a5f564b714e3df8298b9aa6eae333e1940de8d659c13eebe63c6a667dd4e5f97"
+ },
+ "iclr2026-1567": {
+  "action": "relabel",
+  "pattern": "taxonomy",
+  "reason": "主体为任务示意或方法图，保留原图并更新分类"
+ },
+ "icml2023-0284": {
+  "action": "keep",
+  "pattern": "pipeline",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2023-0481": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   47.0,
+   177.0,
+   553.5,
+   311.5
+  ],
+  "reason": "去除标题与作者，保留检索增强多模态建模总览及左右分支",
+  "pdf_sha256": "e86580470a55733d939c5eab964ae84d6dabb280588e85642a80fb9839271edb"
+ },
+ "icml2023-0493": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   55.0,
+   63.0,
+   291.5,
+   270.5
+  ],
+  "reason": "恢复 Rockmate 左侧被裁断的标签和底部边距",
+  "pdf_sha256": "c46d0f70806fd8a99b6f614c5a8eb26daf77470a418ae2f59f39c0c8ae9041d8"
+ },
+ "icml2024-0402": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   77.0,
+   64.0,
+   520.5,
+   196.0
+  ],
+  "reason": "还原两端的分子表征示例和对应模型。",
+  "pdf_sha256": "1987b4dfe07ed761a5c579697222439666620100d99953cc2f4abef3f1ec1c25"
+ },
+ "icml2024-0409": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   51,
+   63,
+   543,
+   220
+  ],
+  "reason": "移除 EnzyGen 页眉横线并恢复底部图形。",
+  "pdf_sha256": "803db355d6d2183a7e45f7bb74bd6ac3b1852f250afd1c2401932a6ca1e89c1b"
+ },
+ "icml2024-0653": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   307.5,
+   214.5,
+   540.5,
+   392.0
+  ],
+  "reason": "补全底部的文本与语音输入及箭头。",
+  "pdf_sha256": "f414431ce031d102f2fbb85be15b3b23dab7943987453e8a2c75759b5a2d1da6"
+ },
+ "icml2024-0853": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   304.0,
+   171.5,
+   545.0,
+   301.0
+  ],
+  "reason": "补全底部三种提示微调方案名称，按架构图收录",
+  "pdf_sha256": "903833929ecd492891b44f4c978c6b6dc8d8f24879cc852fcc46829ea5429a5f"
+ },
+ "icml2024-1365": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   120.5,
+   76.5,
+   507.0,
+   324.0
+  ],
+  "reason": "去除论文页眉，保留两种脉冲神经元传播机制的对照。",
+  "pdf_sha256": "bffa3d7b542b9cd995d29c1e5e3a6034c886b1f1da1322f5f737d0edda12a995"
+ },
+ "icml2024-1982": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   53,
+   65,
+   292,
+   328
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "3416fddcf186dc1ffe2ed8fe4f9cb8758e2306f499142658746aca8b829b835c"
+ },
+ "icml2024-2463": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   51,
+   65,
+   354,
+   185
+  ],
+  "reason": "方法关系图，图注位于右侧",
+  "pdf_sha256": "68efca00635d902dce5b978e18437ad18b4123c30c99631311095ac23e8c1bc8"
+ },
+ "icml2024-2520": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   115,
+   81,
+   484,
+   276
+  ],
+  "reason": "去除论文页眉及过宽留白，保留 SCA 结构学习框架和网络模块。",
+  "pdf_sha256": "e05357bda7979fc7e2697ae413123a8390f0b3ccf26c11404bdcf630e73fe322"
+ },
+ "icml2024-2569": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2025-0047": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   112.0,
+   84.5,
+   483.5,
+   305.5
+  ],
+  "reason": "恢复人机协作评测流程的左侧数据源与右侧排行榜",
+  "pdf_sha256": "3cb5ab4ceb9c415ea1fdc71744072b560d2f0670ce37d12fb29feb118997f7e6"
+ },
+ "icml2025-0644": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2025-0729": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2025-0869": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 4,
+  "box": [
+   53,
+   65,
+   544,
+   231
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "c55ef9da1a025f06135c81d00b70b938a3687ea709247a16240ee0ac93a23396"
+ },
+ "icml2025-0894": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   57.5,
+   59.0,
+   541.5,
+   282.0
+  ],
+  "reason": "保留题目与扰动前后几何示例及统计，去除论文页眉。",
+  "pdf_sha256": "3c30b5330ad5548ae3ed86566160c1c8a8baf81b455097d0e36b84065dfc7b52"
+ },
+ "icml2025-1268": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 6,
+  "figure": 5,
+  "box": [
+   87.5,
+   69.5,
+   505.5,
+   363.0
+  ],
+  "reason": "原为扰动样例搭配精度柱状图，换用 Figure 5 的空间域与频域两步训练流程",
+  "pdf_sha256": "4f0e31f2cb6a39394b2f7b9bbae6ea8c79da6e1df1fb6cabc2494c3434845bc6"
+ },
+ "icml2025-1498": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 6,
+  "figure": 6,
+  "box": [
+   71,
+   66,
+   526,
+   173
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "306639d313f2ca647432191dcc9c10a7a3873071f3032ee9368f4b53c1a2a840"
+ },
+ "icml2025-2067": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2025-2208": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   79,
+   63,
+   515,
+   287
+  ],
+  "reason": "去除页眉与横线，保留图内 a 至 c 三部分说明及 FairPFN 总览。",
+  "pdf_sha256": "3202e2cc5345766868b4fa4390f0612e43337bff28dddef454645f24ceba6660"
+ },
+ "icml2025-2446": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   330.0,
+   68.0,
+   519.0,
+   361.5
+  ],
+  "reason": "原为边缘截断的分组统计图，换用 IDUM 模型整体架构",
+  "pdf_sha256": "103493f95dd977241602148b64fe78d4c97bac012eb4486d8e7202ad853de118"
+ },
+ "icml2025-2566": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   56.5,
+   63.5,
+   540.5,
+   300.0
+  ],
+  "reason": "原图两侧截断，改选展示控制层与傅里叶滤波层的 LipsNet++ 总体架构",
+  "pdf_sha256": "b7a7a02444a35d1853b0725a733895ba2ddc68cb8a8ea6747ea4020d49382dce"
+ },
+ "icml2025-2773": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主题域与格式域的并列分类地图，直接呈现语料组织方法。"
+ },
+ "icml2025-3194": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   68,
+   65,
+   533,
+   250
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "ae49fe3272953047be604abc49e0670657a21544c1fb292119a30219f5384f25"
+ },
+ "icml2025-3243": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   54.5,
+   63.5,
+   542.5,
+   248.0
+  ],
+  "reason": "补齐多视图特征映射两侧的输入、分类器和最终结果",
+  "pdf_sha256": "7261bc518944d8e0ac702864a17ff1f2e0e74e3c7866580bb7ecbba55a879801"
+ },
+ "icml2025-34": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   58.5,
+   67.5,
+   538.5,
+   322.5
+  ],
+  "reason": "去除论文页眉，保留 EmbodiedBench 分层动作与能力分类",
+  "pdf_sha256": "1f2877a8c0a0eb7c8213790a394f2b7d6db11942565f9d1cb3deaad0751c9b06"
+ },
+ "icml2026-0002": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 2,
+  "box": [
+   293.5,
+   421.0,
+   539.0,
+   543.5
+  ],
+  "reason": "完整保留词元顺序对比示意，剔除图注残片。",
+  "pdf_sha256": "9f64ebe1e0a353acf81bf0236ef6bc891b28f7365fed88745fd8936a6fb41cbe"
+ },
+ "icml2026-0016": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0017": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   64,
+   86,
+   528,
+   191
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "3a25a68cc935cd031c41f029bc37b0a439ae5178ecf3b597b736d484b755c30a"
+ },
+ "icml2026-0030": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0035": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0045": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0052": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0081": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0087": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0093": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0103": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 3,
+  "box": [
+   108,
+   80,
+   503,
+   235
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "32a8790f77497841a3699ef6659853a6a19a8db42d70232940d36e2c573b4568"
+ },
+ "icml2026-0110": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 7,
+  "figure": 6,
+  "box": [
+   59,
+   68,
+   539,
+   161
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "df81a7f203c8380e8e8dfc5434388b388395b86308d9720201f932c9d6888525"
+ },
+ "icml2026-0112": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 2,
+  "box": [
+   55.5,
+   64.0,
+   291.0,
+   105.0
+  ],
+  "reason": "将 UMAP 散点图替换为含正交投影层的视频异常检测流程。",
+  "pdf_sha256": "4d0c0eba05a9f20e386fb9853e425d3b641122e3e1a1c4f256cc47fa1ef4bb2b"
+ },
+ "icml2026-0118": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0122": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   52,
+   64,
+   545,
+   220
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "82ea3515b42c7a7ebe00c0fb24486192435f1b388c6ed46722176c0f50bd817d",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wei26p/wei26p.pdf"
+ },
+ "icml2026-0125": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0126": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   56,
+   183,
+   555,
+   354
+  ],
+  "reason": "保留 RoboMME 的任务类型及示例，移除文章标题与作者。",
+  "pdf_sha256": "5e8a749ecea8a168f75d85c78ef09dc70260b2f43ea299779124b10ab4b76dd0"
+ },
+ "icml2026-0128": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   76,
+   64,
+   521,
+   248
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "6604ff80a3d3e67c759b45c3f0d60e4fb54c3641832bfd11a1fbad5aecf5c261"
+ },
+ "icml2026-0129": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 3,
+  "box": [
+   52,
+   70,
+   545,
+   333
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "36a586f8b9e33d3e5c907026f9f818d8366a03298749a1dc6bee0f7d6f53b418"
+ },
+ "icml2026-0137": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   322.5,
+   273.0,
+   527.0,
+   506.0
+  ],
+  "reason": "去掉作者及链接，保留文档检索与回答流程",
+  "pdf_sha256": "3b361ab7b7e27c6943e2f3047f0fe263437f89c3fad8f703be5408895df9c830"
+ },
+ "icml2026-0141": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   52,
+   63,
+   545,
+   260
+  ],
+  "reason": "补全被裁掉的列标题及检测器比较标签，保留分支图。",
+  "pdf_sha256": "f6547ec830104abf8ceca353e46e32ee78453f6470fd1c03053e13834ebc54cb"
+ },
+ "icml2026-0155": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 7,
+  "figure": 2,
+  "box": [
+   74,
+   83,
+   521,
+   309
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "f8d4899fd03273f2e9812370fd14f2b5cee8281db249be8fd8e2a97ca384a1ed"
+ },
+ "icml2026-0162": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0166": {
+  "action": "remove",
+  "reason": "原截取带入大段正文，主文图 1 至 9 均为配对结果样例、统计分布或性能曲线，无主视觉、方法框架或架构图。"
+ },
+ "icml2026-0177": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0187": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0193": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0196": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   305,
+   65,
+   544,
+   180
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "c0b97b8d21fad5260eebd82be68645378d064d10283003aa7bf135b4171d5365"
+ },
+ "icml2026-0214": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   58,
+   69,
+   539,
+   312
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "5d6a33e044133c531479b879faa480a709efb8563896c03d896345724c286871"
+ },
+ "icml2026-0221": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 2,
+  "box": [
+   53.5,
+   67.0,
+   543.5,
+   188.5
+  ],
+  "reason": "用视觉梯度引导框架替换纯雷达图。",
+  "pdf_sha256": "626e6619efc39fc880cda2d8f06fa83f35529471af395441d1273ab55f0cf360"
+ },
+ "icml2026-0227": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   52,
+   64,
+   545,
+   230
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "78ba40cd4771c9fb2a604b927b1f99157d471d2d19d70380363e440f2dca884a"
+ },
+ "icml2026-0230": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "原图可见局部邻域图与置信度、不确定性关系箭头，属于混合方法示意。"
+ },
+ "icml2026-0231": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0241": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   56.5,
+   66.5,
+   540.0,
+   297.0
+  ],
+  "reason": "将结果曲线替换为双层记忆推理框架。",
+  "pdf_sha256": "7b472fcaecdcb3d42c9e672aedf9d4f71cf98d88ab79f40d59745a25c59ef282"
+ },
+ "icml2026-0245": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   94,
+   67,
+   501,
+   310
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "0253535b94e55295d8f3270f6efb82945b9342b597c9258d030785e4aa3b2c65"
+ },
+ "icml2026-0250": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   312.5,
+   205.0,
+   535.0,
+   348.0
+  ],
+  "reason": "补全 BitTokens 算例及右下角标记",
+  "pdf_sha256": "f22d49568e35cb4b09be38ae39960af81a9048dd4a58a343ab799f600b1e1c3b",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kreitner26a/kreitner26a.pdf"
+ },
+ "icml2026-0252": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   56,
+   67,
+   288,
+   186
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "79aa43600cf45aeba3f0113bd3b396dbb8235b502e36ec0e0a0237fca594f8fb"
+ },
+ "icml2026-0255": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0256": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   65,
+   73,
+   546,
+   225
+  ],
+  "reason": "换用展示编码器、自回归模型与解码器的完整训练流程，原首图混入摘要且底部截断。",
+  "pdf_sha256": "0a67546bf98d617e7562abbb97d97c9b7f3711d163dd6852a7aedb1a75942b0a"
+ },
+ "icml2026-0273": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0289": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "icml2026-0294": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0297": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 6,
+  "figure": 4,
+  "box": [
+   52,
+   79,
+   542,
+   244
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "0cff0907ef628c21a0d0ad2ba292986ce40b15016110e1a196abbddbe0af04b0",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26w/chen26w.pdf"
+ },
+ "icml2026-0298": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0312": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   108.5,
+   74.0,
+   508.5,
+   303.0
+  ],
+  "reason": "原为迭代超分辨率结果对照，改选 IRNO 迭代改进框架总览",
+  "pdf_sha256": "0fbc1028682e1433bfb2caca61230927d7409260944bbe208abc8c2acf050154"
+ },
+ "icml2026-0313": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   81,
+   65,
+   505,
+   243
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "6c8c530567b4077732b2cda46392fb5c0a2af80f22543e7730abbd40ac03279b"
+ },
+ "icml2026-0322": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 7,
+  "figure": 6,
+  "box": [
+   52,
+   64,
+   545,
+   242
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "57efcdb3234d6923b004fffa260c4a85a61edeb7b2e4e6b33fea512a05e4688f"
+ },
+ "icml2026-0325": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   53,
+   66,
+   542,
+   375
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "6ad933628641500c914f9fc88ddddaae592c8ca67dc56c96c38f966b27fd1402"
+ },
+ "icml2026-0337": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 6,
+  "figure": 3,
+  "box": [
+   52,
+   73,
+   545,
+   174
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "afe805e27d5efa7b9ce4c3dbbed8a18c71f3c78547bd49a0b0c6eae0e5bf7e35",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/saravanos26a/saravanos26a.pdf"
+ },
+ "icml2026-0339": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   59,
+   68,
+   538,
+   216
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "17782177cebe743996481d7472d4a38829033fc3ecc3d50df3e338af340b385b"
+ },
+ "icml2026-0341": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   50,
+   62,
+   547,
+   255
+  ],
+  "reason": "原首图底部标注缺失，改用 LIMSSR 的完整框架图。",
+  "pdf_sha256": "9a6e3ef7d6bafbea590b312ee181627f1ecce040a7b29a1c771e01049d7c6a2c"
+ },
+ "icml2026-0349": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 3,
+  "box": [
+   103,
+   65,
+   492,
+   304
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "0d8c666b71e2619b2cf1d4a868973627bb8e2d48a2b0a1bae47e19359ffaa5f4"
+ },
+ "icml2026-0352": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   305,
+   70,
+   544,
+   186
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "a3ff824460aa5c35955aa6d150f1a52df08b84631501ff30cf221fe6a93d8396"
+ },
+ "icml2026-0354": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   307.5,
+   190.0,
+   542.5,
+   321.5
+  ],
+  "reason": "保留扩散引导的几何示意与曲线对比，剔除作者信息。",
+  "pdf_sha256": "3cb80b4b71b3cfe666292e3fa217e602e4facf5198da0432589082e5c4ab82ad"
+ },
+ "icml2026-0377": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0385": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   71,
+   55,
+   524,
+   216
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "42e3bbdeeb13e8af78ebca107170a57c354d0c3fc9e7a57c8d7f7cf328832f92"
+ },
+ "icml2026-0387": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0396": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0399": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   110.0,
+   63.5,
+   499.0,
+   264.0
+  ],
+  "reason": "原图含页眉，改选完整 PanoWorld-X 模型框架",
+  "pdf_sha256": "7504d8caa3f04ccb1877ffe89f755f4d39bec57a51597813d83f8429d6cd02c4"
+ },
+ "icml2026-0401": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0418": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 3,
+  "box": [
+   66,
+   66,
+   530,
+   318
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "d360f5680bb00de2da3cd7079ecbf0c51466fbf493699032b11ee6d985356776"
+ },
+ "icml2026-0431": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0441": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0444": {
+  "action": "keep",
+  "pattern": "architecture",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0448": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 2,
+  "figure": 2,
+  "box": [
+   92,
+   69,
+   522,
+   199
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "8e79ea6fc872f599b7076ab6d05a0037ed9e7f2e504c8610aea129546e497e14"
+ },
+ "icml2026-0466": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "雷达图旁有模型学习路径和网络结构。"
+ },
+ "icml2026-0472": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   84.0,
+   65.0,
+   512.0,
+   369.5
+  ],
+  "reason": "去除页眉和图注残边，保留三阶段因果示意",
+  "pdf_sha256": "a069da612a9407387ced34489c13f2007ef46abcb704540975d582ce4cf3e401"
+ },
+ "icml2026-0473": {
+  "action": "keep",
+  "pattern": "conceptual",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0476": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   62,
+   66,
+   539,
+   332
+  ],
+  "reason": "用 TabSwift 编码、注意力主干及提前退出架构图替换被截断的性能气泡图。",
+  "pdf_sha256": "0d799f48767cd9b8d8b6d6fd99cca623d8b506b6054cb440e0a4f339aa271f18"
+ },
+ "icml2026-0480": {
+  "action": "remove",
+  "reason": "人物向量散点图与对话激活折线图，正文其余图均为实验图表或曲线配对话表，无合适框架主图"
+ },
+ "icml2026-0487": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 2,
+  "box": [
+   63,
+   65,
+   533,
+   274
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "b12a3d900f37395bfabc58f3b97f9c5b9596389c25a9d643be5ab5f968fd66b4",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zou26a/zou26a.pdf"
+ },
+ "icml2026-0498": {
+  "action": "keep",
+  "pattern": "framework",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "icml2026-0507": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   326.5,
+   177.0,
+   524.5,
+   346.0
+  ],
+  "reason": "移除残留图注，保留两个编码解码示意与子图标识。",
+  "pdf_sha256": "4021d6507e011a0264fd0bfa92cc88f1136ddbf48993fa35117672ba7866b249"
+ },
+ "icml2026-0513": {
+  "action": "remove",
+  "reason": "原图为时间序列和注意力热图，正文其余图均为消融统计、预测曲线或热图，无独立方法示意图。"
+ },
+ "icml2026-0524": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "icml2026-0530": {
+  "action": "remove",
+  "reason": "示例缩略图附在学习曲线上，主体仍是结果比较，正文无其他合适主图"
+ },
+ "icml2026-0532": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   52,
+   64,
+   545,
+   382
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "f654578174717644407c4d3058f8e92106990334502a70c93bc2c5c33c072ecf",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26aj/wang26aj.pdf"
+ },
+ "icml2026-0536": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   49,
+   62,
+   542,
+   279
+  ],
+  "reason": "原截取底部含残余图注，改用完整展示 NTS 与 STR 两模块的 WETR 总览。",
+  "pdf_sha256": "2044939147061b2df50e47f22a308ef51e2e7c65f279e7b9061be69b5e5b5f8d",
+  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26o/liu26o.pdf"
+ },
+ "icml2026-1580": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2023-0621": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   85.0,
+   68.0,
+   520.5,
+   192.0
+  ],
+  "reason": "补全四组交互示例下方两种失效机制的说明，按概念图收录",
+  "pdf_sha256": "6ce44fb3d6363955ae2c34f6391f5daa4e7cb2f63201ef4a85ff618f9eba56e4"
+ },
+ "neurips2023-0787": {
+  "action": "relabel",
+  "pattern": "framework",
+  "reason": "主体为任务示意或方法图，保留原图并更新分类"
+ },
+ "neurips2023-1076": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2023-1720": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2023-1837": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   105.5,
+   71.5,
+   506.0,
+   244.0
+  ],
+  "reason": "原图截断底部标签，改选完整展示发现和对齐模块的 TIDA 架构",
+  "pdf_sha256": "ee5849bb54fb3861e90ffc110871e3ef6aa97bd2b63b11482ad4091c7b0fceac"
+ },
+ "neurips2023-1893": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2023-2081": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   113,
+   77,
+   502,
+   173
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "95858eb12ef9ec88adba0b2f5158f5ec233a5406643ff2cc3b392bac2802b6be"
+ },
+ "neurips2023-2726": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   105.0,
+   70.0,
+   504.5,
+   249.0
+  ],
+  "reason": "补齐 PROTES 采样输入及更新回路",
+  "pdf_sha256": "c2731bbc04a2ebc3096b82c4626bef6748e13a7be8df2c327f77215dd28a3145"
+ },
+ "neurips2024-0179": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   105.0,
+   70.5,
+   507.0,
+   205.5
+  ],
+  "reason": "补全四种消融方法底部时序输入及子图标签。",
+  "pdf_sha256": "3a989e2458cc98463bc84ee3aedd838f4363ce2b05d610166effe82c9f2c08e2"
+ },
+ "neurips2024-0685": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   110.5,
+   259.0,
+   503.5,
+   377.0
+  ],
+  "reason": "热扩散解迷宫的算法示意，补全原裁切遗漏的两侧说明和箭头。",
+  "pdf_sha256": "96b2ce0d40a644821cb91f3a140f056eb48163f9ec5e2de77b7fe2a239d70317"
+ },
+ "neurips2024-0967": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105.0,
+   69.5,
+   507.0,
+   270.0
+  ],
+  "reason": "还原双滤过图和 Graphcode 之间的完整变换。",
+  "pdf_sha256": "4347f09292c975efee94f6b606df02ad817801559f6b3147d7811a5dc0a42d47"
+ },
+ "neurips2024-1012": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "包括组织样本示例、数据处理和基准评测的整套框架。"
+ },
+ "neurips2024-1370": {
+  "action": "replace",
+  "pattern": "teaser",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   106.0,
+   468.0,
+   494.0,
+   673.0
+  ],
+  "reason": "保留含示例题卡、雷达图与对照表的组合图，剔除摘要并补全底部。",
+  "pdf_sha256": "c750f3fdd4f05339f3124c0cad19389b0bcc30a36a2b42ebbcff68bf33e24407"
+ },
+ "neurips2024-1377": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   150.0,
+   173.5,
+   459.5,
+   268.0
+  ],
+  "reason": "去除上方对照表和下方图注，保留就诊阶段与任务分类",
+  "pdf_sha256": "40941d336488c54c36434ca618f99ff7cbe07df0ce05cead2f3f1779d970dfe3"
+ },
+ "neurips2024-1405": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   104.0,
+   491.0,
+   506.0,
+   618.5
+  ],
+  "reason": "补齐 MIDGArD 流程两端的输入及生成物体",
+  "pdf_sha256": "4ce4616a61ad77274c004bb5c6f78a850e6f7f19ba349e33d6dda58e11faaf8d"
+ },
+ "neurips2024-1431": {
+  "action": "keep",
+  "pattern": "taxonomy",
+  "reason": "MMDU 含对话示例与基准设计，统计仅占局部，图面完整"
+ },
+ "neurips2024-1443": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2024-1790": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   117,
+   77,
+   499,
+   191
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "2ffefa250d379a263de10f0d9d0cd54b5056058729d64be5f661a38af92c2da6"
+ },
+ "neurips2024-1858": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   163.5,
+   68.5,
+   448.5,
+   250.0
+  ],
+  "reason": "补全三种 RGB-E 跟踪架构的子图标识，按架构图收录",
+  "pdf_sha256": "52b415530ec5186459c43f4b148ef3a46527c4f6b557f36c8a6ac6f2623dba42"
+ },
+ "neurips2024-1864": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   114.0,
+   68.0,
+   498.0,
+   244.5
+  ],
+  "reason": "原图左右截断，改选 Richelieu 智能体整体设计",
+  "pdf_sha256": "74788fa9a33b3926aac6d275ae299e61cec918abc6525a42baeb56eb5204b53c"
+ },
+ "neurips2024-2134": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   105,
+   67,
+   505,
+   230
+  ],
+  "reason": "恢复 Terra 两侧被截掉的地球、输入模态及应用示意。",
+  "pdf_sha256": "9cd4704bb82eac8d1464739c79d8bb001db1a7c323b1252ad7f01e7cd3f4d475"
+ },
+ "neurips2024-2281": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2024-2322": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   109,
+   69,
+   503,
+   211
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "fdc859bd8458cf4f9cfecc2225ce583015e9270064bfc5db5ef9fb616ca68877"
+ },
+ "neurips2024-2389": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   109,
+   71,
+   501,
+   198
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "a9315d4915da33a233bc718a2cae73cba060166db3ddd17d24240ab7bea66937"
+ },
+ "neurips2024-2440": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   106.0,
+   297.0,
+   500.0,
+   427.5
+  ],
+  "reason": "去除论文标题与作者，保留 TS2 评估体系总览",
+  "pdf_sha256": "218900e135dcb5d13e7ebe35a6640dacb43f563815c7ff0d43b97b6b270fa691"
+ },
+ "neurips2024-2515": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 1,
+  "box": [
+   108.0,
+   72.5,
+   314.0,
+   193.0
+  ],
+  "reason": "补全训练流程左右两端、反馈箭头及收敛判定，排除相邻图。",
+  "pdf_sha256": "ee408746e20fc17c98d424df181ee0941311a458ae3ca425b1aede1b8a47c170"
+ },
+ "neurips2024-2550": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   104.0,
+   68.0,
+   508.0,
+   271.0
+  ],
+  "reason": "原图左右截断，补全 ABCFair 名称、敏感数据构成与公平性、输出分布说明",
+  "pdf_sha256": "0748df9245a80391625a0079c1132f6ffc40de97c594c56886bfde45a1fa10ac"
+ },
+ "neurips2024-2954": {
+  "action": "keep",
+  "pattern": "pipeline",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "neurips2024-2982": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 6,
+  "figure": 2,
+  "box": [
+   143,
+   69,
+   472,
+   169
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "42a5cfcbf14427a3e2f4adb95a6132f883d2e42994fa626c8a32d804123bace1"
+ },
+ "neurips2024-3186": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 6,
+  "figure": 4,
+  "box": [
+   133,
+   70,
+   475,
+   231
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "ae28ff5951d87421a01753af418e51c12b3c085fa711d723a61fe1dc026a3fd6"
+ },
+ "neurips2024-3390": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   105.0,
+   69.0,
+   507.0,
+   219.0
+  ],
+  "reason": "用相机和激光雷达的传感器干扰分类图替换原雷达图。",
+  "pdf_sha256": "088a81077c15f3c386877a334b6d03d6297acde03531e1d1cfcef404a8f4847f"
+ },
+ "neurips2024-3393": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2024-3396": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "neurips2024-3430": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   112,
+   64,
+   479,
+   217
+  ],
+  "reason": "补回 NeuRes 缺失的输入、回路及输出。",
+  "pdf_sha256": "2238cc1c749bd0f2c2c191f4fcaa584fa75df2c6e8a3e93008d04aee5c81f92a"
+ },
+ "neurips2024-3441": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "保留含示意设计或任务示例的组合主图"
+ },
+ "neurips2024-4437": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 6,
+  "figure": 1,
+  "box": [
+   105.0,
+   47.5,
+   507.0,
+   156.0
+  ],
+  "reason": "原图仅余中间局部，恢复 VDPO 双分支训练流程。",
+  "pdf_sha256": "a94a228dcfd8fe728d7eb72c6ee13f6300ff9bd2c921825c6c3fbe81672698d9"
+ },
+ "neurips2024-4456": {
+  "action": "remove",
+  "reason": "正文唯一的 Figure 1 是理论命题与定理编号汇总表，无方法主图。"
+ },
+ "neurips2024-4478": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2025-0038": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   106,
+   74,
+   510,
+   323
+  ],
+  "reason": "原图主旨为柱状性能对比，且夹有大面积空白，换用 AANet 三种编码器及训练、微调总览。",
+  "pdf_sha256": "0629bf50ce24386f83c532054b2392ab2134d2ed5f3195db58b6d840d1e1c12a"
+ },
+ "neurips2025-0094": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-0239": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   67,
+   67,
+   546,
+   252
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "38ec872e28b62daa7d4107bfe1108fba4dc65344242ca4261e263ab4fb737e8b"
+ },
+ "neurips2025-0284": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   105,
+   68,
+   507,
+   177
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "3f8bde24c8b302a01c3376f5ce255a19d7fefe1919a7a7821267f3a25ca2ac38"
+ },
+ "neurips2025-0339": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   106.5,
+   69.5,
+   507.0,
+   208.0
+  ],
+  "reason": "原图混入大段图注，改选 ΔFlow 整体架构",
+  "pdf_sha256": "f6b412b557dbf0613c158de8be7f740049c2b55fab30c0b920ea8470b1292ed6"
+ },
+ "neurips2025-0385": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   105,
+   70,
+   506,
+   179
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "32f50380df5c2f008d635ae867d70cbcf9ee10bbdfca795db611a30a5c6aedd7"
+ },
+ "neurips2025-0425": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-0743": {
+  "action": "relabel",
+  "pattern": "framework",
+  "reason": "主体为任务示意或方法图，保留原图并更新分类"
+ },
+ "neurips2025-1147": {
+  "action": "replace",
+  "pattern": "taxonomy",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   107.0,
+   178.5,
+   505.0,
+   604.0
+  ],
+  "reason": "原为模型分数雷达与条形图，改选 PolyMath 分级结构与任务示例",
+  "pdf_sha256": "58a86be02fc8b6c148a9c2b4eacb69daa62757ffc3ded7dd5649db5b363fc149"
+ },
+ "neurips2025-1177": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   106.0,
+   498.5,
+   493.0,
+   621.0
+  ],
+  "reason": "去除下方整段图注，保留三种融合方法及性能对照。",
+  "pdf_sha256": "f91ab5c16189096fb261df52b1cb09fe2f735eed435b6ffbe4a50a8f061579e1"
+ },
+ "neurips2025-1222": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 6,
+  "figure": 4,
+  "box": [
+   70.5,
+   74.5,
+   543.5,
+   272.5
+  ],
+  "reason": "原图混入摘要且仅有结果曲线和雷达图，改用完整的训练与推理框架。",
+  "pdf_sha256": "1a40953cc8182c2f7bfde851bb5118916cd125d416853d3b3061a1a3656dbe87"
+ },
+ "neurips2025-1230": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2025-1283": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 3,
+  "box": [
+   107.0,
+   69.5,
+   507.0,
+   300.0
+  ],
+  "reason": "原图为雷达和散点图，改用 ABMILX 端到端训练流程。",
+  "pdf_sha256": "28de5088ed129260b7d5adcb906fa6b5367206624346aeb9ab61f4ad2db9cebb"
+ },
+ "neurips2025-1389": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   71.5,
+   431.0,
+   543.5,
+   601.0
+  ],
+  "reason": "原图误含论文标题、作者和整段摘要，仅保留水印方法总图。",
+  "pdf_sha256": "1ecb8b488a8761ac452958edce2fe507658983a1420df83dc29dcc2735687ae4"
+ },
+ "neurips2025-1429": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   106.0,
+   70.0,
+   505.0,
+   238.0
+  ],
+  "reason": "恢复 SpatialMind 的输入图像、场景分解与问答过程。",
+  "pdf_sha256": "eeeffecbf1d22bba829e0701980f18d4633c4c2ed149615c256d5b8d99080d51"
+ },
+ "neurips2025-1497": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   49,
+   63,
+   547,
+   256
+  ],
+  "reason": "去除论文页眉，保留完整的 TabRAG 架构及五步标记。",
+  "pdf_sha256": "9dcff9649b8e32594212ef8a4680f51a2d6fc1694971b12eecfd52bcc4ef3869"
+ },
+ "neurips2025-1617": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 2,
+  "box": [
+   105.5,
+   69.5,
+   506.5,
+   200.5
+  ],
+  "reason": "原图混入左侧正文且标题缺失，改为同时说明模型设计、训练和推理的总图。",
+  "pdf_sha256": "a223bbf8096034ed55877690a13c0b2b633e532c87d8b33aceb5cfdea70626df"
+ },
+ "neurips2025-1670": {
+  "action": "relabel",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-1789": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 1,
+  "figure": 1,
+  "box": [
+   112.0,
+   450.0,
+   498.0,
+   635.0
+  ],
+  "reason": "剔除标题、作者与摘要，保留模型坍塌过程对照",
+  "pdf_sha256": "e36e4294c370eec96ff40e0a3b59f7f08fd5169ef604895358d31bca2f9a3f05"
+ },
+ "neurips2025-1849": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 3,
+  "box": [
+   107,
+   72,
+   503,
+   249
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "caf134d852869e74d33f1e6829ac6429862b9d0d60e126eb6c0451e4603cc050"
+ },
+ "neurips2025-1888": {
+  "action": "remove",
+  "reason": "原图以数据、统计图或文字为主，复核正文后未找到独立的主视觉或方法图"
+ },
+ "neurips2025-2130": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   114,
+   497,
+   498,
+   584
+  ],
+  "reason": "修正裁切范围，保留完整主图",
+  "pdf_sha256": "59cf4349029db0aea11fd8dbfa3baf2e3b2b9dea9d1168e8e54eae6031694f15"
+ },
+ "neurips2025-2163": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   104.0,
+   73.5,
+   508.0,
+   245.5
+  ],
+  "reason": "补齐 GNNXEMPLAR 输入、处理步骤和输出",
+  "pdf_sha256": "2d88a4e065dc0cf430ec02f730d51a18e10e7879637cbe5ae5bf43eacce26d20"
+ },
+ "neurips2025-2202": {
+  "action": "relabel",
+  "pattern": "conceptual",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-2279": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-2306": {
+  "action": "relabel",
+  "pattern": "pipeline",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-2411": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   104,
+   72,
+   508,
+   174
+  ],
+  "reason": "去除 OmniDraft 原截取的多余空白，补回底部被截的词序列。",
+  "pdf_sha256": "6cb211edbb95691fb574512efe7fb2266dfcfa641fa94383c6f9d7f206860343"
+ },
+ "neurips2025-2470": {
+  "action": "keep",
+  "pattern": "teaser",
+  "reason": "主体含概念、模型或任务示例，保留组合示意图"
+ },
+ "neurips2025-2803": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   112.0,
+   72.0,
+   500.5,
+   197.0
+  ],
+  "reason": "原图展示推理步骤与压缩过程，重裁补全顶部及图例。",
+  "pdf_sha256": "c838668f4466715f1193a2167914b3e1f9d5da5dc1249d6f187b4443a88c5b1c"
+ },
+ "neurips2025-2898": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   114.0,
+   229.5,
+   499.0,
+   347.0
+  ],
+  "reason": "补全自校正框架两端的输入曲线、图例及输出模块。",
+  "pdf_sha256": "2c55ad8d460a6d33272571a0c1c7677ad58e878634b337c79b1e59287eeee3d2"
+ },
+ "neurips2025-3066": {
+  "action": "replace",
+  "pattern": "pipeline",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   107.5,
+   73.0,
+   504.5,
+   292.5
+  ],
+  "reason": "补全左侧偏好集合、模型训练流程及右侧采样输出。",
+  "pdf_sha256": "640f513901c3defc30bf0870586f0815d2a8f62745254bf619d1281d0feb09ca"
+ },
+ "neurips2025-3115": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   134,
+   68,
+   477,
+   157
+  ],
+  "reason": "重裁张量分解方法示意，清除大块空白，补回两组方法名称。",
+  "pdf_sha256": "4859cbbe242d513d454680d241a631959dde6744483128789c566d91868b14bc",
+  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3ba5c2a601f5d35b8072116bd192d174-Paper-Conference.pdf"
+ },
+ "neurips2025-3116": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   305.0,
+   72.5,
+   505.0,
+   170.0
+  ],
+  "reason": "剔除地图上方过量空白，补全轨迹与地点标识。",
+  "pdf_sha256": "05479b63544d83544dc5d3bfa53417649540136ede81c4ddcb42ec958b6b0c15"
+ },
+ "neurips2025-3151": {
+  "action": "replace",
+  "pattern": "conceptual",
+  "page": 2,
+  "figure": 1,
+  "box": [
+   323.5,
+   156.5,
+   506.0,
+   264.5
+  ],
+  "reason": "去除左侧正文片段，保留图核方法与 HSP-GKN 的训练路径和子图标签。",
+  "pdf_sha256": "4ee807e8af2a7f5239f1998ab997bc09f35add0a18458d623c5c36172271088c",
+  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5798d12bc142e7cdecf573d169ba2e96-Paper-Conference.pdf"
+ },
+ "neurips2025-3195": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 3,
+  "figure": 1,
+  "box": [
+   105.0,
+   318.0,
+   506.5,
+   468.5
+  ],
+  "reason": "移除上方正文，保留 TDLSR 的三段式表示学习框架。",
+  "pdf_sha256": "004995adf8b91837b5fb3cdb8e9d4d157a46d5496916308dfbfdf61938965cb2",
+  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2025/file/b07052dc9c644f40efbc813a76d08f36-Paper-Conference.pdf"
+ },
+ "neurips2025-3205": {
+  "action": "replace",
+  "pattern": "architecture",
+  "page": 5,
+  "figure": 2,
+  "box": [
+   106,
+   70,
+   504,
+   252
+  ],
+  "reason": "按正文及图注改选能展示方法或任务的插图",
+  "pdf_sha256": "0a1fea28d8424bded2a193805ad0b7eec3382fe37aed59db8aa941a9541a0f07"
+ },
+ "neurips2025-3228": {
+  "action": "replace",
+  "pattern": "framework",
+  "page": 4,
+  "figure": 1,
+  "box": [
+   102,
+   67,
+   509,
+   183
+  ],
+  "reason": "恢复 TransferTraj 输入、编码器及输出两侧被裁掉部分。",
+  "pdf_sha256": "c91dc2245f2483b107bb2c6c6fc78f84c8960e3e9b55510156de0c5806de63eb"
+ }
+}
