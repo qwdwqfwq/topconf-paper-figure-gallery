@@ -19,8 +19,8 @@
 <img src="docs/demo.gif" alt="搜索、筛选和大图预览演示" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3689-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
+![Figures](https://img.shields.io/badge/figures-13050-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7416%C2%B7854-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
@@ -95,7 +95,7 @@
 
 ---
 
-**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2027 年的 3,689 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
+**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2027 年的 13,050 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
 
 - 按会议、年份、录取等级、视觉模式筛选；瀑布流布局，点击看灯箱大图。
 - Oral / Spotlight / Best（杰出论文）主图带金、银、红角标（ICLR、ICML、NeurIPS 2023–2026）。
@@ -108,13 +108,13 @@
 
 | 会&#8288;议 | 2023 | 2024 | 2025 | 2026 | 2027 | 主&#8288;图&#8288;合&#8288;计 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 等&#8288;级&#8288;合&#8288;计 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 4014 | **4753** | 6 | 169 | 155 | **330** |
 | 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 4748 | — | **5705** | 3 | 107 | 422 | **532** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
 | 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
-| **总&#8288;计** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 875 | **1176** | — | — | — | — |
+| **总&#8288;计** | **614** | **826** | **1256** | **5465** | **4889** | **13050** | **16** | **416** | **854** | **1286** |
 
 按当前展示清单统计。每篇论文只计入一个等级，优先计入 Best / Outstanding，其次计入口头报告或焦点论文。— 表示画廊没有对应记录。
 
@@ -181,7 +181,7 @@ python -m http.server 8000
 
 ### 2026 年 12 月新增收录
 
-本批选入 AAAI 2027 主图 128 张、NeurIPS 2026 主图 111 张、ICLR 2027 主图 37 张。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
+本批选入 AAAI 2027 主图 875 张、NeurIPS 2026 主图 4748 张、ICLR 2027 主图 4014 张。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
 
 ### 复现此前的 3,449 条记录复核
 
@@ -229,7 +229,7 @@ python curation/review.py apply --input before.json --pdf pdf --out staged
 <details>
 <summary><strong>🖼️ 精选图录</strong></summary>
 
-各会议与年份的主图示例。完整 3,689 张见[在线画廊](https://topconf-paper-figure-gallery.cn/)。
+各会议与年份的主图示例。完整 13,050 张见[在线画廊](https://topconf-paper-figure-gallery.cn/)。
 
 <br>
 

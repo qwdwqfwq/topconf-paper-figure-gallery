@@ -8,13 +8,13 @@ The gallery selects one representative figure per paper. Review candidates in co
 
 [筛选和复现步骤](../README.md#主图筛选规则) · [Review tool](../curation/review.py) · [Review decisions](../curation/reviewed.json)
 
-### 2026-12-19 · 新增会议与年份 / New coverage
+### 三届会议的收录范围 / Coverage
 
-画廊现收录 **3,689 张**，覆盖 2023–2027 年。本批从公开论文中选入 AAAI 2027 会议的 128 张、NeurIPS 2026 会议的 111 张和 ICLR 2027 会议的 37 张。会议年份以论文录用的届次为准。三届均为选录，数量不代表会议录用总数。
+画廊现收录 **13,050 张**，覆盖 2023–2027 年。其中 AAAI 2027 有 875 张、NeurIPS 2026 有 4,748 张、ICLR 2027 有 4,014 张。年份按会议届次统计。每篇最多一张，不限定图号，保留方法框架、系统结构、流程和能解释核心思路的示意图。对同一论文的候选图进行排序和二次视觉筛查，排除纯结果图表、样例对比、夹带大段正文和明显裁切不全的图。可通过 pdf_source、pdf_page 和有标注时的 figure_number 回查。
 
-NeurIPS 按标题匹配[会议公开目录](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)中的主会记录，Oral 和 Spotlight 标记来自该目录。AAAI 和 ICLR 以作者在 arXiv 上明确注明录用或即将发表的记录为依据，未据此推定报告等级。排除注明为研讨会、竞赛或仍在投稿的记录。图片取自公开 PDF，每篇一张，其中 180 张来自第二幅或更后的图。可按记录中的 pdf_source、pdf_page 和 figure_number 回查原图。
+NeurIPS 对照[官方会议目录](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)中的 9,002 篇论文，报告类型沿用目录标记。ICLR 对照[公开决定快照](https://github.com/liwenyu2002/IdeaSense/blob/344f37930b0a6d778583d06aed0a54d6f8b2170a/iclr2027_prospective/iclr2027_official_decisions_2026-12-17.jsonl.gz)及[论文题录](https://github.com/papercopilot/paperlists/blob/main/iclr/iclr2027.json)，仅计明确录用的 10,876 篇。通过标题或摘要匹配 arXiv 公开版本。AAAI 依据作者在 arXiv 上标注的会议归属，暂无可核验的完整名单。收录数仅反映可获取且通过筛查的选图，无法获取全文的论文不计为筛查未通过。
 
-The gallery now includes **3,689 figures** from 2023–2027. This selection adds 128 from AAAI 2027, 111 from NeurIPS 2026 and 37 from ICLR 2027. We matched NeurIPS titles and presentation types against the official conference listing. For AAAI and ICLR we relied on explicit acceptance statements from authors on arXiv. The counts describe selected figures and do not measure conference acceptance totals.
+The gallery contains **13,050 figures** from 2023–2027, including 875 from AAAI 2027, 4,748 from NeurIPS 2026 and 4,014 from ICLR 2027. We matched public papers to NeurIPS program entries and ICLR acceptance decisions. AAAI coverage relies on authors’ arXiv statements. We select at most one figure per paper. Papers without accessible full texts remain unassessed.
 
 ### 早期复核 / Review of the 3,449-entry snapshot
 
