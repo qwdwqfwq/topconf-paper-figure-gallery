@@ -48,7 +48,8 @@
     : "https://topconf-paper-figure-gallery.cn/ppt-download-v1/";
   function setDownload(anchor, id) {
     const en = window.GAL_I18N?.lang === "en";
-    anchor.href = pptBase + encodeURIComponent(id) + ".pptx";
+    const revision = /-fig[1-6]$/.test(id) ? "?v=3512398a40e8" : "";
+    anchor.href = pptBase + encodeURIComponent(id) + ".pptx" + revision;
     anchor.download = id + ".pptx";
     anchor.lastElementChild.textContent = en ? "Download PPT" : "下载 PPT";
     anchor.title = notes[available[id]][en ? 1 : 0];
