@@ -211,6 +211,7 @@ python scripts/sheet_qa.py 31
 |---|---|---|
 | [@timelic](https://github.com/timelic) | 拡大表示の共有要素トランジション、著者一覧、画像・論文リンク、区分バッジ、角丸と区切り線の改善。 | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | 拡大表示内のフォーカス制御、SVGプレビューのsandbox分離、参考カードのキーボード選択とARIA状態、データ検証CI。 | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@lee-plus-plus](https://github.com/lee-plus-plus) | ギャラリーのトップページに、提案された列数の選択機能と画像のみを表示するモードを採用しました。 | [#11](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/11)（オープン、未マージ） |
 | [@Superb-piggy](https://github.com/Superb-piggy) | 論文 PDF からギャラリーの図を自動検出するか、手動で範囲を選択して PPTX に書き出す機能を試作。API キーは不要で、ローカルの CPU で処理します。テキストとベクターパスは可能な限り編集可能な形に復元し、スキャンしたページとビットマップは画像として保持します。 | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17)（未マージ） |
 
 ## ⚠️ 著作権

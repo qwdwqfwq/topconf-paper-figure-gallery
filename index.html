@@ -27,7 +27,7 @@
 <meta name="twitter:image" content="https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/social-preview.png">
 <meta name="twitter:image:alt" content="Top-Conf Figure Gallery — Figure 1 / teaser figures from six top AI conferences, 2023–2026">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ccircle cx='36' cy='38' r='10' fill='white'/%3E%3Crect x='28' y='54' width='44' height='7' rx='3.5' fill='%23a5b4fc'/%3E%3Crect x='28' y='67' width='30' height='7' rx='3.5' fill='%23a5b4fc'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261219">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,29 +120,42 @@
       </div>
       <a class="github-link github-nav" href="https://github.com/qwdwqfwq/topconf-paper-figure-gallery" target="_blank" rel="noopener noreferrer" data-i18n-title="repo.button" title="GitHub 仓库 ↗">GitHub ↗</a>
       <span id="result-count" class="result-count"></span>
-      <div class="sort-wrap">
-        <label for="sort" data-i18n="sort.label">Sort</label>
-        <select id="sort">
-          <option value="venue" data-i18n="sort.venue">Venue → Year</option>
-          <option value="year" data-i18n="sort.year">Year → Venue</option>
-          <option value="title" data-i18n="sort.title">Title A–Z</option>
-        </select>
-      </div>
       <a class="forge-nav" href="./forge/" title="打开 FigureForge 画图">FigureForge ↗</a>
     </div>
     <div class="filter-row">
-      <span class="filter-label fl-venue" data-i18n="fl.venue">Venue</span>
-      <div class="chips" id="venue-chips" role="group" aria-label="venue filter"></div>
-    </div>
-    <div class="filter-row">
-      <span class="filter-label fl-year" data-i18n="fl.year">Year</span>
-      <div class="chips" id="year-chips" role="group" aria-label="year filter"></div>
-      <span class="filter-label fl-tier sep" data-i18n="fl.tier">Tier</span>
-      <div class="chips" id="tier-chips" role="group" aria-label="tier filter"></div>
-    </div>
-    <div class="filter-row">
-      <span class="filter-label fl-pattern" data-i18n="fl.pattern">Pattern</span>
-      <div class="chips" id="pattern-chips" role="group" aria-label="pattern filter"></div>
+      <div class="filter-controls">
+        <label class="filter-field"><span data-i18n="fl.venue">Venue</span><select id="venue-filter"><button><selectedcontent></selectedcontent></button></select></label>
+        <label class="filter-field"><span data-i18n="fl.year">Year</span><select id="year-filter"><button><selectedcontent></selectedcontent></button></select></label>
+        <label class="filter-field"><span data-i18n="fl.tier">Tier</span><select id="tier-filter"><button><selectedcontent></selectedcontent></button></select></label>
+        <label class="filter-field"><span data-i18n="fl.pattern">Pattern</span><select id="pattern-filter"><button><selectedcontent></selectedcontent></button></select></label>
+      </div>
+      <div class="view-controls">
+        <label class="filter-field">
+          <span data-i18n="sort.label">Sort</span>
+          <select id="sort">
+            <option value="venue" data-i18n="sort.venue">Venue → Year</option>
+            <option value="year" data-i18n="sort.year">Year → Venue</option>
+            <option value="title" data-i18n="sort.title">Title A–Z</option>
+          </select>
+        </label>
+        <label class="filter-field column-field">
+          <span data-i18n="layout.columns">Columns</span>
+          <select id="column-count">
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4" selected>4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span data-i18n="layout.display">Display</span>
+          <select id="display-mode">
+            <option value="full" data-i18n="layout.full">Images and text</option>
+            <option value="images" data-i18n="layout.images">Images only</option>
+          </select>
+        </label>
+      </div>
     </div>
   </div>
 </div>
@@ -212,9 +225,9 @@
 </div>
 
 <script src="assets/i18n.js"></script>
-<script src="assets/i18n_gallery.js"></script>
+<script src="assets/i18n_gallery.js?v=20261219"></script>
 <script src="assets/figures.js"></script>
-<script src="assets/app.js?v=20261001"></script>
+<script src="assets/app.js?v=20261219"></script>
 <dialog id="support-dialog" class="support-dialog" aria-labelledby="support-heading">
   <button id="support-close" class="support-close" type="button" aria-label="关闭支持作者弹窗">×</button>
   <h2 id="support-heading">请作者喝杯咖啡 ☕</h2>

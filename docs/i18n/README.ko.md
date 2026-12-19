@@ -211,6 +211,7 @@ python scripts/sheet_qa.py 31
 |---|---|---|
 | [@timelic](https://github.com/timelic) | 확대 보기의 공유 요소 전환 애니메이션, 저자 목록, 이미지·논문 링크, 등급 배지, 모서리와 구분선 개선. | [#2](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/2) · [#3](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/3) |
 | [@TansyZenix](https://github.com/TansyZenix) | 확대 보기 포커스 제한, SVG 미리보기 sandbox 격리, 참고 카드 키보드 선택과 ARIA 상태, 데이터 검증 CI. | [#5](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/5) · [#6](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/6) · [#7](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/7) · [#8](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/8) |
+| [@lee-plus-plus](https://github.com/lee-plus-plus) | 갤러리 첫 화면에 이 PR에서 제안한 열 개수 선택 기능과 이미지만 보기 모드를 도입했습니다. | [#11](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/11) (열림, 미병합) |
 | [@Superb-piggy](https://github.com/Superb-piggy) | 논문 PDF에서 갤러리의 그림을 자동으로 찾거나 사용자가 직접 선택한 영역을 PPTX로 내보내는 기능을 시범 구현했습니다. API 키 없이 로컬 CPU에서 실행되며, 텍스트와 벡터 경로는 가능한 한 편집할 수 있도록 복원합니다. 스캔한 페이지와 비트맵은 이미지로 유지합니다. | [#17](https://github.com/qwdwqfwq/topconf-paper-figure-gallery/pull/17) (미병합) |
 
 ## ⚠️ 저작권

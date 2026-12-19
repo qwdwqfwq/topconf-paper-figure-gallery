@@ -27,7 +27,7 @@
   /* ---------- i18n: dynamic labels ---------- */
   GAL_I18N.register({
     en: {
-      "chip.all": "All",
+      "filter.all": "All",
       "pat.teaser": "Teaser", "pat.conceptual": "Conceptual", "pat.framework": "Framework",
       "pat.pipeline": "Pipeline", "pat.architecture": "Architecture",
       "pat.taxonomy": "Taxonomy / Benchmark", "pat.results": "Results", "pat.comparison": "Comparison",
@@ -41,7 +41,7 @@
       "count.base": "<b>{n}</b> / {m} figures",
     },
     zh: {
-      "chip.all": "全部",
+      "filter.all": "全部",
       "pat.teaser": "主视觉", "pat.conceptual": "概念图", "pat.framework": "框架总览",
       "pat.pipeline": "流程图", "pat.architecture": "架构图",
       "pat.taxonomy": "全景 / 基准", "pat.results": "结果", "pat.comparison": "对比",
@@ -77,38 +77,68 @@
   $("#total-oral").textContent = nOral.toLocaleString();
   $("#total-spotlight").textContent = nSpot.toLocaleString();
 
-  /* ---------- filter chips ---------- */
-  const chipBoxes = [];
-  function chipText(btn, counts) {
-    const label = btn.dataset.lk ? GAL_I18N.t(btn.dataset.lk) : btn.dataset.static;
-    // No count on the “All” chip: counts["all"] is undefined and used to render
-    // a bogus “0” next to it.
-    const n = counts ? counts[btn.dataset.val] : null;
-    return label + (n ? ` <span class="n">${n}</span>` : "");
+  /* ---------- gallery view preferences ---------- */
+  const columnCount = $("#column-count");
+  const displayMode = $("#display-mode");
+  function readPreference(key) {
+    try { return localStorage.getItem("figgal.gallery." + key); }
+    catch (_) { return null; }
   }
-  function makeChips(containerId, key, values, labelKeyFor, counts) {
+  function savePreference(key, value) {
+    try { localStorage.setItem("figgal.gallery." + key, value); }
+    catch (_) { /* The current view still works when storage is disabled. */ }
+  }
+
+  // Only an explicit choice updates the preference. A smaller window can
+  // temporarily show fewer columns without losing the user's wide-screen layout.
+  const columnOptions = Array.from(columnCount.options);
+  const savedColumns = readPreference("columns");
+  let preferredColumns = columnOptions.some(o => o.value === savedColumns) ? Number(savedColumns) : null;
+  const minCardWidth = 176;
+  function fitColumns() {
+    const width = gallery.clientWidth;
+    const gap = parseFloat(getComputedStyle(gallery).columnGap);
+    const capacity = Math.max(2, Math.floor((width + gap) / (minCardWidth + gap)));
+    const defaultColumns = window.innerWidth > 1180 ? 4 : window.innerWidth > 860 ? 3 : 2;
+    const columns = Math.min(preferredColumns ?? defaultColumns, capacity);
+    columnOptions.forEach(o => { o.disabled = Number(o.value) > capacity; });
+    columnCount.value = String(columns);
+    gallery.style.setProperty("--gallery-columns", columns);
+  }
+  columnCount.addEventListener("change", () => {
+    preferredColumns = Number(columnCount.value);
+    savePreference("columns", columnCount.value);
+    fitColumns();
+  });
+  window.addEventListener("resize", fitColumns);
+  fitColumns();
+
+  function applyDisplayMode() {
+    gallery.classList.toggle("images-only", displayMode.value === "images");
+  }
+  displayMode.value = readPreference("display") === "images" ? "images" : "full";
+  displayMode.addEventListener("change", () => {
+    savePreference("display", displayMode.value);
+    applyDisplayMode();
+  });
+  applyDisplayMode();
+
+  /* ---------- filter dropdowns ---------- */
+  const filterBoxes = [];
+  function makeFilter(containerId, key, values, labelKeyFor, counts) {
     const box = $(containerId);
-    const all = document.createElement("button");
-    all.className = "chip active";
-    all.dataset.lk = "chip.all";
-    all.dataset.val = "all";
-    box.appendChild(all);
-    values.forEach((v) => {
-      const c = document.createElement("button");
-      c.className = "chip";
-      c.dataset.val = v;
-      const lk = labelKeyFor(v);
-      if (lk && lk.startsWith("static:")) c.dataset.static = lk.slice(7);
-      else if (lk) c.dataset.lk = lk;
-      else c.dataset.static = String(v);
-      box.appendChild(c);
+    ["all", ...values].forEach((v) => {
+      const option = document.createElement("option");
+      option.value = String(v);
+      const lk = v === "all" ? "filter.all" : labelKeyFor(v);
+      if (lk && lk.startsWith("static:")) option.dataset.static = lk.slice(7);
+      else if (lk) option.dataset.lk = lk;
+      else option.dataset.static = String(v);
+      box.appendChild(option);
     });
-    chipBoxes.push({ box, counts });
-    box.addEventListener("click", (e) => {
-      const btn = e.target.closest(".chip");
-      if (!btn) return;
-      state[key] = btn.dataset.val;
-      box.querySelectorAll(".chip").forEach((x) => x.classList.toggle("active", x === btn));
+    filterBoxes.push({ box, key, counts });
+    box.addEventListener("change", () => {
+      state[key] = box.value;
       render();
     });
   }
@@ -116,21 +146,25 @@
   const years = [...new Set(figures.map((f) => f.year))].sort();
   const usedPatterns = PATTERN_ORDER.filter((p) => figures.some((f) => f.pattern === p));
 
-  makeChips("#venue-chips", "venue", Object.keys(VENUES), (v) => "static:" + VENUES[v].name,
+  makeFilter("#venue-filter", "venue", Object.keys(VENUES), (v) => "static:" + VENUES[v].name,
     Object.fromEntries(Object.keys(VENUES).map((v) => [v, figures.filter((f) => f.venue === v).length])));
-  makeChips("#year-chips", "year", years, () => null);
-  makeChips("#tier-chips", "tier", ["best", "oral", "spotlight"], (v) => "tier." + v,
+  makeFilter("#year-filter", "year", years, () => null);
+  makeFilter("#tier-filter", "tier", ["best", "oral", "spotlight"], (v) => "tier." + v,
     { best: nBest, oral: nOral, spotlight: nSpot });
-  makeChips("#pattern-chips", "pattern", usedPatterns, (v) => "pat." + v);
+  makeFilter("#pattern-filter", "pattern", usedPatterns, (v) => "pat." + v);
 
-  function relabelChips() {
-    chipBoxes.forEach(({ box, counts }) => {
-      box.querySelectorAll(".chip").forEach((btn) => { btn.innerHTML = chipText(btn, counts); });
+  function relabelFilters() {
+    filterBoxes.forEach(({ box, key, counts }) => {
+      [...box.options].forEach((option) => {
+        const label = option.dataset.lk ? GAL_I18N.t(option.dataset.lk) : option.dataset.static;
+        const n = counts?.[option.value];
+        option.textContent = label + (n ? ` (${n})` : "");
+      });
+      // Refresh the selectedcontent snapshot after translating the options.
+      box.value = state[key];
     });
   }
-  // Chips are built empty above; without this first pass they stay blank until
-  // the visitor happens to switch language (langchange calls relabelChips).
-  relabelChips();
+  relabelFilters();
 
   /* ---------- search ---------- */
   const searchInput = $("#search");
@@ -150,10 +184,7 @@
   $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   $("#reset-all").addEventListener("click", () => {
     state.venue = state.year = state.tier = state.pattern = "all"; state.q = "";
-    searchInput.value = ""; clearBtn.hidden = true;
-    document.querySelectorAll(".chips").forEach((b) => {
-      b.querySelectorAll(".chip").forEach((c) => c.classList.toggle("active", c.dataset.val === "all"));
-    });
+    syncUiFromState();
     render();
   });
 
@@ -317,7 +348,12 @@
 
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => {
-      if (entries[0].isIntersecting && !sentinel.hidden) appendChunk();
+      if (!entries[entries.length - 1].isIntersecting || sentinel.hidden) return;
+      // A full batch of small images may leave the sentinel in the preload
+      // area. Observe it afresh so loading continues without a boundary crossing.
+      io.unobserve(sentinel);
+      appendChunk();
+      io.observe(sentinel);
     }, { rootMargin: "1400px" });
     io.observe(sentinel);
   } else {
@@ -726,14 +762,7 @@
 
   /* ---------- URL -> UI ---------- */
   function syncUiFromState() {
-    const keyByBox = { "venue-chips": "venue", "year-chips": "year", "tier-chips": "tier", "pattern-chips": "pattern" };
-    document.querySelectorAll(".chips").forEach((box) => {
-      const key = keyByBox[box.id];
-      if (!key) return;
-      box.querySelectorAll(".chip").forEach((chip) => {
-        chip.classList.toggle("active", chip.dataset.val === state[key]);
-      });
-    });
+    filterBoxes.forEach(({ box, key }) => { box.value = state[key]; });
     searchInput.value = state.q;
     clearBtn.hidden = !state.q;
     $("#sort").value = state.sort;
@@ -864,7 +893,7 @@
   });
   document.addEventListener("langchange", () => {
     syncToggle();
-    relabelChips();
+    relabelFilters();
     if (!lb.hidden && currentId) {
       const f = figures.find((x) => x.id === currentId);
       if (f) setFigureContent(f);
