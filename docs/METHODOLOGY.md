@@ -2,9 +2,9 @@
 
 ## 当前收录规则 / Current selection policy
 
-按论文选一张有代表性的主图。先查看正文候选图、图注及其上下文，优先展示能说明方法、任务或模型结构的图。纯结果曲线、数值表格和统计图不单独收录。有合适替代图时先换图，再按实际内容确定视觉模式。没有合适候选时移出展示清单。
+每篇论文选择一张有代表性的主图。结合 PDF 中多个候选图的图像内容、图注和正文引用判断，优先选择主视觉图、方法框架图、架构图、流程图或任务全景图。`Overview`、`Framework`、`Architecture`、`Pipeline` 等图注或正文关键词只用于辅助候选排序，关键词命中或缺失都不能单独决定收录。纯折线图、柱状图、散点图、数值热力图和数据表不单独收录。组合图中若包含独立、完整且有解释价值的方法示意，可以裁出该部分。应优先更换为合适的候选图，找不到合适主图时将论文移出展示清单，并依据最终图片内容重新确定视觉模式。
 
-The gallery selects one representative figure per paper. Review candidates in context, including later figures. Favor explanatory diagrams and teasers. Replace standalone plots or tables with a suitable diagram when possible, otherwise omit the paper. Label the selected image by its visual role.
+The gallery selects one representative figure per paper by reviewing candidate images, captions, and in-text references in the PDF. Prefer teasers and explanatory figures such as method frameworks, architectures, pipelines, and task overviews. Terms such as “Overview,” “Framework,” “Architecture,” and “Pipeline” are ranking cues only. Standalone line, bar, or scatter plots, numeric heatmaps, and tables do not qualify on their own. A compound figure may be cropped when it contains a complete, independent, explanatory method diagram. Replace an unsuitable image when a suitable candidate exists. Omit the paper if no suitable main figure exists, and label the final image by its visual role.
 
 [筛选和复现步骤](../README.md#主图筛选规则) · [Review tool](../curation/review.py) · [Review decisions](../curation/reviewed.json)
 
@@ -123,8 +123,7 @@ v0.4 在此基础上扩至 2,730 张（见 §5b），v0.5 扩至 3,528 张（见
 
 ## 5a. 纯图表清洗 / Dropping plain plots
 
-画廊要的是**需要手搓的 Figure 1**（teaser / framework / architecture）。主图本身就是一张
-折线图、柱状图、散点图或热力图时，它对版式参考没有价值，这类条目按下面的规则清洗：
+本节记录纯图表筛查脚本的候选排序与人工确认流程。纯折线图、柱状图、散点图、数值热力图和数据表不能单独作为收录主图。但不能仅凭图表检测分数自动删除组合图。若组合图中有独立、完整且能解释方法的示意图，可裁出该部分。最终判断还要结合 PDF 图像内容、图注和正文引用，优先保留主视觉图、方法框架图、架构图、流程图或任务全景图。找不到合适候选时再移出展示清单。
 
 ```bash
 python scripts/filter_charts.py                    # 统计 + 候选清单
