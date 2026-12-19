@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="Galerie de figures des grandes conférences" width="920">
 
 # 🎨 Galerie de figures des grandes conférences
-### Inspiration pour la figure principale des articles en IA · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### Inspiration pour la figure principale des articles en IA · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 Soutien financier et ressources
 
@@ -16,10 +16,10 @@ Aidez à maintenir une source ouverte d’inspiration pour les figures scientifi
 <img src="../demo.gif" alt="Galerie en ligne" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](../../LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](../IMAGES_POLICY.md)
@@ -73,7 +73,7 @@ Ces partenaires soutiennent le projet avec des API de modèles et des ressources
 
 ## Présentation
 
-Cette galerie rassemble les figures principales et les vues d’ensemble de six conférences majeures en ML / IA, de 2023 à 2026 : concepts, systèmes, processus, architectures et vues d’ensemble. Elle sert de référence de composition, sans classer les articles. Chaque carte renvoie à la publication et indique conférence, année, auteurs et type visuel.
+Cette galerie rassemble les figures principales et les vues d’ensemble de six conférences majeures en ML / IA, de 2023 à 2027 : concepts, systèmes, processus, architectures et vues d’ensemble. Elle sert de référence de composition, sans classer les articles. Chaque carte renvoie à la publication et indique conférence, année, auteurs et type visuel.
 
 - Filtrez par conférence, année, niveau de sélection et type visuel ; grille en cascade et visionneuse agrandie.
 - Les figures Oral, Spotlight et Best / Outstanding portent des badges or, argent et rouge pour les années indexées d’ICLR, ICML et NeurIPS.
@@ -88,17 +88,17 @@ Ouvrez une issue [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-fi
 
 ## 📊 Couverture
 
-| Conférence | 2023 | 2024 | 2025 | 2026 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Total&nbsp;par&nbsp;niveau |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **Total** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| Conférence | 2023 | 2024 | 2025 | 2026 | 2027 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Total&nbsp;par&nbsp;niveau |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **Total** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
-Chaque figure compte une seule fois. La distinction Best / Outstanding est prioritaire, puis viennent Oral et Spotlight. Ces données couvrent ICLR et ICML de 2023 à 2026 et NeurIPS de 2023 à 2025. Un tiret indique une donnée indisponible.
+Chaque figure compte une seule fois. La distinction Best / Outstanding est prioritaire, puis viennent Oral et Spotlight. Ces données couvrent ICLR et ICML de 2023 à 2026 et NeurIPS de 2023 à 2026. Un tiret indique une donnée indisponible.
 
 ## 🧭 Types visuels
 
@@ -151,7 +151,7 @@ Ce dépôt contient la galerie. Les deux liens FigureForge ouvrent le [service e
 
 ## 🔧 Chaîne de données et reproduction
 
-Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. La galerie compte désormais **3 413 figures**.
+Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. Nous avons ensuite ajouté 276 figures sélectionnées pour AAAI 2027, NeurIPS 2026 et ICLR 2027. La galerie compte désormais **3 689 figures**.
 
 Consultez la [méthode](../METHODOLOGY.md), le [script de vérification](../../curation/review.py) et les [décisions de sélection](../../curation/reviewed.json). Les commandes d’extraction initiales ci-dessous produisent des figures candidates. Exécutez-les dans une copie distincte du dépôt pour éviter d’écraser la sélection publiée.
 
@@ -187,7 +187,7 @@ Les figures appartiennent à leurs auteurs et éditeurs. Le dépôt constitue un
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -196,7 +196,7 @@ Les figures appartiennent à leurs auteurs et éditeurs. Le dépôt constitue un
 <details>
 <summary><strong>🖼️ Catalogue sélectionné</strong></summary>
 
-Voici quelques exemples de 2023 à 2025. Retrouvez les 3 413 figures dans la [galerie en ligne](https://topconf-paper-figure-gallery.cn/).
+Voici quelques exemples de 2023 à 2025. Retrouvez les 3 689 figures dans la [galerie en ligne](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 

@@ -6,7 +6,7 @@
 
 # 🎨 顶会论文主图灵感画廊
 
-### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 寻求赞助与资源支持
 
@@ -19,10 +19,10 @@
 <img src="docs/demo.gif" alt="搜索、筛选和大图预览演示" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](docs/IMAGES_POLICY.md)
@@ -95,7 +95,7 @@
 
 ---
 
-**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2026 年的 3,413 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
+**顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2027 年的 3,689 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
 
 - 按会议、年份、录取等级、视觉模式筛选；瀑布流布局，点击看灯箱大图。
 - Oral / Spotlight / Best（杰出论文）主图带金、银、红角标（ICLR、ICML、NeurIPS 2023–2026）。
@@ -106,15 +106,15 @@
 
 ## 📊 收录规模
 
-| 会&#8288;议 | 2023 | 2024 | 2025 | 2026 | 主&#8288;图&#8288;合&#8288;计 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 等&#8288;级&#8288;合&#8288;计 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **总&#8288;计** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| 会&#8288;议 | 2023 | 2024 | 2025 | 2026 | 2027 | 主&#8288;图&#8288;合&#8288;计 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 等&#8288;级&#8288;合&#8288;计 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **总&#8288;计** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
 按当前展示清单统计。每篇论文只计入一个等级，优先计入 Best / Outstanding，其次计入口头报告或焦点论文。— 表示画廊没有对应记录。
 
@@ -179,7 +179,11 @@ python -m http.server 8000
 
 例如，DTO-KD 原先展示两组实验曲线，现改用[论文第 4 页 Figure 2](https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf#page=4) 的[方法框架图](images/iclr/final/iclr2026-0039-fig2.jpg)。
 
-### 复现本次复核
+### 2026 年 12 月新增收录
+
+本批选入 AAAI 2027 主图 128 张、NeurIPS 2026 主图 111 张、ICLR 2027 主图 37 张。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
+
+### 复现此前的 3,449 条记录复核
 
 3,449 条原记录中，104 条改选 Figure 2–6，93 条重裁 Figure 1，16 条只更新分类，36 条移出展示清单。其余图片和分类沿用原记录。5 篇使用同名 OpenReview 投稿版辅助核对，均保留原图。展示范围以 `data/figures.json` 为准，旧图片保留以兼容已有链接。
 
@@ -216,7 +220,7 @@ python curation/review.py apply --input before.json --pdf pdf --out staged
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -225,7 +229,7 @@ python curation/review.py apply --input before.json --pdf pdf --out staged
 <details>
 <summary><strong>🖼️ 精选图录</strong></summary>
 
-各会议与年份的主图示例。完整 3,413 张见[在线画廊](https://topconf-paper-figure-gallery.cn/)。
+各会议与年份的主图示例。完整 3,689 张见[在线画廊](https://topconf-paper-figure-gallery.cn/)。
 
 <br>
 

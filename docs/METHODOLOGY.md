@@ -8,7 +8,15 @@ The gallery selects one representative figure per paper. Review candidates in co
 
 [筛选和复现步骤](../README.md#主图筛选规则) · [Review tool](../curation/review.py) · [Review decisions](../curation/reviewed.json)
 
-### 本次复核 / Review of the 3,449-entry snapshot
+### 2026-12-19 · 新增会议与年份 / New coverage
+
+画廊现收录 **3,689 张**，覆盖 2023–2027 年。本批从公开论文中选入 AAAI 2027 会议的 128 张、NeurIPS 2026 会议的 111 张和 ICLR 2027 会议的 37 张。会议年份以论文录用的届次为准。三届均为选录，数量不代表会议录用总数。
+
+NeurIPS 按标题匹配[会议公开目录](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)中的主会记录，Oral 和 Spotlight 标记来自该目录。AAAI 和 ICLR 以作者在 arXiv 上明确注明录用或即将发表的记录为依据，未据此推定报告等级。排除注明为研讨会、竞赛或仍在投稿的记录。图片取自公开 PDF，每篇一张，其中 180 张来自第二幅或更后的图。可按记录中的 pdf_source、pdf_page 和 figure_number 回查原图。
+
+The gallery now includes **3,689 figures** from 2023–2027. This selection adds 128 from AAAI 2027, 111 from NeurIPS 2026 and 37 from ICLR 2027. We matched NeurIPS titles and presentation types against the official conference listing. For AAAI and ICLR we relied on explicit acceptance statements from authors on arXiv. The counts describe selected figures and do not measure conference acceptance totals.
+
+### 早期复核 / Review of the 3,449-entry snapshot
 
 - 初筛按图表相似度排列缩略图。候选索引覆盖原清单中的 3,449 篇论文，检索范围为每篇的前 18 页，第 5 页起遇到参考文献标题就停止。5 篇参考了同名投稿版，未更换图片。
 - 图注开头 150 个字符命中方法类词语（含 Overview、Framework、Architecture、Pipeline）加 3 分。正文最多取 4 个引用片段，命中方法类词语加 1 分。图注开头 100 个字符命中结果类词语减 2 分。分数仅用于排序。
@@ -178,7 +186,7 @@ v0.5 应社区要求收录 2026 年已公开的会议，流程与历年一致，
 1. **可用性核查 / Availability**：CVPR 2026（CVF 完整列表）、ACL 2026
    （ACL Anthology events 页）、AAAI-26（OJS 12 个 technical tracks）均已出版；
    ICML 2026 的 PMLR 卷尚未出版，改用 OpenReview 接收列表 + arXiv 评论字段；
-   NeurIPS 2026 录用名单未公布（会期 12 月），本届不收录。
+   v0.5 发布时尚无 NeurIPS 2026 录用名单。后续收录情况见页首。
 2. **候选池 / Pool**：五会议 tier-1 候选共 8,963 篇
    （ICLR 1,912、ICML 2,191、CVPR 3,040、ACL 1,015、AAAI 805）。
 3. **等级口径 / Tiers**：ICLR 2026 官方只设 Oral（224 篇）与 Poster，没有

@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="Top-Conf Figure Gallery" width="920">
 
 # 🎨 Top-Conf Figure Gallery
-### Figure design inspiration from leading AI conferences · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### Figure design inspiration from leading AI conferences · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 Sponsorship and resource support
 
@@ -16,10 +16,10 @@ Keep research figure inspiration open and help the tools grow. Individuals and o
 <img src="../demo.gif" alt="Live gallery" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](../../LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](../IMAGES_POLICY.md)
@@ -73,7 +73,7 @@ These partners support the project with model APIs and compute. Click a banner t
 
 ## About the gallery
 
-Top-Conf Figure Gallery collects representative figures and teasers from six ML/AI conferences in 2023–2026: concept diagrams, system frameworks, pipelines, architectures and task overviews. It provides layout inspiration rather than a paper ranking. Each card links to the paper and records its venue, year, authors and visual-pattern tag.
+Top-Conf Figure Gallery collects representative figures and teasers from six ML/AI conferences in 2023–2027: concept diagrams, system frameworks, pipelines, architectures and task overviews. It provides layout inspiration rather than a paper ranking. Each card links to the paper and records its venue, year, authors and visual-pattern tag.
 
 - Filter by venue, year, acceptance tier and visual pattern; browse a masonry layout and lightbox.
 - Oral, Spotlight and Best / Outstanding figures carry gold, silver and red badges for ICLR, ICML and NeurIPS in the indexed years.
@@ -88,17 +88,17 @@ Open a [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-galle
 
 ## 📊 Coverage
 
-| Venue | 2023 | 2024 | 2025 | 2026 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Tier&nbsp;total |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **Total** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Tier&nbsp;total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **Total** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
-We count each figure in at most one tier. Best / Outstanding takes precedence over Oral or Spotlight. Tier data cover ICLR and ICML for 2023–2026 and NeurIPS for 2023–2025. A dash means no data.
+We count each figure in at most one tier. Best / Outstanding takes precedence over Oral or Spotlight. Tier data cover ICLR and ICML for 2023–2026 and NeurIPS for 2023–2026. A dash means no data.
 
 ## 🧭 Visual patterns
 
@@ -151,7 +151,7 @@ This repository contains the gallery. Both FigureForge links open the [online se
 
 ## 🔧 Data pipeline and reproduction
 
-We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. The gallery now contains **3,413 figures**.
+We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We then added 276 selected figures from AAAI 2027, NeurIPS 2026 and ICLR 2027. The gallery now contains **3,689 figures**.
 
 See the [methodology](../METHODOLOGY.md), [review script](../../curation/review.py) and [review decisions](../../curation/reviewed.json). The original extraction commands below generate candidates. Run them in a separate checkout because they can overwrite the curated dataset.
 
@@ -187,7 +187,7 @@ Figures belong to their authors and publishers. This repository provides an attr
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -196,7 +196,7 @@ Figures belong to their authors and publishers. This repository provides an attr
 <details>
 <summary><strong>🖼️ Curated catalog</strong></summary>
 
-These examples cover 2023–2025. Browse all 3,413 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
+These examples cover 2023–2025. Browse all 3,689 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 

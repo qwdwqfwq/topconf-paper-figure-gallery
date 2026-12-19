@@ -1,0 +1,3866 @@
+[
+ {
+  "id": "iclr2027-arxiv261228922-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.28922",
+  "sha256": "940b72519bd402e7fa8cf60b538076b5435df2226b4ca914c486f310bd5482e2",
+  "page": 2,
+  "figure": 2,
+  "bbox": [
+   105,
+   79,
+   505,
+   232
+  ],
+  "acceptance": "Accepted at ICLR 2027. 34 pages, 16 figures, and 16 tables"
+ },
+ {
+  "id": "aaai2027-arxiv261215008-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.15008",
+  "sha256": "b0c4661637c7d5b1e1bc1b0f3f04d751410e5f4a9d8bf88b809cdb7b70201e73",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   103,
+   54,
+   523,
+   189
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261211499-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.11499",
+  "sha256": "be850be0bd3db00d73ae672730546df64f9552f00c17b879bc6823de4c0fac22",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   107,
+   69,
+   502,
+   312
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229242-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29242",
+  "sha256": "baf2fad541c2179ba4da097e9f05a158109a944f9e8729cc1fea80613dfe452e",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   107,
+   79,
+   504,
+   231
+  ],
+  "acceptance": "Accepted at the International Conference on Learning Representations (ICLR 2027). 30 pages"
+ },
+ {
+  "id": "aaai2027-arxiv260316967-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2603.16967",
+  "sha256": "315166a5b5c2415081b1d28809f947ebf2a327f9c5ad13dd26dfa23d80cff365",
+  "page": 4,
+  "figure": 4,
+  "bbox": [
+   51,
+   51,
+   561,
+   274
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261221024-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21024",
+  "sha256": "e1552aafe39cca5b8c696957b41598f63fef59baebabd3f7cbe861301d0d0109",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   72,
+   505,
+   173
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228937-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.28937",
+  "sha256": "c6892570499652864f4267e62e52363f733cc8a7f3f84ed0ee64a658b3405017",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   310,
+   506,
+   492
+  ],
+  "acceptance": "Accepted as a conference paper at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261218304-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.18304",
+  "sha256": "49f6c32894e935e48dfc2cbba537d4b4f5d2f2aaaac412033c66ac11f352594f",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   71,
+   52,
+   541,
+   413
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with appendix, 18 pages"
+ },
+ {
+  "id": "neurips2026-arxiv261116487-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.16487",
+  "sha256": "12a1d5d9251404611c36043a83f8b15ae4b296e51d7ac1f11ab7cfd1c784968f",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   106,
+   70,
+   503,
+   292
+  ],
+  "acceptance": "Accept (oral)"
+ },
+ {
+  "id": "iclr2027-arxiv260933095-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2609.33095",
+  "sha256": "f199fdf329b988f531e0e5b66c4380dd2fe056d43d268773a671b5f335e1c8e2",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   81,
+   505,
+   267
+  ],
+  "acceptance": "Accepted for publication at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261210381-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.10381",
+  "sha256": "d9843815e9f897bce5e6ef7c96dd28718374d295c413e6d647052dbe2c8991f0",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   70,
+   53,
+   546,
+   262
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with appendix. Project page: https://vmvla.github.io"
+ },
+ {
+  "id": "neurips2026-arxiv261111964-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.11964",
+  "sha256": "9c7397d1349ec41b7f856ab2a3d801ece5ffc7b8734e9ed91cd289419ef6d42c",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   107,
+   73,
+   499,
+   203
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261229444-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.29444",
+  "sha256": "7479a7ad46a43065e8c2d94947a8a5f96ba57057003050844edde62768e41eac",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   105,
+   79,
+   506,
+   363
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261205977-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.05977",
+  "sha256": "1a6ccc95880457c2d8461bcb6998b4082bd7403a613b6141c287a3572d253d1e",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   76,
+   50,
+   536,
+   274
+  ],
+  "acceptance": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261107294-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.07294",
+  "sha256": "2ddfc103af64cda8067e335b0d1be3205d6652848473c8a0126bd75841a3b637",
+  "page": 1,
+  "figure": 1,
+  "bbox": [
+   106,
+   267,
+   506,
+   465
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "neurips2026-arxiv261104974-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.04974",
+  "sha256": "d66af60483b9d0135ead95921c78d93b1c35ba5f932601da186257c0f01998bd",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   103,
+   505,
+   509,
+   649
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229148-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29148",
+  "sha256": "9d7ea558e3ae68c84ea3b14d3cd5b930577c77098d5f48fa54b2ac95bdcd7511",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   103,
+   84,
+   491,
+   350
+  ],
+  "acceptance": "Accepted to ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv260807006-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2608.07006",
+  "sha256": "660c4309bfca85e509352bd5121efbe88be5b4362aee2491bb1c9498a019fcd6",
+  "page": 5,
+  "figure": 4,
+  "bbox": [
+   55,
+   52,
+   556,
+   211
+  ],
+  "acceptance": "Accepted to the AAAI-27 Main Technical Track"
+ },
+ {
+  "id": "neurips2026-arxiv261101939-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.01939",
+  "sha256": "3a085661b3ab4dd7de484a98b805bea1fc3b138602bf233f49fe85b9d810266e",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   110,
+   73,
+   501,
+   225
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261228888-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28888",
+  "sha256": "92343d498e68b198efd6c36e24b603b9e17dc3f8134dfa256758b9ef77d64b7c",
+  "page": 5,
+  "figure": 1,
+  "bbox": [
+   107,
+   78,
+   503,
+   353
+  ],
+  "acceptance": "Accepted by ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv260718840-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2607.18840",
+  "sha256": "71b41e53306cc917a69eb7f97cfacf8e4325b450df24a4e2282fcd0279be63fa",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   76,
+   69,
+   537,
+   212
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261135995-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.35995",
+  "sha256": "d8cb8e6de2e0839a649065286220ec0a3acbfb4e4b97e861c6908760b3fa3b6b",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   106,
+   70,
+   505,
+   241
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260608260-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2606.08260",
+  "sha256": "3779721a287769fbac76d967986a84e8eba092b5338b95d5a13850df474ac052",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   73,
+   61,
+   522,
+   347
+  ],
+  "acceptance": "Accepted by the AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261133857-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.33857",
+  "sha256": "8ff826ba963ec85e7103e289e2a27565826110e668ea3560f6dbc063ed35a522",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   108,
+   69,
+   503,
+   212
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261221869-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21869",
+  "sha256": "f7b0b8451182b6878d7e788692db7e5996aabd17bd502aa10b91948eb6b6dcd0",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   110,
+   85,
+   501,
+   205
+  ],
+  "acceptance": "Accepted for ICLR 2027, 27 pages, code: https://github.com/ysng123/RACE"
+ },
+ {
+  "id": "aaai2027-arxiv260317573-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2603.17573",
+  "sha256": "632a33ee8400e3ca5e7b49a64c75a3b6f19ff5eec172e80a99ee283e380e7e6b",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   560,
+   208
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with technical appendix. This is a substantial revision of HeiSD, now titled TRAIL, with a revised method, expanded experiments, and an updated author list"
+ },
+ {
+  "id": "neurips2026-arxiv261127269-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.27269",
+  "sha256": "1991d00c36b453822c0aa9ad77b63a26bee8d3dbaa895421af6b71bd27fbf7eb",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   71,
+   506,
+   271
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "neurips2026-arxiv261127175-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.27175",
+  "sha256": "5b1dc84395f21c899106b0f450828ff651946aa77b62aa42dc3caad07dd824bb",
+  "page": 5,
+  "figure": 1,
+  "bbox": [
+   124,
+   68,
+   488,
+   191
+  ],
+  "acceptance": "Accept (oral)"
+ },
+ {
+  "id": "aaai2027-arxiv261228943-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28943",
+  "sha256": "a732ccedd6bb1a4f8cdec6a2ab281554a1338ea5004996afb8636d412c39d391",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   53,
+   52,
+   559,
+   323
+  ],
+  "acceptance": "Accepted at AAAI 2027. 9 pages, 6 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261117880-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.17880",
+  "sha256": "f7a79eabd58ca986aa2213813f43406e8a51368bf3b4077c42e04fc8f64cfdf5",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   506,
+   207
+  ],
+  "acceptance": "Accept (oral)"
+ },
+ {
+  "id": "iclr2027-arxiv261007601-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.07601",
+  "sha256": "3ab9999acda148f7dd578dbf74b2c12b730d3cdc01d2f6e576219888e1943c0a",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   108,
+   82,
+   505,
+   267
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261228313-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.28313",
+  "sha256": "3d3b749abd7df92111da00a5ed9326628a2789749956653aaeb87d027b7b496c",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   559,
+   246
+  ],
+  "acceptance": "The paper has been accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261113496-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.13496",
+  "sha256": "cdb67cef08b318da82b2bbf156fe329963e30ff03cb0976d5d5e707ec6c7d095",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   70,
+   505,
+   215
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261004963-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.04963",
+  "sha256": "980a17b02ed055b47963e9b3c789e54575ddcadddd97cd3e4a1e4e84098ba94a",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   145,
+   85,
+   466,
+   252
+  ],
+  "acceptance": "Accepted by ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261228143-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.28143",
+  "sha256": "d11d3a2fceee3e917f242624853bae891a7598e8dc566e64b3f2ac6e140a4cc7",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   51,
+   51,
+   561,
+   223
+  ],
+  "acceptance": "Accepted at AAAI 2027. 12 pages, 10 figures, including the appendix"
+ },
+ {
+  "id": "iclr2027-arxiv260939227-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2609.39227",
+  "sha256": "639694635218b758809a10f0746baab7b6394dba5f6ea326b03c549ded88e3f9",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   107,
+   79,
+   504,
+   225
+  ],
+  "acceptance": "Accepted to ICLR 2027. Project page: https://www.davnords.com/poincar3 Code: https://github.com/davnords/poincar3"
+ },
+ {
+  "id": "aaai2027-arxiv261228135-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.28135",
+  "sha256": "57776c9140018adf295b8a0d65d186b3ec198b72c455103a708f23835bd8ff85",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   55,
+   52,
+   559,
+   340
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261104472-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.04472",
+  "sha256": "7a8d73c39bccd8d849e9a05b98a7c86b0e1ac84879297380a94d529de7fa5e6e",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   105,
+   68,
+   507,
+   283
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "neurips2026-arxiv261038314-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.38314",
+  "sha256": "623d66737d41178864031ce66284eb6805d6dc1782aea1b3dd502dfd3f1700e6",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   104,
+   72,
+   500,
+   324
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv260932915-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2609.32915",
+  "sha256": "15bc0c30717bd427b94dee6c849925d8555bb9e7222556ad67d84731e31cd885",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   106,
+   81,
+   506,
+   171
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261225718-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.25718",
+  "sha256": "38d1db5846ffcaa270187cfe74760c9563b2f1d12648fef1adf0797e86f8d333",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   561,
+   201
+  ],
+  "acceptance": "Accepted to AAAI 2027. 20 pages. Project page: https://ru-arcl.github.io/DesignAgent/"
+ },
+ {
+  "id": "neurips2026-arxiv261031671-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.31671",
+  "sha256": "cb3486f7f82bd703c1b012429eafb31f90deaef666ef16e4b337c4284f550fb0",
+  "page": 1,
+  "figure": 1,
+  "bbox": [
+   127,
+   268,
+   487,
+   461
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261013989-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.13989",
+  "sha256": "f31a0ade23418e565682c432491bcf620cb10e3214481e93f0136031f31a4851",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   105,
+   80,
+   505,
+   297
+  ],
+  "acceptance": "49 pages, 15 figures. Accepted ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261224290-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.24290",
+  "sha256": "7dfc404e7d3fe5c2b4ed4371f51a801b33c5fad9f6d6dd3b29bdecabe2602259",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   60,
+   55,
+   550,
+   208
+  ],
+  "acceptance": "Accepted to AAAI 2027. 22 pages (9 main + appendix), 11 figures, 17 tables"
+ },
+ {
+  "id": "neurips2026-arxiv261028018-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.28018",
+  "sha256": "cb0b2fdc978e9a6da9beaafece02a2c2824baa9b59f5acad23de1445dadf6c83",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   105,
+   68,
+   507,
+   215
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261229446-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29446",
+  "sha256": "46362c8f9582038e52f818e1fb23cfc18d5de95fac74270b5228c3994d517c8c",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   68,
+   77,
+   542,
+   314
+  ],
+  "acceptance": "Accepted at ICLR 2027. Project page: https://mbzuai-oryx.github.io/Grounded-Self-Evolving-Curriculum/"
+ },
+ {
+  "id": "aaai2027-arxiv261224190-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.24190",
+  "sha256": "6fb22dad78a515e5ad11705d1291e36cc501f8f49f53e481c4448f8b247ab3e2",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   54,
+   54,
+   556,
+   269
+  ],
+  "acceptance": "Accepted at AAAI 2027. Code will be available at https://github.com/Wzysaber/ReDAT"
+ },
+ {
+  "id": "neurips2026-arxiv261027341-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.27341",
+  "sha256": "7d1354af0adc6e981a2a5fedf9affb7965fe63bbd3069744dd04fb373e523dbb",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   114,
+   69,
+   496,
+   315
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261224065-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.24065",
+  "sha256": "7916cf9af2198ce25ca87dd1f64f9e34a13ce3443723891d7817534f9169882e",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   86,
+   51,
+   524,
+   222
+  ],
+  "acceptance": "Accepted in AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261026262-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.26262",
+  "sha256": "64868f5b340750aba68308e057e5a7417b5f3470dbfdb2f2a0b5a402004f14e4",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   70,
+   507,
+   256
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261224030-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.24030",
+  "sha256": "c6b024f2ab54195f73846252a6e2b68da4d9ff6fe5d96967d4442676e3869bbd",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   54,
+   50,
+   558,
+   254
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261022370-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2610.22370",
+  "sha256": "aa22161901af7b41740c8629d13c8980dc814bb0d90bbcca2ea2a14d484415c3",
+  "page": 6,
+  "figure": 4,
+  "bbox": [
+   307,
+   438,
+   515,
+   571
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222325-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.22325",
+  "sha256": "4e91caa1f71c526c7b756f19276e6b407b3c84efadb40f16829797e3bd333e3d",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   61,
+   52,
+   548,
+   271
+  ],
+  "acceptance": "Accepted for publication at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)"
+ },
+ {
+  "id": "neurips2026-arxiv261021779-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.21779",
+  "sha256": "5a1afeda845ad5b7f545e689f907e4885d0073ae2bf56c07acd3e2ae296b7cfd",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   126,
+   70,
+   484,
+   233
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229356-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2612.29356",
+  "sha256": "ab2d138edae7d31a8e2c8d02ee30bb63b04d519265f9b848a4d999729e941754",
+  "page": 4,
+  "figure": 4,
+  "bbox": [
+   144,
+   78,
+   466,
+   243
+  ],
+  "acceptance": "Accepted at ICLR 2027. 25 pages, 12 figures"
+ },
+ {
+  "id": "aaai2027-arxiv261221312-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.21312",
+  "sha256": "5ebdd92e6570a06a7af5df323d627b16175c928434794d5dae1d846c2ebd07fa",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   55,
+   55,
+   553,
+   336
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261219163-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.19163",
+  "sha256": "0f4901165f5a709404be82d62ab7b4ac9e5748e3fdaa30cb147cbdf61a8fe498",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   107,
+   70,
+   506,
+   294
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261220884-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.20884",
+  "sha256": "3b1b4949f2c7ac98fad4d764939dcf8d49851f62d31dafd1135051ec6d4e5899",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   296
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261211557-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.11557",
+  "sha256": "299d05d04f65ff09f346dc8c75d57ec43e09567e8d00aa00bc52a3c6f682ad09",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   108,
+   78,
+   505,
+   238
+  ],
+  "acceptance": "Accept (oral)"
+ },
+ {
+  "id": "iclr2027-arxiv261229183-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.29183",
+  "sha256": "277d90008d014c1dd053a2ccfa1a3c39204dd946a52c82a0e6b58de18ff6f426",
+  "page": 6,
+  "figure": 2,
+  "bbox": [
+   115,
+   287,
+   469,
+   399
+  ],
+  "acceptance": "Accepted at ICLR 2027. 10 pages, 3 figures (68 pages with appendices)"
+ },
+ {
+  "id": "aaai2027-arxiv261218843-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18843",
+  "sha256": "7e017e3fcf8b221e34c3d6032c57b85b383beddd674f9f345ce8283f52e232d3",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   76,
+   50,
+   535,
+   263
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261209789-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.09789",
+  "sha256": "58777142ccf02351fc719da6c5a30693654d0b63f3d677a4e9727489fbb084ca",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   106,
+   72,
+   506,
+   300
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228992-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28992",
+  "sha256": "dbdedf45797dde9444ab2dec28caad1d8bfbc349e79d9ad4cdf34538166412c8",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   72,
+   507,
+   399
+  ],
+  "acceptance": "Accepted at ICLR 2027. Project repository: https://github.com/JudeJiwoo/SelFoley"
+ },
+ {
+  "id": "aaai2027-arxiv261218657-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18657",
+  "sha256": "23a79f8207c167d5bb619f76261aa93d5651e07160dd5153def4b09885dfef92",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   51,
+   50,
+   562,
+   255
+  ],
+  "acceptance": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). 21 pages, 11 figures, including the technical appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261204777-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.04777",
+  "sha256": "63763951fcea718387e3fee51c5dc4d6fb70dfae9f2b4b9c32911f3c3ea0c1e2",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   110,
+   70,
+   502,
+   200
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261218487-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.18487",
+  "sha256": "f10305c9acbce97092c2728f27cf9b70c1555b78bde51856f38e303fb045860a",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   52,
+   53,
+   560,
+   311
+  ],
+  "acceptance": "Accepted at AAAI 2027. This preprint may be revised before publication"
+ },
+ {
+  "id": "neurips2026-arxiv261202234-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.02234",
+  "sha256": "e5c1f9e9de8b48f7469be51251e8c26aea4677c05d2e6be1d0f8de96ccaec861",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   115,
+   69,
+   496,
+   277
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228974-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28974",
+  "sha256": "7064f611a7445d3e233fae4991ada9b4f329e5c24c3e7a26c50b03689394dee4",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   110,
+   80,
+   503,
+   217
+  ],
+  "acceptance": "Accepted by ICLR 2027, see https://openreview.net/forum?id=oImZFKHFgl"
+ },
+ {
+  "id": "aaai2027-arxiv261218234-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18234",
+  "sha256": "5b3a2feafe14a3928b527a10fd6e4f3bd0286ae37f3c341b21d96ef8d2b45dd7",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   64,
+   54,
+   548,
+   289
+  ],
+  "acceptance": "Accepted by AAAI 2027. 9 pages, 5 figures. Xilai Li and Chusheng Fang contributed equally. Corresponding author: Xiaosong Li. Code: https://github.com/ixilai/PTLUT-Fuse"
+ },
+ {
+  "id": "neurips2026-arxiv261141905-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.41905",
+  "sha256": "e66e2e1cd096f6cc827e362384fcc1e09b8c84dcf356fc7fb8a32adbfa28b56c",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   507,
+   265
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228808-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28808",
+  "sha256": "7ee55cf12cb209b5f35b11b6f97cf8695c2f0cf885b5589a2731cde2c4f0be08",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   112,
+   79,
+   500,
+   328
+  ],
+  "acceptance": "Accepted at ICLR 2027. 43 pages, 13 figures, 37 tables"
+ },
+ {
+  "id": "aaai2027-arxiv261218117-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18117",
+  "sha256": "a33e6f8a2f27e7880aadd9cdd449904ddaf43952fdde585929039a6f943ae105",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   61,
+   60,
+   551,
+   271
+  ],
+  "acceptance": "Accepted to AAAI-27 (Main Track). 32 pages including references and appendices. Project website: https://beyond-recall.github.io/"
+ },
+ {
+  "id": "neurips2026-arxiv261134128-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.34128",
+  "sha256": "b06313f657ad3f0044de6fb57652531e5dca339dd2e9f4457fdefd6e86298851",
+  "page": 2,
+  "figure": 2,
+  "bbox": [
+   108,
+   69,
+   504,
+   171
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261217838-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.17838",
+  "sha256": "806e2a57680cbfe0f800e9a902b9a611cd437df96e0e185374611d3e7e2a53a0",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   315,
+   56,
+   563,
+   250
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261126098-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.26098",
+  "sha256": "a4bbe5864c6b70d9770f6319f05c90194403aa56a528509170b90cb03aeeeefc",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   108,
+   72,
+   504,
+   304
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228658-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28658",
+  "sha256": "3209717e4162a245ae29dcc2daff387a1e0c5cdd445ad48727f3923dc228bbd9",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   156,
+   73,
+   452,
+   192
+  ],
+  "acceptance": "39 pages, accepted to ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261217656-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.17656",
+  "sha256": "c4be6852e65ef77879204469b12fe8c9a0a7f5375b317728551b6d58f6232af7",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   562,
+   280
+  ],
+  "acceptance": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27). This extended version includes additional experimental results and reproducibility details. 27 pages, 3 figures, 39 tables. Code: https://github.com/tengjia-kang/ObjBridge"
+ },
+ {
+  "id": "neurips2026-arxiv261125555-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.25555",
+  "sha256": "526a4d70bc1faf44f73d3d56681421de208ac007350f0cb54f59f00554229e33",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   108,
+   70,
+   504,
+   246
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261228655-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28655",
+  "sha256": "160c28873078528bb742fecdee0e27efa68449932bd6f08b08f3c603b1df9a41",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   169,
+   419,
+   444,
+   600
+  ],
+  "acceptance": "Accepted at ICLR 2027. 35 pages, 2 figures, 6 tables"
+ },
+ {
+  "id": "aaai2027-arxiv261217124-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.17124",
+  "sha256": "de16325115a59c941571dddc4d182909b805ef24b26b717baff03f60118e9c65",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   94,
+   56,
+   524,
+   333
+  ],
+  "acceptance": "Accepted to AAAI 2027; 9 pages main paper, 8 pages appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261123770-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.23770",
+  "sha256": "cba93b6b5db53a36874f16e3bd1a4c86e821e8987eb23ee3631c9916830a8c56",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   107,
+   71,
+   505,
+   188
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228615-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.28615",
+  "sha256": "674814b477d7fc78bc04f82b9eec48df2996571d374eb7349c079d2d9059af79",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   49,
+   545,
+   378
+  ],
+  "acceptance": "Accepted at ICLR 2027. 42 pages, 19 figures, 24 tables. Code: https://github.com/QilinLi147/AdaRelate"
+ },
+ {
+  "id": "aaai2027-arxiv261216394-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.16394",
+  "sha256": "7f8803cf58eaa913de28ba931869ded1a0f13fc514ea226744f8765eeacd9f95",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   64,
+   52,
+   548,
+   305
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261122880-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.22880",
+  "sha256": "77bf42a49fcaedc04193777bc9f979934380470296bd9909a0b62791480d2708",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   112,
+   71,
+   504,
+   224
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261215094-fig5",
+  "pdf_source": "https://arxiv.org/pdf/2612.15094",
+  "sha256": "47409c57cfd817310d6a5d567f6f9a4b813a033d64d26721716ee4e1eb3f802f",
+  "page": 4,
+  "figure": 5,
+  "bbox": [
+   73,
+   53,
+   545,
+   143
+  ],
+  "acceptance": "Extended version of a paper accepted to AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261122067-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.22067",
+  "sha256": "ae0f553e07eacbdcd0623a6ce714ace001e0ffb75e44cd5134ac7ed20836a50f",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   177,
+   569,
+   435,
+   690
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261135570-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.35570",
+  "sha256": "896a831cc4bc910a6bf3c8c017ccfb41184448f365ed91a76a5aae7725cf92fb",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   167,
+   78,
+   445,
+   151
+  ],
+  "acceptance": "Accepted at ICLR 2027. 29 pages, 3 figures, 5 tables"
+ },
+ {
+  "id": "aaai2027-arxiv261214480-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.14480",
+  "sha256": "6c9c49cc46eb6de5bfb502850988aea67532d2862f599cee7f3791c9558d05c5",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   318,
+   53,
+   559,
+   327
+  ],
+  "acceptance": "Accepted to AAAI 2027 (Main Technical Track)"
+ },
+ {
+  "id": "neurips2026-arxiv261120481-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.20481",
+  "sha256": "cbeab33a6e1cf87a366077ecdde84d84101495cb090f40a104733be67373cf66",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   506,
+   310
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261006409-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.06409",
+  "sha256": "97cc7cd1986fd5b2495966a6a13337a5f7adbcec79ec5b814f5aec13ecee5608",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   140,
+   79,
+   266,
+   202
+  ],
+  "acceptance": "Accepted at the International Conference on Learning Representations (ICLR 2027). The source code is available on GitHub (https://github.com/inm-leibniz/flashcart) and the models on Zenodo (https://doi.org/10.5281/zenodo.23159584)"
+ },
+ {
+  "id": "aaai2027-arxiv261212698-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12698",
+  "sha256": "6a7d1ef512d265bc1d2283a28da9492c3f80971b4a4105bc17acf282cba4e67c",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   69,
+   51,
+   541,
+   307
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with additional theoretical derivations, implementation details, qualitative results, and ablation studies"
+ },
+ {
+  "id": "neurips2026-arxiv261118561-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.18561",
+  "sha256": "d9da8c2dbb854b70cd8c4e4f4c251a0b9f06cef9ee9f5eae951766ca5e1702a6",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   307,
+   438,
+   505,
+   543
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261001908-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.01908",
+  "sha256": "7bcfd1504246c36e3b6142f641c8d7e613cbcd5a4d9969d77790bfb97249a569",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   105,
+   81,
+   496,
+   242
+  ],
+  "acceptance": "Accepted at ICLR 2027. 40 pages, 7 figures, 44 tables. Code: https://github.com/yhc98002-bit/learning-without-looking; data and model: https://huggingface.co/datasets/Despaireyes613/learning-without-looking"
+ },
+ {
+  "id": "aaai2027-arxiv261212581-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12581",
+  "sha256": "334f32bcc04dffe7d4e467a03267627567b600419a9225bf5568021716eeaab4",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   69,
+   54,
+   543,
+   282
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261117331-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.17331",
+  "sha256": "d2b22d48715fa3890f537d5db2c650795e1191f29612efccbf709a80b21c43d0",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   105,
+   69,
+   506,
+   231
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261001458-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.01458",
+  "sha256": "3ac04d37ceb3400a12a85ceb5762d9d58dfe8aac7422370258ccf8ea684c7ef1",
+  "page": 7,
+  "figure": 3,
+  "bbox": [
+   105,
+   79,
+   506,
+   243
+  ],
+  "acceptance": "Accepted to ICLR 2027. Code: https://github.com/DanielSHKao/RLCPR"
+ },
+ {
+  "id": "aaai2027-arxiv261212379-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12379",
+  "sha256": "d8785ae61962da19965af38dc3f79c7bbd5d25cad52bd8d22acb071a4b03b2e4",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   365
+  ],
+  "acceptance": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)"
+ },
+ {
+  "id": "neurips2026-arxiv261116345-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2611.16345",
+  "sha256": "1d2ed2801665575de915ee4b35dabc7ef29558e092f8fe48616f99f6005bf498",
+  "page": 6,
+  "figure": 4,
+  "bbox": [
+   105,
+   69,
+   506,
+   242
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261211154-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.11154",
+  "sha256": "ac6178824fcb789b93cfdfa689acf37dd0b6063b9ada0fb506f36147cecccf8c",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   71,
+   61,
+   537,
+   292
+  ],
+  "acceptance": "Accepted AAAI 2027. Project Page: https://github.com/VoyageWang/SAGE"
+ },
+ {
+  "id": "neurips2026-arxiv261114498-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.14498",
+  "sha256": "66cb6a48b8d43f770f68442e2408b4292337d4c65807b1271857d88ee564f31d",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   106,
+   70,
+   503,
+   207
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv260512237-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2605.12237",
+  "sha256": "3a85ff4db3ea49984377eb408be2e0514f4da9ac15e0e24d5449efbadd3c640b",
+  "page": 6,
+  "figure": 3,
+  "bbox": [
+   105,
+   80,
+   507,
+   208
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261211000-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.11000",
+  "sha256": "f33091acd2dbee986371d3ca2ad2242643a7c64bfd4686b852c03891532f30fd",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   65,
+   54,
+   548,
+   321
+  ],
+  "acceptance": "Accepted at AAAI 2027. Project page: https://shenwenhao01.github.io/mirror/"
+ },
+ {
+  "id": "neurips2026-arxiv261113675-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.13675",
+  "sha256": "8796f4d0507af45e3394889b3fd0a735ca1a628919480f0645b6e593993a45b5",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   111,
+   70,
+   505,
+   219
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv260419343-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2604.19343",
+  "sha256": "cfc4f18c292a0459e1363168ecdb224d7f456718607b611f3597347af175ec72",
+  "page": 5,
+  "figure": 1,
+  "bbox": [
+   164,
+   347,
+   448,
+   528
+  ],
+  "acceptance": "Accepted for publication at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261210987-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.10987",
+  "sha256": "40856d901db79eb5d43e0dd6e4c12e95f0fb1f0498b1465c6fca0e75d80bbfed",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   57,
+   51,
+   553,
+   384
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with technical appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261111949-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.11949",
+  "sha256": "2e7a8229784fa3c208ef557dd7cf3be4634aa91871fa4ecb524e3dd8461d4aa2",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   194
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229415-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29415",
+  "sha256": "17f1af773f489707ae0944d1ffad2c1d6f84fecf4b2c83c5ef6be8886bc6a008",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   120,
+   93,
+   499,
+   285
+  ],
+  "acceptance": "Accepted to ICLR 2027. Code: https://github.com/jungwon-choi/DuplexKV"
+ },
+ {
+  "id": "aaai2027-arxiv261210920-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.10920",
+  "sha256": "d48a8d7d25ff307b5aeb5c752e8aca832f7f8b7f5e37e525b541c36c0bc5533b",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   72,
+   52,
+   540,
+   226
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261111027-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.11027",
+  "sha256": "93072c4b1babc7c8f015f65383818bcd73d2f978434f019f201449f068a393d1",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   312
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261229399-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29399",
+  "sha256": "202b6294a18ad95a26137084c88fb185b1b74e8a280037e38e91415258304427",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   123,
+   81,
+   489,
+   228
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261210866-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.10866",
+  "sha256": "e4ea5d10b450045cd54361296d7c8f9b6e6c0eef32f270d424074aacee7ae6d1",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   172,
+   558,
+   345
+  ],
+  "acceptance": "19 pages, 10 figures. Accepted to AAAI 2027 (Main Track). Code: https://github.com/FFFFFFUN/ReLI"
+ },
+ {
+  "id": "neurips2026-arxiv261110768-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.10768",
+  "sha256": "914d22e6a7d8b76ad6ff8336837892e8ace8a10b0e4fd88eed73768b24b58d0f",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   230
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229327-fig5",
+  "pdf_source": "https://arxiv.org/pdf/2612.29327",
+  "sha256": "fd8002919ab778378abb93ff1061f7c169bbb0ed0a4344480fa08c1439073fc0",
+  "page": 7,
+  "figure": 5,
+  "bbox": [
+   115,
+   81,
+   493,
+   184
+  ],
+  "acceptance": "Accepted at ICLR 2027. 64 pages, 31 figures, 33 tables"
+ },
+ {
+  "id": "aaai2027-arxiv261210684-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.10684",
+  "sha256": "32c58c82d4c2fb97ec0d60ac6bb6e52a14e60df5f3e46e806b2fece7988554b5",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   80,
+   56,
+   531,
+   281
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261110714-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.10714",
+  "sha256": "6a39e6459b5208f5d378ec261cb672bc6544534fbd369fd910c929d906c0d729",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   109,
+   73,
+   503,
+   287
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "iclr2027-arxiv261229138-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.29138",
+  "sha256": "793c8a06b366b9363468e731f0d7c6b109e179366be7285546aa4b8b71745676",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   70,
+   506,
+   195
+  ],
+  "acceptance": "Accepted at ICLR 2027. Code: https://github.com/yutong-xia/MirageBench"
+ },
+ {
+  "id": "aaai2027-arxiv261209857-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.09857",
+  "sha256": "afb2a53c354a54ad919bc903d844e1e8ddf8e2ef5571b3da45c6da3795daa360",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   61,
+   54,
+   547,
+   385
+  ],
+  "acceptance": "Accepted at AAAI-27 Main Technical Track"
+ },
+ {
+  "id": "neurips2026-arxiv261110657-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.10657",
+  "sha256": "178e1a04f524c08e90ad5db5696fbb59ef38e11e374edf089c58c2d05dc0bb42",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   105,
+   70,
+   507,
+   278
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261229078-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.29078",
+  "sha256": "9147a983a4898a0bb71ad1f963425c59673004e8f5dd1c9af6ef5c42892ca6b6",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   111,
+   84,
+   502,
+   236
+  ],
+  "acceptance": "Accepted at ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261209524-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.09524",
+  "sha256": "f8c5eddc89c3e285fc267dc07fa401d9b12c12dd3f493196cf4b1299349eb342",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   76,
+   51,
+   536,
+   260
+  ],
+  "acceptance": "Accepted to AAAI 2027. 9 pages, 5 figures, 7 tables. Project page: https://uan021112.github.io/ParS3R/"
+ },
+ {
+  "id": "neurips2026-arxiv261109682-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.09682",
+  "sha256": "10e17c2477c5a726a08feb1efd895c496eb0be80b56f12f5345ee136b85fd552",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   204,
+   71,
+   408,
+   223
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261209495-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.09495",
+  "sha256": "766cac67fae395cabfc33c90c308924158f68f186f131b02494ece22c8e1a937",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   80,
+   57,
+   527,
+   263
+  ],
+  "acceptance": "Accepted by AAAI 2027. 13 pages, including 4 pages of supplementary material"
+ },
+ {
+  "id": "iclr2027-arxiv261228869-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28869",
+  "sha256": "4b75ff20b5d61a2b32ce89dbc5d10754bbb5ab795f1365497e68594b5f37abcc",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   105,
+   79,
+   507,
+   214
+  ],
+  "acceptance": "Accepted for ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261209456-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.09456",
+  "sha256": "08975f0ecb875db57feadd488714a7ec8e3737d6e66153dcb2fccb132876cdc3",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   53,
+   51,
+   559,
+   228
+  ],
+  "acceptance": "Accepted at AAAI 2027. 13 pages, 6 figures, 12 tables (including appendix). Code: https://github.com/jameszhou-gl/HiSAR"
+ },
+ {
+  "id": "neurips2026-arxiv261108950-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.08950",
+  "sha256": "f2376e265fafe9cf58a1f1edb145f6e53e69eb9534a186e78338d7211b4b59bd",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   107,
+   70,
+   503,
+   215
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228679-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28679",
+  "sha256": "8d71555d99744558fdc1ac2f0c93e0d3825485827c9e9df4bc9639b3967f0fd8",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   117,
+   80,
+   484,
+   273
+  ],
+  "acceptance": "Accepted by ICLR 2027. This is not the final version"
+ },
+ {
+  "id": "aaai2027-arxiv261208640-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.08640",
+  "sha256": "5ee7ec02cb4e0f13183a0aa2aac4305e679fc749a51de76feed929974c37adc8",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   559,
+   286
+  ],
+  "acceptance": "Accepted to AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261108330-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.08330",
+  "sha256": "246e3fd9f87d5c9dbf7f20411de3a9d9b92614da345a550bece569da86946e90",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   106,
+   70,
+   506,
+   187
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261228623-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28623",
+  "sha256": "d879ea602e4eb96f4d9542389cba1571704b61159dcc354b6fc4541080973bce",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   135,
+   112,
+   479,
+   277
+  ],
+  "acceptance": "Accepted at ICLR 2027. 20 pages. Project page: https://idonithid.github.io/tangent-forgetting/"
+ },
+ {
+  "id": "aaai2027-arxiv261207618-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.07618",
+  "sha256": "23d86d67e18a762419b343069d962d78d85a819af569a07d717c1dcbe2c3d3eb",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   57,
+   56,
+   554,
+   277
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with technical appendices (17 pages, 8 figures, 17 tables). Revised to improve clarity, presentation, and readability. Code: https://github.com/JavisOS/TRUA-AAAI27"
+ },
+ {
+  "id": "neurips2026-arxiv261107275-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.07275",
+  "sha256": "8db2603f0b8507f10a2ab7a5a7d0057d0e82562570ad2068594172ba5bd52574",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   135,
+   66,
+   478,
+   169
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "iclr2027-arxiv261036568-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.36568",
+  "sha256": "7e2ad3d293b704109c4fdb18b9da31d3d95185bc2a494c78c46f9977dddc22f4",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   113,
+   82,
+   498,
+   262
+  ],
+  "acceptance": "Accepted to ICLR 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261207450-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.07450",
+  "sha256": "c27d1f09e7f8608f27d93429b3612f86d250fef3f722f6d0e19ce4efc583d98f",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   270
+  ],
+  "acceptance": "Accepted to AAAI 2027. Includes supplementary material"
+ },
+ {
+  "id": "neurips2026-arxiv261106838-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.06838",
+  "sha256": "a77ee8063dbd910956332403c17dbe5db9f8653fecf3cd7b0235d7262071c553",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   106,
+   70,
+   506,
+   165
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261207278-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.07278",
+  "sha256": "bba7ca4b0815a72030a5fb17bb0a51449a40a75e7102b1397972af5fb84ab35a",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   226
+  ],
+  "acceptance": "Accepted for publication at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)"
+ },
+ {
+  "id": "neurips2026-arxiv261106015-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.06015",
+  "sha256": "dba1ae3397386921026a89660e89394d3242ed10196e94281ab1a4ff5e4a9fbb",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   106,
+   69,
+   507,
+   214
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261207132-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.07132",
+  "sha256": "ab21e48efa71320879450ea078e0d8ab2f6690b7ab708f8e5730830adea753a4",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   54,
+   52,
+   549,
+   250
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261206997-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.06997",
+  "sha256": "a25c0b2f0d65a8bdeb58258e8baf381960813b7b4e5842b955f9a32b110ba5b0",
+  "page": 1,
+  "figure": 1,
+  "bbox": [
+   316,
+   238,
+   561,
+   510
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261206681-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.06681",
+  "sha256": "24ade4aef4d8d7d6f129fa9cb6b515a3915fbc9b6ef8f9a13f65c16d3b23e4dc",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   107,
+   53,
+   494,
+   240
+  ],
+  "acceptance": "Accepted to AAAI 2027 (Main Technical Track). 15 pages, 7 figures, 16 tables"
+ },
+ {
+  "id": "neurips2026-arxiv261101627-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.01627",
+  "sha256": "5f410be02327b6fb67a39c3c9fccbb5f33474a0e1bcdf902a3bb9b85eb1129bd",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   288
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261206518-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.06518",
+  "sha256": "e253c4b0df1505a2fe8f6e23b87ba66b2d3cb6d6d89577a011d9bc5ce817264d",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   53,
+   53,
+   560,
+   287
+  ],
+  "acceptance": "10 pages, 8 figures, 4 tables. Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261101383-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.01383",
+  "sha256": "8664ced33d1dbcb48eba28d92d83994990032f99125416fc33cd804445564d0e",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   69,
+   505,
+   332
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261205681-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.05681",
+  "sha256": "614e35993b63ff6a79454722502a8a885ae10b56844ad2e0650d6d3a16554356",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   72,
+   53,
+   540,
+   317
+  ],
+  "acceptance": "Accepted at AAAI 2027. 9 pages, 4 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261100293-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.00293",
+  "sha256": "a80a58af3d8b87efeb1acefbd74960f0caaddf299ebeeb688a95194adffcbde7",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   502,
+   208
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261205508-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.05508",
+  "sha256": "cb409cde061006be3b9a9ff2f8703ccdc35c38549ec9d82f5a232d69a5a88056",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   50,
+   555,
+   270
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261041833-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.41833",
+  "sha256": "e20acdf7c724786c932601153ce94622a65e6ddf85570c0b272aca7a035cc6b2",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   306
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261205317-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.05317",
+  "sha256": "4129edb3d51a9bf482a77c6f6dcda37b98e7ea26f657a610679f050ec29730f4",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   54,
+   54,
+   558,
+   297
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with technical appendix. 29 pages"
+ },
+ {
+  "id": "neurips2026-arxiv261041665-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.41665",
+  "sha256": "245be44db412d35a8ed99d220affd2fface5cda7630f63b4d2e3c6a4b91f2450",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   110,
+   72,
+   505,
+   270
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261205151-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.05151",
+  "sha256": "405b6e5d4f31d6d20a002bec6a961413fb8a5c45e409a86e2334fc80019a40c9",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   59,
+   559,
+   272
+  ],
+  "acceptance": "9 pages, 4 figures. Accepted at AAAI-27 (Main Technical Track)"
+ },
+ {
+  "id": "neurips2026-arxiv261039160-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.39160",
+  "sha256": "b7f672a55c9163c63e167ce97c7db72591ab5f98a9ee37c5862e10148239c4a0",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   72,
+   506,
+   290
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261204994-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.04994",
+  "sha256": "658065e0a590874feb1e3324a329ec406158e17d67cccca1c86957f9c9b74811",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   65,
+   52,
+   546,
+   271
+  ],
+  "acceptance": "Accepted to AAAI 2027. v2: camera-ready version with supplementary material"
+ },
+ {
+  "id": "neurips2026-arxiv261036462-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.36462",
+  "sha256": "62869f054a568783c8fbd2de20a79378e8a95cd5e07289bb35d5600fc1c2342f",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   506,
+   243
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261102780-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.02780",
+  "sha256": "18f2d0321c96c99fb1ceeca302a794907cd15280d04be2adfe41b1d5b8fcbc12",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   561,
+   244
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261032373-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2610.32373",
+  "sha256": "3baee13ff18f4872b6f03c14d1b577dc20bd26f67e3c95e33bd4e0a8805696c1",
+  "page": 5,
+  "figure": 4,
+  "bbox": [
+   105,
+   69,
+   507,
+   286
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261026995-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.26995",
+  "sha256": "d8a14446892a3a89b97257c88b8cfb35c5596dbdb45962593b5d5ca383ce3a8d",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   94,
+   60,
+   520,
+   332
+  ],
+  "acceptance": "15 pages, 5 figures. Accepted at AAAI 2027. Revised version including technical appendices"
+ },
+ {
+  "id": "neurips2026-arxiv261028631-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.28631",
+  "sha256": "3152d092001295f4497fcba9412cb3b5af10297d818640df47636b9dc58c18fc",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   506,
+   270
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261007835-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.07835",
+  "sha256": "bd2da8765a399e3b87e9b83867aba9a4103e62c8ed5e7ab14b0c46d9fb53c83b",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   62,
+   59,
+   551,
+   287
+  ],
+  "acceptance": "Accepted by AAAI 2027. Code is available at https://github.com/cmdy03/DHCG"
+ },
+ {
+  "id": "neurips2026-arxiv261027960-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.27960",
+  "sha256": "f01da6dd3d755c8539dce6ad85043ff4969f5af9cbfe15b1b9c988470ab4841f",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   105,
+   73,
+   505,
+   272
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260937053-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2609.37053",
+  "sha256": "ae8a3db0c945c3424ad3626bee75f824428994a8b36c3ade98d2db8dbb0d186f",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   106,
+   53,
+   506,
+   312
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with full appendices (28 pages, 15 figures, 17 tables). Project page: https://mattoolbench.github.io/"
+ },
+ {
+  "id": "aaai2027-arxiv260824237-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2608.24237",
+  "sha256": "8052bd3850d03baf39898b35ac5a22d3c40e44c7a47188c6747b8945f77c1128",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   56,
+   56,
+   553,
+   249
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261025276-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.25276",
+  "sha256": "1b597b26723ea23e258a452e98f821995ea092c4858db6176134f4428b9bfeaa",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   106,
+   70,
+   507,
+   201
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260716745-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2607.16745",
+  "sha256": "7d75af3ca09d063cb9c89a05429bb86f9dff436006f2647a7ab0d0e07317d6e1",
+  "page": 5,
+  "figure": 1,
+  "bbox": [
+   101,
+   50,
+   511,
+   212
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261024680-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.24680",
+  "sha256": "5313e8eda771d8d9d2929cab3b7dc3a95828b84c55cc5b770696b879ba438cb0",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   105,
+   72,
+   497,
+   340
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260626455-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2606.26455",
+  "sha256": "7f87fdb0162fcf7bc59b5be333873a2c0a319f5fb0326cb9b227212c27d3807d",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   51,
+   53,
+   566,
+   231
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261024590-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.24590",
+  "sha256": "ae978410c52d39491730f05cf3bd8f760403fbb6e2dda670e30ca41c09eca8c7",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   291,
+   506,
+   518
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260618906-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2606.18906",
+  "sha256": "591ff4b206ca080ddcffb7d2ae5253241f043da62e6c4ac7fc57523ec3c761ec",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   77,
+   51,
+   533,
+   287
+  ],
+  "acceptance": "Accepted to AAAI 2027. Project page: https://chaew0nii.github.io/chaewo0nii.github.io/bindedit/"
+ },
+ {
+  "id": "neurips2026-arxiv261023598-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.23598",
+  "sha256": "f7e8fe681d2fbafe741e4c4e7a408d3e830b2e182fac4e885ac0dc9358d3aeb8",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   507,
+   300
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260426261-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2604.26261",
+  "sha256": "47edcd01f5f59a357aa6f547cc9cb4b7b1c9b6f2e48c196d0025a77500a92fc2",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   54,
+   55,
+   559,
+   359
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261023287-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.23287",
+  "sha256": "8eb0a03cfd97a829350395682982bc22420e0231f4a6112c76b5dc7205ec49ce",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   72,
+   506,
+   245
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260409386-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2604.09386",
+  "sha256": "3e0598300c41fec65e9afce81981a034786b8b98eef9037a932b5d73af3ef393",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   55,
+   54,
+   555,
+   299
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261023263-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2610.23263",
+  "sha256": "303ddf50336628f0a89600e0114e87bd47561631c8fd7aab9543dba7c7043e3c",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   106,
+   70,
+   506,
+   144
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv260314686-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2603.14686",
+  "sha256": "c9001a6371eed6748a5681900368099fe7bf1f72bd7da1ac9df34702c36dd77b",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   65,
+   53,
+   554,
+   337
+  ],
+  "acceptance": "Accepted to AAAI 2027. Project page: https://mvhoi.hirotong.fun"
+ },
+ {
+  "id": "neurips2026-arxiv261022992-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.22992",
+  "sha256": "8490af316514c78d3ddc9e4690ec15d5fb9f0692223c2c9053032b15c4c6bcc6",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   135,
+   81,
+   478,
+   286
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv251203284-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2512.03284",
+  "sha256": "48d7fb8aaf798728fa5a1423802184033a785f37b2baebe2b9f8296722804d4a",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   100,
+   51,
+   515,
+   272
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261019781-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.19781",
+  "sha256": "916adad5c09403f559280cc885ca7b51bd82eae2f45e5e6072eb96b49187b46d",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   124,
+   82,
+   496,
+   235
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261228626-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28626",
+  "sha256": "81049aa864c1c09b15e45f5965f7bf8b5a4d3649b39f804ddedcd72ee5d315aa",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   58,
+   51,
+   561,
+   212
+  ],
+  "acceptance": "Accepted at AAAI 2027. 17 pages, 4 figures, 8 tables, including supplementary material"
+ },
+ {
+  "id": "neurips2026-arxiv261017009-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.17009",
+  "sha256": "0a91560b17ef4e47b2b261fbdba7bbdc1239b4013261f3d230154d4a5fc84c1f",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   106,
+   68,
+   504,
+   299
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261228436-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.28436",
+  "sha256": "332f43f2a7c1ed711bbf74d1f79cc71d09fd7d67f7c939b433482d9a8b8c3596",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   77,
+   51,
+   535,
+   228
+  ],
+  "acceptance": "Accepted at AAAI 2027 (Main Technical Track). Full version including technical appendices (23 pages). Code: https://github.com/IWIN-xCPS/RTLStrategist"
+ },
+ {
+  "id": "neurips2026-arxiv261016977-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.16977",
+  "sha256": "da7038ae9b649bd7730d205eabb9822432d52c3cd1d2dc8b55bb714d628d99fe",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   70,
+   506,
+   227
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261226477-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.26477",
+  "sha256": "ed135c24dd2921464d292fa0e92f549ce7ef582b5c2e79ea3936b84ec0bae1d7",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   54,
+   51,
+   561,
+   205
+  ],
+  "acceptance": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). Author-accepted manuscript with technical supplement. 14 pages"
+ },
+ {
+  "id": "neurips2026-arxiv261015665-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2610.15665",
+  "sha256": "e30eb25ccd548849a94908961c358ecb1f1efee35ac3ba9bad97c91661e4a6d6",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   112,
+   74,
+   501,
+   276
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261226137-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.26137",
+  "sha256": "d9ff2cfc5128dc1a696232335d87a0ac20d27c5cdf826d8b184d6360cc67baab",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   81,
+   52,
+   530,
+   169
+  ],
+  "acceptance": "Accepted at AAAI 2027. Extended version with appendices. 16 pages, 10 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261014944-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.14944",
+  "sha256": "acdec5ea87e3dd4bcff21743956d71fa136f3156fcfa224e5793a4357fc98b73",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   114,
+   71,
+   498,
+   265
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261226062-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.26062",
+  "sha256": "631d3a5b38f658ca457d3d236e1fd1e5034e279ea0003dd6c1fc178a14c3e567",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   57,
+   55,
+   561,
+   191
+  ],
+  "acceptance": "Accepted to AAAI 2027. Project page: [https://perceptualai-lab.github.io/CORE-VAD/](https://perceptualai-lab.github.io/CORE-VAD/)"
+ },
+ {
+  "id": "aaai2027-arxiv261226061-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.26061",
+  "sha256": "abb51ebf2a917d1b34a025fdfc8d6acd54855704227ccf1b714fbb823db698b4",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   51,
+   51,
+   561,
+   316
+  ],
+  "acceptance": "Accepted to AAAI 2027. Code is available at https://github.com/wwwjjn/C2"
+ },
+ {
+  "id": "neurips2026-arxiv261013330-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.13330",
+  "sha256": "338bbe34c7ed7c9857b0ffa5e25604031fa044da2a1370a0d1b6ba27b79497c5",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   113,
+   72,
+   498,
+   240
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261225898-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.25898",
+  "sha256": "8ff9d6b71991fcf5681f2fa2af59372943b7be013c11d63e566b79d8895c1a73",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   52,
+   51,
+   559,
+   265
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261012914-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2610.12914",
+  "sha256": "0f5b69d14defd5e95701235b8c087351c5d8e3d778ad9612b104372a1be76b75",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   507,
+   266
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261225817-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.25817",
+  "sha256": "bfd708e0ad8a63f534184dcd248b7efc6266d5a91a265309f873cf0b3bd950db",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   51,
+   51,
+   560,
+   225
+  ],
+  "acceptance": "15 pages, 12 figures. To appear in the Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261226227-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.26227",
+  "sha256": "28db062c51a9cd584535cda782ce0e124d38d56ade978b3803d14563e115e1b4",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   124,
+   77,
+   487,
+   273
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261224578-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.24578",
+  "sha256": "d9fbde6fac07a95855de6689cfec9ece6fb9e4f2cac5786c706a234228f2a25e",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   561,
+   237
+  ],
+  "acceptance": "Accepted at AAAI 2027 (Main Technical Track)"
+ },
+ {
+  "id": "neurips2026-arxiv261221286-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.21286",
+  "sha256": "2f1e3b742c12b53395e93ca1aaddf6975e88c6605f5c8a3a232fd8521fd97c49",
+  "page": 5,
+  "figure": 3,
+  "bbox": [
+   119,
+   73,
+   507,
+   271
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261224001-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.24001",
+  "sha256": "78cb8e1c15c3b59a2d4ac9b94e52ca7ba0db39cc78396ba9a8851c2431bf9850",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   51,
+   50,
+   561,
+   321
+  ],
+  "acceptance": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261223088-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.23088",
+  "sha256": "2d4c3df293eae2108a9311fb23d6a1bcd56ed5cda866828cf4b8a455d1d5a45f",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   107,
+   70,
+   507,
+   207
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261223991-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.23991",
+  "sha256": "9ffc61af7dd2552f6c0d763211d7c389d55f3647b6db9f3cb658366a3ff503a4",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   51,
+   51,
+   553,
+   263
+  ],
+  "acceptance": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261221014-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21014",
+  "sha256": "84120f6a03be9151d87849434ea7e2c91749567e3a1f5b785248f49230f107d2",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   71,
+   506,
+   220
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261223942-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.23942",
+  "sha256": "7d3d9144aec880fc104e11de8769ae2dbde922b7893c1004a24bb044b9f6884f",
+  "page": 1,
+  "figure": 1,
+  "bbox": [
+   319,
+   216,
+   557,
+   316
+  ],
+  "acceptance": "Accepted at AAAI 2027 (Main Technical Track). 19 pages including the technical appendix. Code: https://github.com/jellyfish-caption/AnalogTriage"
+ },
+ {
+  "id": "neurips2026-arxiv261218217-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18217",
+  "sha256": "b67162ff4fcd886d2af2dad1fd83818ca43c9bf2d2bed4cb7b4375f5867d232f",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   504,
+   268
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261223566-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.23566",
+  "sha256": "d170911cac6ecdabf20b0953e24b19bd05807c689de496e08cd0e624e86a1efd",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   51,
+   52,
+   560,
+   212
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261214282-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.14282",
+  "sha256": "65b9c9f2ab4866e095fe818ef4a56e7feea141cbdbf24e6e79191ec87f7d318c",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   506,
+   203
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222932-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.22932",
+  "sha256": "0a4aa68b386d9d942a8a8b34411b14ec704ac21468ee3847d31600b51ac2ba8b",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   310
+  ],
+  "acceptance": "Accepted at AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261212499-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12499",
+  "sha256": "517b6f702d91d36b38152c1fe32be27d762a55467a484d2741ef08d6d6eadd32",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   69,
+   507,
+   224
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222726-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.22726",
+  "sha256": "c9c50644d02084496b5fe61e5088540d55196540850f30304b8dfc6a721b39b1",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   52,
+   51,
+   560,
+   240
+  ],
+  "acceptance": "Accepted at AAAI 2027. Project page: https://ku-miil.github.io/ANCHORS/"
+ },
+ {
+  "id": "neurips2026-arxiv261212446-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2612.12446",
+  "sha256": "c7b565c1f373ca66ca2670d6cd7b764855696035cdc8c0be3a6feda5a9963951",
+  "page": 6,
+  "figure": 4,
+  "bbox": [
+   107,
+   71,
+   507,
+   225
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222443-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.22443",
+  "sha256": "cda9976b4c37502029b9709953a1d8237f773848e3f252dc105ba8847b83d57f",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   56,
+   560,
+   257
+  ],
+  "acceptance": "Accepted at AAAI 2027. 14 pages including supplementary material, 6 figures, 6 tables. Project page: https://yanglei18.github.io/COG4D-project/ Code (coming soon): https://github.com/yanglei18/COG4D"
+ },
+ {
+  "id": "neurips2026-arxiv261212304-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.12304",
+  "sha256": "f66ad806ead75db3e51a309f111488ae9a69af56c2bc2372753d5b403df3fdc9",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   105,
+   70,
+   505,
+   239
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222157-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.22157",
+  "sha256": "e06fc17c0bb00c441082a3def46a13f252da9ef13b782d81708ba9a0e2205b75",
+  "page": 1,
+  "figure": 1,
+  "bbox": [
+   318,
+   216,
+   559,
+   353
+  ],
+  "acceptance": "Accepted at AAAI 2027 (Main Technical Track)"
+ },
+ {
+  "id": "neurips2026-arxiv261211683-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.11683",
+  "sha256": "26a3ded2d3ddff6c70309f53fad20d4a36c86a4130e8605a6ce77c19445db4ea",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   107,
+   71,
+   504,
+   286
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261222133-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.22133",
+  "sha256": "d6ce55821708d4533a39905ea25b2aaa72b0d540910ff1bddc6a424359019210",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   321,
+   54,
+   535,
+   187
+  ],
+  "acceptance": "Accepted at AAAI-27. Extended version with technical appendices. 19 pages, 7 figures, 15 tables. Code: https://github.com/marek-lechowicz/fakeflickr-benchmark Dataset: https://huggingface.co/datasets/marek-lechowicz/FakeFlickr"
+ },
+ {
+  "id": "aaai2027-arxiv261221861-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21861",
+  "sha256": "b8c0b6a85d398c0028d56bde69d423d1273d3b4f66efb406b74b8ab8ab159f5a",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   60,
+   538,
+   334
+  ],
+  "acceptance": "14 pages. Extended version of the paper accepted at AAAI-27, including Technical Supplements A-E"
+ },
+ {
+  "id": "neurips2026-arxiv261208819-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.08819",
+  "sha256": "43338a563d89a9f14066f10b6ce470c9045afb73e57942c2ee8cc748921212eb",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   507,
+   263
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261221786-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.21786",
+  "sha256": "8b73c75f4180cc28cb6bb5c7e0dcf039e0fb49a6e600c283e4610b28136ec812",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   328,
+   53,
+   548,
+   205
+  ],
+  "acceptance": "Accepted to AAAI 2027 (Main Technical Track). 22 pages (7 pages main text, 2 pages references, 13 pages technical appendix). Code: https://github.com/li-aolong/agent-privacy-disclosure"
+ },
+ {
+  "id": "neurips2026-arxiv261207853-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.07853",
+  "sha256": "39035d01da21aae7aa7039a3c5c54e8c2044f3f7b454aadf3addfad9923fed1c",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   107,
+   70,
+   505,
+   224
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261221760-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21760",
+  "sha256": "20ded80dbbc275e2b8b716c341b70c15a5109a5a28335cc7acebe55a28008faf",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   51,
+   560,
+   307
+  ],
+  "acceptance": "Accepted at AAAI 2027. This version includes supplementary material"
+ },
+ {
+  "id": "neurips2026-arxiv261217483-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.17483",
+  "sha256": "60644ae26330c018451bce7e0565374f34bde356063ee4419841e5dd92341a97",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   504,
+   284
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261221705-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21705",
+  "sha256": "19da1af3dda5ae145b5ba8bbabe320214cd37bad8bb1da6c3a2011ce3e9b824b",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   52,
+   55,
+   560,
+   199
+  ],
+  "acceptance": "Accepted to AAAI 2027. 9 pages, 4 figures. Code is available at https://github.com/LTaiQin/FER-Seg"
+ },
+ {
+  "id": "aaai2027-arxiv261221580-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.21580",
+  "sha256": "69e05bed03af2b04b0268c3677d8c19446a8b1165f082a6932270243bab43495",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   51,
+   54,
+   561,
+   246
+  ],
+  "acceptance": "Accepted at AAAI 2027. Includes appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261204353-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.04353",
+  "sha256": "6b500ead620d398c4bb578b5538f1f21b5b56b65efdef48fcc724ecffffcca54",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   127,
+   73,
+   483,
+   164
+  ],
+  "acceptance": "Accept (oral)"
+ },
+ {
+  "id": "neurips2026-arxiv261203961-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.03961",
+  "sha256": "2717a93d831311b153c0434490ebcbf0b94416373d7bd83723e5416147697c66",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   159,
+   286,
+   455,
+   460
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261221454-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21454",
+  "sha256": "5a1a85244e772f900d50fee404c46614e681f7098b1d4dd4a79c720bc9c8af79",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   53,
+   54,
+   559,
+   261
+  ],
+  "acceptance": "Accepted at AAAI-27. 9 pages, 3 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261203299-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.03299",
+  "sha256": "71033b7a4a3341b08bc200df69f9fa55922d07299af7b53cbb584fdcdf187136",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   69,
+   507,
+   193
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261221383-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.21383",
+  "sha256": "8c07c9e8699fc89a07c99288b76484f20cecae99077a7c3c236ddac9e72d6991",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   84,
+   51,
+   528,
+   223
+  ],
+  "acceptance": "Extended version, with appendix, of the paper accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261202684-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.02684",
+  "sha256": "98dd8d58f994ad9b07a99ffced101bf2d246b52608ea869995d40b99c0810857",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   70,
+   506,
+   256
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261223082-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.23082",
+  "sha256": "40e3f9a3a1660640829d19b27b1eb16dda060e630e4a6904a4c0ac63e46064d2",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   51,
+   55,
+   558,
+   209
+  ],
+  "acceptance": "Accepted to AAAI 2027. 23 pages, 7 figures, 22 tables. Code: https://github.com/WaveAsh/SpillScan"
+ },
+ {
+  "id": "neurips2026-arxiv261201552-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.01552",
+  "sha256": "5ce1d3e66067ca46246235fc48f247f4e5c335678bec06ba21e5d0088f9cbf01",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   109,
+   70,
+   503,
+   277
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261220848-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2612.20848",
+  "sha256": "5a2b96a2641cb0b9c1d9945f038db895678f6ad3296dbd132410fb0daaef2621",
+  "page": 4,
+  "figure": 4,
+  "bbox": [
+   54,
+   52,
+   558,
+   307
+  ],
+  "acceptance": "Accepted to AAAI 2027. 23 pages, 16 figures, 12 tables. Project page: https://xxkkxxx.github.io/DIFF-AE-Project-Page/"
+ },
+ {
+  "id": "neurips2026-arxiv261201271-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.01271",
+  "sha256": "b40a9dda230b5f3d7ef389cffb793e93a02aa08c84368f4196d8473274afe015",
+  "page": 5,
+  "figure": 2,
+  "bbox": [
+   110,
+   82,
+   504,
+   299
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "neurips2026-arxiv261201132-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.01132",
+  "sha256": "95a8c8d0e22269b98d4db5f686a1902f38fa1936cdd7a99ea2858f86a4b32cb7",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   115,
+   73,
+   494,
+   240
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261220542-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.20542",
+  "sha256": "51c5e12973e0402432a77f932c5880fc90631e3f5ffb7f4fbf675a821391cfbb",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   101,
+   51,
+   511,
+   306
+  ],
+  "acceptance": "Accepted at AAAI 2027. 9 pages, 4 figures, 4 tables"
+ },
+ {
+  "id": "neurips2026-arxiv261201112-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.01112",
+  "sha256": "c14a95f360e470c52857cb607050c2b6a2bebc770b1bb3d2bdd8b778a276b9eb",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   107,
+   68,
+   506,
+   247
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261220431-fig4",
+  "pdf_source": "https://arxiv.org/pdf/2612.20431",
+  "sha256": "1d7084a1b5bfce904c3ee7b2daff8d7bba91dd61fc4e9fe0c35d4db1a1615420",
+  "page": 4,
+  "figure": 4,
+  "bbox": [
+   65,
+   52,
+   548,
+   229
+  ],
+  "acceptance": "Accepted to AAAI'27. 12 pages, 11 tables, 11 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261141910-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.41910",
+  "sha256": "fe8b8d461826787c8896f5ed8c668016453614c5f24532f1d3767de096a83109",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   114,
+   62,
+   497,
+   274
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261223069-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.23069",
+  "sha256": "b68e66be4e6919fe96205be8b5cebac57b5186a28950ac76aa5cbc5578cc8e1b",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   55,
+   52,
+   558,
+   185
+  ],
+  "acceptance": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027), Main Track"
+ },
+ {
+  "id": "neurips2026-arxiv261140462-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.40462",
+  "sha256": "937fcca3976bc94cc00a67ec936e0328c9241f33362b47a48868fb9a423f639d",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   117,
+   71,
+   495,
+   260
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261219935-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.19935",
+  "sha256": "22fe156d8253b64118ab0f8220139a3501d35a8ba68b46c96301772412e65354",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   291
+  ],
+  "acceptance": "Accepted at AAAI 2027. 9 pages, 5 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261140406-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.40406",
+  "sha256": "a15a8727a1235ef0be6cdcfa529667e213644f3f7c5eeed8a05a3f9d4b2f28a5",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   109,
+   71,
+   507,
+   226
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261219760-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.19760",
+  "sha256": "b4a254d1c2aaf0778eb01084a6201c869b7922ed5279cf4bcb637ecab9cae6af",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   51,
+   51,
+   561,
+   227
+  ],
+  "acceptance": "Accepted to AAAI'27. 12pages, 8 tables, 6 figures"
+ },
+ {
+  "id": "neurips2026-arxiv261140316-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.40316",
+  "sha256": "e691b91c5bf63bf0548304e6fbbc953e0487cb3599d032d734bf80cd77132f94",
+  "page": 6,
+  "figure": 1,
+  "bbox": [
+   73,
+   461,
+   539,
+   589
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261219737-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.19737",
+  "sha256": "39b45f025f6a59cf74d13c3cd9033fa1e44ba31c60c202d35d6788863349ee3a",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   78,
+   53,
+   534,
+   272
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261219628-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.19628",
+  "sha256": "2c8b9b310eb82bd654a01deb2e0064bfb40180430fa1e22893edf9d222c6b83a",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   61,
+   57,
+   550,
+   187
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261140152-fig5",
+  "pdf_source": "https://arxiv.org/pdf/2611.40152",
+  "sha256": "bd45d6b4f9e2fa4eea7133c43f816b59c3303dff2ee38b49c93e847e54ee3e73",
+  "page": 8,
+  "figure": 5,
+  "bbox": [
+   112,
+   75,
+   497,
+   203
+  ],
+  "acceptance": "Accept (spotlight)"
+ },
+ {
+  "id": "aaai2027-arxiv261219560-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.19560",
+  "sha256": "76b6382cc19e062a07ed358b161b1d39a8bf7f5127f14152234891bf4503d74a",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   53,
+   53,
+   559,
+   260
+  ],
+  "acceptance": "9 pages, 4 figures. Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+ },
+ {
+  "id": "neurips2026-arxiv261140111-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.40111",
+  "sha256": "15f6db556dfb184ff04ac548759f5b8b0e2158aea9c56a6ba80366077eb69cd7",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   105,
+   68,
+   507,
+   210
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261219553-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.19553",
+  "sha256": "2501edb26fdf1c2c7beb9bb0763382b6364d5fb40bd37e1da2b602f76d903c61",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   51,
+   51,
+   561,
+   314
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261137497-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.37497",
+  "sha256": "ea173701473423b70a52acc427bf2878a51a487047c7b00a6884962da0cb2bf9",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   106,
+   70,
+   505,
+   188
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261218850-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18850",
+  "sha256": "1ad8c6aed851f15b63141aa4ed3029a7756504010a2ed5079e4c52d4bd3da8ff",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   53,
+   52,
+   557,
+   301
+  ],
+  "acceptance": "Accepted at AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261132658-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.32658",
+  "sha256": "57ed681f5f504826c0d379314ba78394d69f87f1dd54c12f9fe5b01f1ce74065",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   106,
+   70,
+   506,
+   235
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261218369-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.18369",
+  "sha256": "408a431ae37f09dc9fe5f58d842459f10bdc0ac38dd32ca24ef843439d3d2548",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   77,
+   55,
+   535,
+   277
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with full appendix (52 pages)"
+ },
+ {
+  "id": "neurips2026-arxiv261130787-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.30787",
+  "sha256": "9d0bb7776e1d6d419c5252008bb96abc97ff680464fc7573e7b5f84fd1da2aa4",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   107,
+   72,
+   503,
+   193
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261218343-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.18343",
+  "sha256": "e47a4d87474c70d642ebdd13805daf79c22f82c7e565bb21c75b09ea0efbd3e4",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   63,
+   50,
+   549,
+   387
+  ],
+  "acceptance": "Accepted to AAAI 2027. Project page: https://mlpchenxl.github.io/risc-3d/"
+ },
+ {
+  "id": "neurips2026-arxiv261130310-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2611.30310",
+  "sha256": "8b93a2f2db573696081359313fe7fb5ae38de4a5eb2ba4ef53e4765a4dcf92fc",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   79,
+   64,
+   519,
+   214
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261218151-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.18151",
+  "sha256": "9384976b887ae08f328e551c0f0d033007011ee04c7479aa9b7c8561654b763a",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   59,
+   51,
+   553,
+   277
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261130004-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.30004",
+  "sha256": "eb2887bbec264bdee538b675eb7da70c75dc577b8af52faf5b0cce4de8407c7f",
+  "page": 4,
+  "figure": 1,
+  "bbox": [
+   111,
+   71,
+   502,
+   256
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "neurips2026-arxiv261129218-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2611.29218",
+  "sha256": "318c7c52f941b46c5d07eb66dda36204389162b83b844a16ee531acfad5be0eb",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   107,
+   71,
+   505,
+   358
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261217924-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.17924",
+  "sha256": "d44b9563633c85ab1b27d0c3eb6c3710def6e834fad3a53a2423bf7d6c1350db",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   52,
+   560,
+   338
+  ],
+  "acceptance": "20 pages, 7 figures. Accepted by AAAI-27"
+ },
+ {
+  "id": "neurips2026-arxiv261129165-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.29165",
+  "sha256": "75baeaae5922c2c92b790f2f9546dfe47003245d6e8d50854cd356ab0b4440e2",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   507,
+   232
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261217696-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.17696",
+  "sha256": "5ef1f38191019cbe1f1f5794d93c5a9f3106b74c326e91c86a65b1658784783d",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   101,
+   51,
+   511,
+   170
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261128265-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.28265",
+  "sha256": "58684e7c024c20072c0fe117f08cf1277fdfa020ae279d6c104f3227112b3973",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   106,
+   70,
+   506,
+   239
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261216573-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.16573",
+  "sha256": "c19f17a167ee338c773ce3a50ce923d08ad255be0099719e399fdb2d8c84aa40",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   52,
+   51,
+   561,
+   328
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with appendix"
+ },
+ {
+  "id": "neurips2026-arxiv261123754-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2611.23754",
+  "sha256": "19e38ff77ff9afc5466874fbd6a2e7d58778019d449faa71c0df4835b3d0694d",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   105,
+   69,
+   506,
+   216
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261216073-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.16073",
+  "sha256": "4017eb0711b275859e8e112fb21031264951bdd4a0731de51cf1b5c36cb5a669",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   114,
+   57,
+   498,
+   252
+  ],
+  "acceptance": "Accepted to AAAI 2027"
+ },
+ {
+  "id": "neurips2026-arxiv261122874-fig7",
+  "pdf_source": "https://arxiv.org/pdf/2611.22874",
+  "sha256": "93ecc0e9a3570d30086733c24d794b8b6f555f57808c0bc3e567220feeac50ac",
+  "page": 6,
+  "figure": 7,
+  "bbox": [
+   105,
+   69,
+   507,
+   298
+  ],
+  "acceptance": "Accept (poster)"
+ },
+ {
+  "id": "aaai2027-arxiv261214849-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.14849",
+  "sha256": "40c93b5601fae63cac2a1ff47e932fe956aa00f351bd7ced3dbba40a66e5e03e",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   59,
+   50,
+   559,
+   247
+  ],
+  "acceptance": "Accepted by AAAI 2027. Code: https://github.com/ryliu68/DACE"
+ },
+ {
+  "id": "aaai2027-arxiv261214816-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.14816",
+  "sha256": "3e8ca43fba364c49514815fc16d068c45e4313ca031f2c982d4f1b7a12fee6d4",
+  "page": 3,
+  "figure": 3,
+  "bbox": [
+   319,
+   52,
+   559,
+   415
+  ],
+  "acceptance": "Accepted to AAAI 2027. Extended version with appendix"
+ },
+ {
+  "id": "aaai2027-arxiv261214655-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.14655",
+  "sha256": "c92a8739312f7bf2a26ac5a3c3496b08c87e9974dd7d266a35a5e1991267837d",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   47,
+   61,
+   565,
+   295
+  ],
+  "acceptance": "Accepted to AAAI 2027 (Main Track). 19 pages, including appendices. Project page: https://seechem.github.io/"
+ },
+ {
+  "id": "aaai2027-arxiv261214611-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.14611",
+  "sha256": "d3bf01b76ed5ccb7daad2fd675f10deeeaba27a95957ff2e89bed99e373ee517",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   53,
+   53,
+   559,
+   291
+  ],
+  "acceptance": "Accepted at AAAI 2027. Code is available at https://github.com/xiZAIzai/GeoHyper"
+ },
+ {
+  "id": "aaai2027-arxiv261214244-fig3",
+  "pdf_source": "https://arxiv.org/pdf/2612.14244",
+  "sha256": "0737f55deb0ac58f0ab26091c31428a92a32937510d90901b91a15fc8b42a312",
+  "page": 4,
+  "figure": 3,
+  "bbox": [
+   52,
+   52,
+   561,
+   318
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261214188-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.14188",
+  "sha256": "3dcf5093d75671e6d0f1fd34c63761e6e476e33e0dc48d2b962e55f05afbecaa",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   101,
+   55,
+   513,
+   251
+  ],
+  "acceptance": "Accepted at AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261213699-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.13699",
+  "sha256": "c9a6e36982f7482bfd79cb09a8a51f484a2759fc682716f24df1e6eabd416048",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   53,
+   51,
+   561,
+   220
+  ],
+  "acceptance": "Accepted to AAAI 2027. Project page: https://lxysl.github.io/TWMI-Bench/"
+ },
+ {
+  "id": "aaai2027-arxiv261213264-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.13264",
+  "sha256": "2c7fc43836af4ae25d0d4b5b52253242597e14d7af36a8a7ac972a81c29bf926",
+  "page": 4,
+  "figure": 2,
+  "bbox": [
+   53,
+   53,
+   559,
+   258
+  ],
+  "acceptance": "16 pages, 4 figures. Accepted to AAAI 2027. Includes supplementary material"
+ },
+ {
+  "id": "aaai2027-arxiv261213115-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.13115",
+  "sha256": "74f189716637bd502a5ab2376a963ec42809c194b49171eb4a1d7a5a9f3cf1a3",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   76,
+   55,
+   539,
+   286
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261212699-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12699",
+  "sha256": "d03dbb6b406064d12eff617aef2bb53f4b60fefb6c2fa821635b5716a45516a7",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   61,
+   51,
+   551,
+   236
+  ],
+  "acceptance": "Accepted by AAAI 27"
+ },
+ {
+  "id": "aaai2027-arxiv261212683-fig2",
+  "pdf_source": "https://arxiv.org/pdf/2612.12683",
+  "sha256": "ea54d452564e1a5db3094d151ff2f0ae6af8bfe6dc31cb555d741f9226ffd923",
+  "page": 3,
+  "figure": 2,
+  "bbox": [
+   64,
+   51,
+   548,
+   185
+  ],
+  "acceptance": "Accepted by AAAI 2027"
+ },
+ {
+  "id": "aaai2027-arxiv261212668-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.12668",
+  "sha256": "3a67b5e8a800e56891bdd6f8b8079589654ac8fac3a3f9dffd974e84e1d47be2",
+  "page": 2,
+  "figure": 1,
+  "bbox": [
+   51,
+   51,
+   561,
+   250
+  ],
+  "acceptance": "Accepted at AAAI-27. Extended version with technical appendices. 16 pages, 3 figures, 11 tables. Updated the RoboMME tables and the four-seed evaluation description"
+ },
+ {
+  "id": "aaai2027-arxiv261212475-fig6",
+  "pdf_source": "https://arxiv.org/pdf/2612.12475",
+  "sha256": "157bacd8af95a6fe7690b3be42ac82f4115b5da91afece84652b97f260955865",
+  "page": 5,
+  "figure": 6,
+  "bbox": [
+   76,
+   50,
+   536,
+   211
+  ],
+  "acceptance": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)"
+ },
+ {
+  "id": "aaai2027-arxiv261211681-fig1",
+  "pdf_source": "https://arxiv.org/pdf/2612.11681",
+  "sha256": "e614aed46e151992c01032b6ae9052d44c3790d8cfe0db89aecaf17539d23000",
+  "page": 3,
+  "figure": 1,
+  "bbox": [
+   78,
+   52,
+   537,
+   171
+  ],
+  "acceptance": "This is the extended version of the paper accepted at AAAI 2027, which includes all technical appendices and additional experimental details"
+ }
+]

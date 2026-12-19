@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="主要AI学会の論文図ギャラリー" width="920">
 
 # 🎨 主要AI学会の論文図ギャラリー
-### 論文のメイン図を描くためのデザインのヒント · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### 論文のメイン図を描くためのデザインのヒント · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 スポンサー・リソース支援のお願い
 
@@ -16,10 +16,10 @@
 <img src="../demo.gif" alt="オンラインギャラリー" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](../../LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](../IMAGES_POLICY.md)
@@ -73,7 +73,7 @@
 
 ## ギャラリーについて
 
-6つの主要ML / AI学会の2023〜2026年のメイン図・ティーザー図を収録しています。概念図、システム、処理フロー、モデル構造、タスク概要などを、論文の順位ではなくレイアウトの参考として提供します。各カードには原論文へのリンク、学会、年、著者、視覚パターンを記載しています。
+6つの主要ML / AI学会の2023〜2027年のメイン図・ティーザー図を収録しています。概念図、システム、処理フロー、モデル構造、タスク概要などを、論文の順位ではなくレイアウトの参考として提供します。各カードには原論文へのリンク、学会、年、著者、視覚パターンを記載しています。
 
 - 学会、年、採択区分、視覚パターンで絞り込み、タイル状の一覧と拡大表示で閲覧できます。
 - 対象年のICLR、ICML、NeurIPSのOral / Spotlight / Best・Outstanding図には金・銀・赤のバッジを表示します。
@@ -88,17 +88,17 @@
 
 ## 📊 収録規模
 
-| 学&#8288;会 | 2023 | 2024 | 2025 | 2026 | 図&#8288;の&#8288;合&#8288;計 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 区&#8288;分&#8288;合&#8288;計 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **合&#8288;計** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| 学&#8288;会 | 2023 | 2024 | 2025 | 2026 | 2027 | 図&#8288;の&#8288;合&#8288;計 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 区&#8288;分&#8288;合&#8288;計 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **合&#8288;計** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
-Best / Outstanding を優先し、それ以外は Oral または Spotlight として重複なく集計します。対象は ICLR・ICML の2023〜2026年と NeurIPS の2023〜2025年です。「—」はデータがないことを示します。
+Best / Outstanding を優先し、それ以外は Oral または Spotlight として重複なく集計します。対象は ICLR・ICML の2023〜2026年と NeurIPS の2023〜2026年です。「—」はデータがないことを示します。
 
 ## 🧭 視覚パターン
 
@@ -151,7 +151,7 @@ python -m http.server 8000
 
 ## 🔧 データ処理と再現
 
-全3,449枚のサムネイルを確認し、判断が難しいものは原論文のキャプションと本文の説明を照合しました。197枚を差し替えまたは再トリミングし、36件を除外しました。ほかに16件はタグのみを修正し、現在の収録数は **3,413枚** です。
+全3,449枚のサムネイルを確認し、判断が難しいものは原論文のキャプションと本文の説明を照合しました。197枚を差し替えまたは再トリミングし、36件を除外しました。ほかに16件はタグのみを修正しました。その後、AAAI 2027、NeurIPS 2026、ICLR 2027 から計276枚を選んで追加し、現在の収録数は **3,689枚** です。
 
 [選定方法](../METHODOLOGY.md)、[確認用スクリプト](../../curation/review.py)、[判定記録](../../curation/reviewed.json)を参照してください。以下は候補を生成する初期抽出用のコマンドです。確認済みのデータを上書きしないよう、リポジトリの別のコピーで実行してください。
 
@@ -187,7 +187,7 @@ python scripts/sheet_qa.py 31
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -196,7 +196,7 @@ python scripts/sheet_qa.py 31
 <details>
 <summary><strong>🖼️ 厳選図カタログ</strong></summary>
 
-以下は2023〜2025年の収録例です。全3,413枚は[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/)で閲覧できます。
+以下は2023〜2025年の収録例です。全3,689枚は[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/)で閲覧できます。
 
 <br>
 

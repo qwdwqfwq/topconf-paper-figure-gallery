@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="주요 AI 학회 논문 대표 그림 갤러리" width="920">
 
 # 🎨 주요 AI 학회 논문 대표 그림 갤러리
-### 논문의 대표 그림을 위한 디자인 영감 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### 논문의 대표 그림을 위한 디자인 영감 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 후원 및 자원 지원 안내
 
@@ -16,10 +16,10 @@
 <img src="../demo.gif" alt="온라인 갤러리" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](../../LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](../IMAGES_POLICY.md)
@@ -73,7 +73,7 @@
 
 ## 갤러리 소개
 
-6개 주요 ML / AI 학회의 2023–2026년 대표 그림과 티저 그림을 모았습니다. 개념도, 시스템 프레임워크, 흐름도, 구조도와 과제 개요를 제공하며 논문 순위가 아닌 배치 디자인 참고 자료입니다. 각 카드에는 원문 링크, 학회, 연도, 저자와 시각 유형이 표시됩니다.
+6개 주요 ML / AI 학회의 2023–2027년 대표 그림과 티저 그림을 모았습니다. 개념도, 시스템 프레임워크, 흐름도, 구조도와 과제 개요를 제공하며 논문 순위가 아닌 배치 디자인 참고 자료입니다. 각 카드에는 원문 링크, 학회, 연도, 저자와 시각 유형이 표시됩니다.
 
 - 학회, 연도, 채택 등급과 시각 유형으로 필터링하고 벽돌형 배치 및 확대 보기로 탐색합니다.
 - 수록 연도의 ICLR, ICML, NeurIPS Oral / Spotlight / Best·Outstanding 그림에 금·은·빨강 배지를 표시합니다.
@@ -88,17 +88,17 @@
 
 ## 📊 수록 규모
 
-| 학&#8288;회 | 2023 | 2024 | 2025 | 2026 | 그&#8288;림&nbsp;합&#8288;계 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 등&#8288;급&nbsp;합&#8288;계 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **합&#8288;계** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| 학&#8288;회 | 2023 | 2024 | 2025 | 2026 | 2027 | 그&#8288;림&nbsp;합&#8288;계 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 등&#8288;급&nbsp;합&#8288;계 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **합&#8288;계** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
-Best / Outstanding 수상작을 우선 집계하고 나머지는 Oral 또는 Spotlight에 해당하는 경우에만 한 번씩 집계합니다. 집계 범위는 ICLR·ICML 2023–2026년과 NeurIPS 2023–2025년입니다. 대시(—)는 데이터가 없음을 뜻합니다.
+Best / Outstanding 수상작을 우선 집계하고 나머지는 Oral 또는 Spotlight에 해당하는 경우에만 한 번씩 집계합니다. 집계 범위는 ICLR·ICML 2023–2026년과 NeurIPS 2023–2026년입니다. 대시(—)는 데이터가 없음을 뜻합니다.
 
 ## 🧭 시각 유형
 
@@ -151,7 +151,7 @@ python -m http.server 8000
 
 ## 🔧 데이터 파이프라인과 재현
 
-기존 썸네일 3,449개를 모두 검토하고 판단이 어려운 경우 원문 캡션과 본문 설명을 대조했습니다. 그림 197개를 교체하거나 다시 잘랐고, 36개를 제외했으며, 별도로 16개는 태그만 수정했습니다. 현재 갤러리에는 **3,413개**의 그림이 있습니다.
+기존 썸네일 3,449개를 모두 검토하고 판단이 어려운 경우 원문 캡션과 본문 설명을 대조했습니다. 그림 197개를 교체하거나 다시 잘랐고, 36개를 제외했으며, 별도로 16개는 태그만 수정했습니다. 이후 AAAI 2027, NeurIPS 2026, ICLR 2027의 그림 276개를 선별해 추가했습니다. 현재 갤러리에는 **3,689개**의 그림이 있습니다.
 
 [선정 방법](../METHODOLOGY.md), [검토 스크립트](../../curation/review.py), [검토 기록](../../curation/reviewed.json)을 참고하세요. 아래 초기 추출 명령은 후보 그림을 생성합니다. 검토가 끝난 데이터를 덮어쓰지 않도록 별도로 복제한 저장소에서 실행하세요.
 
@@ -187,7 +187,7 @@ python scripts/sheet_qa.py 31
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -196,7 +196,7 @@ python scripts/sheet_qa.py 31
 <details>
 <summary><strong>🖼️ 선별 그림 목록</strong></summary>
 
-아래는 2023–2025년의 예시입니다. 전체 그림 3,413개는 [온라인 갤러리](https://topconf-paper-figure-gallery.cn/)에서 볼 수 있습니다.
+아래는 2023–2025년의 예시입니다. 전체 그림 3,689개는 [온라인 갤러리](https://topconf-paper-figure-gallery.cn/)에서 볼 수 있습니다.
 
 <br>
 

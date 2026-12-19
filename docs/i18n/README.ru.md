@@ -5,7 +5,7 @@
 <img src="../banner.jpg" alt="Галерея иллюстраций ведущих конференций" width="920">
 
 # 🎨 Галерея иллюстраций ведущих конференций
-### Идеи для главной иллюстрации научной статьи по ИИ · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2026
+### Идеи для главной иллюстрации научной статьи по ИИ · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2027
 
 ### 💖 Спонсорство и ресурсы
 
@@ -16,10 +16,10 @@
 <img src="../demo.gif" alt="Онлайн-галерея" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-3413-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7341%C2%B7661-gold)
+![Figures](https://img.shields.io/badge/figures-3689-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7346%C2%B7682-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
-![Years](https://img.shields.io/badge/years-2023--2026-success)
+![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](../../LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](../IMAGES_POLICY.md)
@@ -73,7 +73,7 @@
 
 ## О галерее
 
-Галерея собирает основные и обзорные иллюстрации шести ведущих конференций по ML / ИИ за 2023–2026 годы: концепции, системы, процессы, архитектуры и обзоры задач. Это источник идей для композиции, а не рейтинг статей. В карточке есть ссылка на статью, конференция, год, авторы и визуальный тип.
+Галерея собирает основные и обзорные иллюстрации шести ведущих конференций по ML / ИИ за 2023–2027 годы: концепции, системы, процессы, архитектуры и обзоры задач. Это источник идей для композиции, а не рейтинг статей. В карточке есть ссылка на статью, конференция, год, авторы и визуальный тип.
 
 - Фильтры по конференции, году, уровню принятия и визуальному типу; каскадная сетка и просмотр крупным планом.
 - Иллюстрации Oral, Spotlight и Best / Outstanding отмечены золотыми, серебряными и красными значками для индексируемых лет ICLR, ICML и NeurIPS.
@@ -88,17 +88,17 @@
 
 ## 📊 Объём коллекции
 
-| Конференция | 2023 | 2024 | 2025 | 2026 | Иллюстрации | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Всего&nbsp;по&nbsp;уровням |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | **739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | — | **957** | 3 | 32 | 229 | **264** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | **301** | — | — | — | — |
-| **Всего** | **614** | **826** | **1256** | **717** | **3413** | **16** | **341** | **661** | **1018** |
+| Конференция | 2023 | 2024 | 2025 | 2026 | 2027 | Иллюстрации | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Всего&nbsp;по&nbsp;уровням |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 37 | **776** | 6 | 169 | 155 | **330** |
+| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 111 | — | **1068** | 3 | 37 | 250 | **290** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 128 | **429** | — | — | — | — |
+| **Всего** | **614** | **826** | **1256** | **828** | **165** | **3689** | **16** | **346** | **682** | **1044** |
 
-Каждую иллюстрацию учитываем один раз. Приоритет отдаём наградам Best / Outstanding, затем категориям Oral и Spotlight. Данные охватывают ICLR и ICML за 2023–2026 годы и NeurIPS за 2023–2025 годы. Прочерк означает отсутствие данных.
+Каждую иллюстрацию учитываем один раз. Приоритет отдаём наградам Best / Outstanding, затем категориям Oral и Spotlight. Данные охватывают ICLR и ICML за 2023–2026 годы и NeurIPS за 2023–2026 годы. Прочерк означает отсутствие данных.
 
 ## 🧭 Визуальные типы
 
@@ -151,7 +151,7 @@ python -m http.server 8000
 
 ## 🔧 Конвейер данных и воспроизведение
 
-Мы просмотрели все 3 449 миниатюр и в спорных случаях сверили подписи и пояснения в статьях. Мы заменили или заново кадрировали 197 иллюстраций, удалили 36 записей и ещё у 16 изменили только метки. Сейчас в галерее **3 413 иллюстраций**.
+Мы просмотрели все 3 449 миниатюр и в спорных случаях сверили подписи и пояснения в статьях. Мы заменили или заново кадрировали 197 иллюстраций, удалили 36 записей и ещё у 16 изменили только метки. Затем мы добавили 276 иллюстраций из отобранных работ AAAI 2027, NeurIPS 2026 и ICLR 2027. Сейчас в галерее **3 689 иллюстраций**.
 
 См. [методику](../METHODOLOGY.md), [скрипт проверки](../../curation/review.py) и [решения по отбору](../../curation/reviewed.json). Команды ниже извлекают иллюстрации для первичного отбора. Выполняйте их в отдельной копии репозитория, чтобы не перезаписать проверенные данные.
 
@@ -187,7 +187,7 @@ python scripts/sheet_qa.py 31
 
 ```bibtex
 @misc{topconf_figure_gallery,
-  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2026)},
+  title  = {Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2027)},
   year   = {2026},
   url    = {https://github.com/qwdwqfwq/topconf-paper-figure-gallery}
 }
@@ -196,7 +196,7 @@ python scripts/sheet_qa.py 31
 <details>
 <summary><strong>🖼️ Избранные иллюстрации</strong></summary>
 
-Ниже представлены примеры за 2023–2025 годы. Все 3 413 иллюстраций доступны в [онлайн-галерее](https://topconf-paper-figure-gallery.cn/).
+Ниже представлены примеры за 2023–2025 годы. Все 3 689 иллюстраций доступны в [онлайн-галерее](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 
