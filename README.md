@@ -121,7 +121,7 @@
 
 ### 🛠️ FigureForge Beta
 
-FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,413 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**[立即试用 →](https://topconf-paper-figure-gallery.cn/forge/)**
+FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，5,705 张顶会主图作为版式参考。在浏览器中操作，语义检索由后端服务提供；论文解析、参考图分析与图像生成等模型功能需联网调用 API。**[立即试用 →](https://topconf-paper-figure-gallery.cn/forge/)**
 
 <p align="center">
   <img src="docs/figureforge-examples/figureforge-workflow.gif" alt="FigureForge 流程演示：输入论文、检索参考图、生成位图初稿" width="920">
@@ -133,7 +133,7 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,413 张�
 
 1. **输入论文**：粘贴标题和摘要、上传 PDF（步骤一的模型直接阅读，按概览、架构、流程、结果总结相关章节），或写一句话讲清「输入 → 方法 → 输出」。
 2. **选模式**：系统或多智能体总览选 `framework`，端到端流程选 `pipeline`，模型内部结构选 `architecture`，视觉隐喻选 `conceptual`；另有 `teaser`、`taxonomy`。
-3. **勾选参考图**：CLIP + BM25 混合检索全量 3,413 张图，卡片上显示相关度评分。两阶段模式勾至少 4 张同类型图（最多 10 张，越接近 10 张版式参考越充分），直接模式勾 2–4 张。
+3. **勾选参考图**：CLIP + BM25 混合检索全量 5,705 张图，卡片上显示相关度评分。两阶段模式勾至少 4 张同类型图（最多 10 张，越接近 10 张版式参考越充分），直接模式勾 2–4 张。
 
    ![挑选参考图](docs/figureforge-examples/02_pick_refs.png)
 
