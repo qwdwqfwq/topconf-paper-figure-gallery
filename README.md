@@ -127,7 +127,7 @@ FigureForge 基于画廊生成你的 Figure 1 初稿：描述论文，3,413 张�
   <img src="docs/figureforge-examples/figureforge-workflow.gif" alt="FigureForge 流程演示：输入论文、检索参考图、生成位图初稿" width="920">
 </p>
 
-**[▶ 完整演示视频，3 分 23 秒，有声音](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
+**[▶ 完整演示视频，3 分 23 秒](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)**
 
 [![▶ FigureForge 演示视频](assets/figureforge-demo-poster-gallery-zh.png)](https://qwdwqfwq.github.io/topconf-paper-figure-gallery/docs/demo.html)
 
