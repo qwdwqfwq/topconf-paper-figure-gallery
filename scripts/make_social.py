@@ -80,8 +80,9 @@ def make_social():
     # title block
     f1 = font(58); f2 = font(26, bold=False); f3 = font(22, bold=False)
     title = "Top-Conf Figure Gallery"
-    sub = "Figure 1 / Teaser inspiration from 6 top ML conferences"
-    sub2 = "ICLR · ICML · NeurIPS · CVPR · ACL · AAAI   |   2023–2025"
+    years = [f["year"] for f in figs]
+    sub = f"{len(figs):,} curated figures from {len(VENUES)} top ML conferences"
+    sub2 = f"ICLR · ICML · NeurIPS · CVPR · ACL · AAAI   |   {min(years)}–{max(years)}"
     tw = d.textlength(title, font=f1)
     d.text(((W - tw) // 2, 56), title, font=f1, fill=(255, 255, 255, 255))
     tw = d.textlength(sub, font=f2)

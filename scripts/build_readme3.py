@@ -17,11 +17,13 @@ PAGES = f"https://{USER}.github.io/{REPO}/"
 
 VENUES = [("iclr", "ICLR", "🟣"), ("icml", "ICML", "🟢"), ("neurips", "NeurIPS", "🔴"),
           ("cvpr", "CVPR", "🟠"), ("acl", "ACL", "🔵"), ("aaai", "AAAI", "🟡")]
-YEARS = (2023, 2024, 2025)
+YEARS = sorted({f["year"] for f in figs})
+year_range = f"{YEARS[0]}–{YEARS[-1]}"
 counts = defaultdict(lambda: defaultdict(int))
 for f in figs:
     counts[f["venue"]][f["year"]] += 1
 total = len(figs)
+year_totals = " | ".join(str(sum(counts[v][y] for v, _, _ in VENUES)) for y in YEARS)
 venue_total = {v: sum(counts[v].values()) for v, _, _ in VENUES}
 venue_badge = "·".join(n for _, n, _ in VENUES)
 n_best = sum(1 for f in figs if f.get("award"))
@@ -79,7 +81,7 @@ readme = f"""<div align="center">
 <img src="docs/banner.jpg" alt="Top-Conf Figure Gallery banner" width="920">
 
 # 🎨 Top-Conf Figure Gallery
-### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · 2023–2025
+### 顶会论文主图灵感画廊 · ICLR · ICML · NeurIPS · CVPR · ACL · AAAI · {year_range}
 
 <img src="docs/demo.gif" alt="Search, filter and lightbox demo" width="920">
 
@@ -87,7 +89,7 @@ readme = f"""<div align="center">
 ![Figures](https://img.shields.io/badge/figures-{total}-orange)
 ![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-{n_best}%C2%B7{n_oral}%C2%B7{n_spot}-gold)
 ![Venues](https://img.shields.io/badge/venues-{venue_badge.replace(' ', '%20')}-purple)
-![Years](https://img.shields.io/badge/years-2023--2025-success)
+![Years](https://img.shields.io/badge/years-{YEARS[0]}--{YEARS[-1]}-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
 [![License: MIT](https://img.shields.io/badge/code%20license-MIT-green.svg)](LICENSE)
 [![Images license](https://img.shields.io/badge/images-CC%20BY%20(attribution)-yellow.svg)](docs/IMAGES_POLICY.md)
@@ -113,12 +115,12 @@ HTML/CSS/JS, no build step, works offline.
 
 **Top-Conf Figure Gallery** collects visually *designed* Figure 1 / teaser figures
 (conceptual diagrams, system frameworks, pipelines, architectures, benchmark overviews)
-from six top ML/AI conferences, 2023–2025. It is a reference library for researchers
+from six top ML/AI conferences, {year_range}. It is a reference library for researchers
 who want a clearer overview figure — it is not a ranking of papers. Every card links
 back to its source paper and records venue, year, authors and a visual-pattern tag.
 
 - 🗂️ Filter by **venue / year / acceptance tier / visual pattern**; infinite-scroll masonry and a lightbox
-- 🏅 **Oral, Spotlight and Best/Outstanding-paper figures are tagged** (gold / silver / red corner badges) for ICLR, ICML and NeurIPS 2023–2025 — browse the figures the programme committees highlighted most
+- 🏅 **Oral, Spotlight and Best/Outstanding-paper figures are tagged** (gold / silver / red corner badges) for ICLR, ICML and NeurIPS {year_range} — browse the figures the programme committees highlighted most
 - 🔍 Full-text **search over titles and authors** (e.g. `DPO`, `robot`, `gaussian`, `agent`)
 - 🚫 **Every figure is hand-reviewed.** 25+ heuristic rules first discard default
   matplotlib charts, plain tables, GUI screenshots and unlabeled photo dumps; a human then
@@ -161,11 +163,11 @@ Image files remain attributed to their authors and publishers; see
 ## ✨ 这是什么
 
 写论文最头疼的不是"画什么图"，而是**想不到主图还能怎么排版、怎么隐喻**。
-本仓库把六大顶会 2023–2025 里**真正体现作者排版与设计功力**的 Figure 1 / Teaser
+本仓库把六大顶会 {year_range} 里**真正体现作者排版与设计功力**的 Figure 1 / Teaser
 集中起来，做成一个可检索的集群式画廊：
 
 - 🗂️ 按 **会议 / 年份 / 录取等级 / 视觉模式**（概念图、框架图、流程图、架构图、任务全景…）筛选
-- 🏅 ICLR / ICML / NeurIPS 2023–2025 的 **Oral / Spotlight / Best（杰出论文）** 主图带金 / 银 / 红角标，一键只看程序委员会最认可的工作
+- 🏅 ICLR / ICML / NeurIPS {year_range} 的 **Oral / Spotlight / Best（杰出论文）** 主图带金 / 银 / 红角标，一键只看程序委员会最认可的工作
 - 🔍 标题、作者、关键词 **全文搜索**（如 `DPO`、`robot`、`gaussian`、`agent`）
 - 🖼️ 卡片瀑布流 + 点击**灯箱大图**，键盘 ←/→ 翻图，一键跳转原文
 - 🚫 明确**剔除**默认 matplotlib 图表、纯表格、GUI 截图、无标签照片墙——只留有设计的图
@@ -187,14 +189,14 @@ Image files remain attributed to their authors and publishers; see
 
 ## 📊 收录规模 / Coverage
 
-**Figure counts per venue and year (English readers: columns are venue · 2023 · 2024 · 2025 · total).**
+**Figure counts per venue and year (English readers: columns are venue · {' · '.join(map(str, YEARS))} · total).**
 
-| 会议 / Venue | 2023 | 2024 | 2025 | 合计 Total |
-|---|---:|---:|---:|---:|
+| 会议 / Venue | {' | '.join(map(str, YEARS))} | 合计 Total |
+|---|{'---:|' * (len(YEARS) + 1)}
 {rows_table}
-| | | | **总计 Total** | **{total}** |
+| **总计 Total** | {year_totals} | **{total}** |
 
-### 🏅 高等级论文 / High-tier papers（ML 三大会，2023–2025）
+### 🏅 高等级论文 / High-tier papers（ML 三大会，{year_range}）
 
 **Tagged acceptance tiers for ICLR / ICML / NeurIPS — columns: Best/Outstanding (incl. Honorable Mention) · Oral · Spotlight · total.**
 
@@ -317,7 +319,7 @@ AAAI 论文版权归 AAAI 与作者所有（fair-use 学术参考）。
 
 ```bibtex
 @misc{{topconf_figure_gallery,
-  title  = {{Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI (2023-2025)}},
+  title  = {{Top-Conf Figure Gallery: A Curated Gallery of Figure 1 / Teaser Designs from ICLR, ICML, NeurIPS, CVPR, ACL and AAAI ({YEARS[0]}-{YEARS[-1]})}},
   year   = {{2026}},
   url    = {{https://github.com/{USER}/{REPO}}}
 }}
