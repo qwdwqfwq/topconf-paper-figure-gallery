@@ -10,11 +10,13 @@ The gallery selects one representative figure per paper by reviewing candidate i
 
 ### 三届会议的收录范围 / Coverage
 
-画廊现收录 **13,050 张**，覆盖 2023–2027 年。其中 AAAI 2027 有 875 张、NeurIPS 2026 有 4,748 张、ICLR 2027 有 4,014 张。年份按会议届次统计。每篇最多一张，不限定图号，保留方法框架、系统结构、流程和能解释核心思路的示意图。对同一论文的候选图进行排序和二次视觉筛查，排除纯结果图表、样例对比、夹带大段正文和明显裁切不全的图。可通过 pdf_source、pdf_page 和有标注时的 figure_number 回查。
+画廊现收录 **5,705 张**，覆盖 2023–2027 年。本轮按画面美观、元素丰富程度和可编辑导出质量重新精选：AAAI 2027 有 292 张、NeurIPS 2026 有 1,000 张、ICLR 2027 有 1,000 张。年份按会议届次统计。每篇最多一张，不限定图号，排除结果图表、样例对比、大段正文、裁切不全和导出失真的图；不足的会议如实列出实际数量。
 
 NeurIPS 对照[官方会议目录](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)中的 9,002 篇论文，报告类型沿用目录标记。ICLR 对照[公开决定快照](https://github.com/liwenyu2002/IdeaSense/blob/344f37930b0a6d778583d06aed0a54d6f8b2170a/iclr2027_prospective/iclr2027_official_decisions_2026-12-17.jsonl.gz)及[论文题录](https://github.com/papercopilot/paperlists/blob/main/iclr/iclr2027.json)，仅计明确录用的 10,876 篇。通过标题或摘要匹配 arXiv 公开版本。AAAI 依据作者在 arXiv 上标注的会议归属，暂无可核验的完整名单。收录数仅反映可获取且通过筛查的选图，无法获取全文的论文不计为筛查未通过。
 
-The gallery contains **13,050 figures** from 2023–2027, including 875 from AAAI 2027, 4,748 from NeurIPS 2026 and 4,014 from ICLR 2027. We matched public papers to NeurIPS program entries and ICLR acceptance decisions. AAAI coverage relies on authors’ arXiv statements. We select at most one figure per paper. Papers without accessible full texts remain unassessed.
+本轮每个入选文件的第 1 页含多个可独立选择和修改的图形、连线、文字或字形轮廓，第 2 页保留原图用于核对。部分照片和渲染素材仍以独立图片对象保留；字形轮廓可编辑形状，但不能直接改字。没有用整图 PPT 代替拆分版本。使用现有原生 PDF 导出器，逐份检查 PPTX 对象结构，并用 Microsoft PowerPoint 打开渲染，剔除明显缺失和失真。可通过 pdf_source、pdf_page、figure_number 及本轮 [选图核验记录](../curation/20261220-editable.json) 回查来源、评分和 SHA-256。
+
+The gallery contains **5,705 figures** from 2023–2027, including 292 from AAAI 2027, 1,000 from NeurIPS 2026 and 1,000 from ICLR 2027. This curation prioritizes visual quality, meaningful graphical richness and verified editable PowerPoint elements. The first slide contains independently selectable objects; the second retains the reference image. Some text is represented by editable glyph outlines and some photographic material remains in separate image objects. Native PDF export and Microsoft PowerPoint rendering checks exclude flattened or visibly distorted conversions. Public-source availability limits coverage; the displayed counts reflect actual selected figures.
 
 ### 早期复核 / Review of the 3,449-entry snapshot
 

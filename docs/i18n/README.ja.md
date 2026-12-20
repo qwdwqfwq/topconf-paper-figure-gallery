@@ -16,8 +16,8 @@
 <img src="../demo.gif" alt="オンラインギャラリー" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-13050-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7416%C2%B7854-gold)
+![Figures](https://img.shields.io/badge/figures-5705-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7349%C2%B7697-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
@@ -90,13 +90,13 @@
 
 | 学&#8288;会 | 2023 | 2024 | 2025 | 2026 | 2027 | 図&#8288;の&#8288;合&#8288;計 | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | 区&#8288;分&#8288;合&#8288;計 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 4014 | **4753** | 6 | 169 | 155 | **330** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 1000 | **1739** | 6 | 169 | 155 | **330** |
 | 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 4748 | — | **5705** | 3 | 107 | 422 | **532** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 1000 | — | **1957** | 3 | 40 | 265 | **308** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
 | 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 875 | **1176** | — | — | — | — |
-| **合&#8288;計** | **614** | **826** | **1256** | **5465** | **4889** | **13050** | **16** | **416** | **854** | **1286** |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
+| **合&#8288;計** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
 
 Best / Outstanding を優先し、それ以外は Oral または Spotlight として重複なく集計します。対象は ICLR・ICML の2023〜2026年と NeurIPS の2023〜2026年です。「—」はデータがないことを示します。
 
@@ -151,7 +151,7 @@ python -m http.server 8000
 
 ## 🔧 データ処理と再現
 
-全3,449枚のサムネイルを確認し、判断が難しいものは原論文のキャプションと本文の説明を照合しました。197枚を差し替えまたは再トリミングし、36件を除外しました。ほかに16件はタグのみを修正しました。その後、AAAI 2027、NeurIPS 2026、ICLR 2027 から計9637枚を選んで追加し、現在の収録数は **13,050枚** です。
+全3,449枚のサムネイルを確認し、判断が難しいものは原論文のキャプションと本文の説明を照合しました。197枚を差し替えまたは再トリミングし、36件を除外しました。ほかに16件はタグのみを修正しました。その後、AAAI 2027、NeurIPS 2026、ICLR 2027 の図を見た目、要素の豊かさ、編集可能な PPT の品質で再選定し、計2,292枚を収録して、現在の収録数は **5,705枚** です。
 
 [選定方法](../METHODOLOGY.md)、[確認用スクリプト](../../curation/review.py)、[判定記録](../../curation/reviewed.json)を参照してください。以下は候補を生成する初期抽出用のコマンドです。確認済みのデータを上書きしないよう、リポジトリの別のコピーで実行してください。
 
@@ -196,7 +196,7 @@ python scripts/sheet_qa.py 31
 <details>
 <summary><strong>🖼️ 厳選図カタログ</strong></summary>
 
-以下は2023〜2025年の収録例です。全13,050枚は[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/)で閲覧できます。
+以下は2023〜2025年の収録例です。全5,705枚は[オンラインギャラリー](https://topconf-paper-figure-gallery.cn/)で閲覧できます。
 
 <br>
 

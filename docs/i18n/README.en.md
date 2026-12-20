@@ -16,8 +16,8 @@ Keep research figure inspiration open and help the tools grow. Individuals and o
 <img src="../demo.gif" alt="Live gallery" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-13050-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7416%C2%B7854-gold)
+![Figures](https://img.shields.io/badge/figures-5705-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7349%C2%B7697-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
@@ -90,13 +90,13 @@ Open a [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-galle
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Tier&nbsp;total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 4014 | **4753** | 6 | 169 | 155 | **330** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 1000 | **1739** | 6 | 169 | 155 | **330** |
 | 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 4748 | — | **5705** | 3 | 107 | 422 | **532** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 1000 | — | **1957** | 3 | 40 | 265 | **308** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
 | 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 875 | **1176** | — | — | — | — |
-| **Total** | **614** | **826** | **1256** | **5465** | **4889** | **13050** | **16** | **416** | **854** | **1286** |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
+| **Total** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
 
 We count each figure in at most one tier. Best / Outstanding takes precedence over Oral or Spotlight. Tier data cover ICLR and ICML for 2023–2026 and NeurIPS for 2023–2026. A dash means no data.
 
@@ -151,7 +151,7 @@ This repository contains the gallery. Both FigureForge links open the [online se
 
 ## 🔧 Data pipeline and reproduction
 
-We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We then added 9637 selected figures from AAAI 2027, NeurIPS 2026 and ICLR 2027. The gallery now contains **13,050 figures**.
+We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We reselected 2,292 figures from AAAI 2027, NeurIPS 2026 and ICLR 2027 for visual quality, graphical richness and verified editable PPT elements. The gallery now contains **5,705 figures**.
 
 See the [methodology](../METHODOLOGY.md), [review script](../../curation/review.py) and [review decisions](../../curation/reviewed.json). The original extraction commands below generate candidates. Run them in a separate checkout because they can overwrite the curated dataset.
 
@@ -196,7 +196,7 @@ Figures belong to their authors and publishers. This repository provides an attr
 <details>
 <summary><strong>🖼️ Curated catalog</strong></summary>
 
-These examples cover 2023–2025. Browse all 13,050 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
+These examples cover 2023–2025. Browse all 5,705 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 

@@ -16,8 +16,8 @@ Aidez à maintenir une source ouverte d’inspiration pour les figures scientifi
 <img src="../demo.gif" alt="Galerie en ligne" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-13050-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7416%C2%B7854-gold)
+![Figures](https://img.shields.io/badge/figures-5705-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7349%C2%B7697-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
@@ -90,13 +90,13 @@ Ouvrez une issue [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-fi
 
 | Conférence | 2023 | 2024 | 2025 | 2026 | 2027 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Total&nbsp;par&nbsp;niveau |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 4014 | **4753** | 6 | 169 | 155 | **330** |
+| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 1000 | **1739** | 6 | 169 | 155 | **330** |
 | 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 4748 | — | **5705** | 3 | 107 | 422 | **532** |
+| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 1000 | — | **1957** | 3 | 40 | 265 | **308** |
 | 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
 | 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 875 | **1176** | — | — | — | — |
-| **Total** | **614** | **826** | **1256** | **5465** | **4889** | **13050** | **16** | **416** | **854** | **1286** |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
+| **Total** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
 
 Chaque figure compte une seule fois. La distinction Best / Outstanding est prioritaire, puis viennent Oral et Spotlight. Ces données couvrent ICLR et ICML de 2023 à 2026 et NeurIPS de 2023 à 2026. Un tiret indique une donnée indisponible.
 
@@ -151,7 +151,7 @@ Ce dépôt contient la galerie. Les deux liens FigureForge ouvrent le [service e
 
 ## 🔧 Chaîne de données et reproduction
 
-Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. Nous avons ensuite ajouté 9637 figures sélectionnées pour AAAI 2027, NeurIPS 2026 et ICLR 2027. La galerie compte désormais **13 050 figures**.
+Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. Nous avons sélectionné à nouveau 2,292 figures d’AAAI 2027, NeurIPS 2026 et ICLR 2027 pour leur qualité visuelle, la richesse de leurs éléments et leurs PPT modifiables vérifiés. La galerie compte désormais **5 705 figures**.
 
 Consultez la [méthode](../METHODOLOGY.md), le [script de vérification](../../curation/review.py) et les [décisions de sélection](../../curation/reviewed.json). Les commandes d’extraction initiales ci-dessous produisent des figures candidates. Exécutez-les dans une copie distincte du dépôt pour éviter d’écraser la sélection publiée.
 
@@ -196,7 +196,7 @@ Les figures appartiennent à leurs auteurs et éditeurs. Le dépôt constitue un
 <details>
 <summary><strong>🖼️ Catalogue sélectionné</strong></summary>
 
-Voici quelques exemples de 2023 à 2025. Retrouvez les 13 050 figures dans la [galerie en ligne](https://topconf-paper-figure-gallery.cn/).
+Voici quelques exemples de 2023 à 2025. Retrouvez les 5 705 figures dans la [galerie en ligne](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 

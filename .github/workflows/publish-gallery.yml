@@ -1,0 +1,67 @@
+name: Publish gallery to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: gallery-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python scripts/validate_gallery.py
+      - name: Prepare the public gallery only
+        run: |
+          python - <<'PY'
+          import json, shutil
+          from pathlib import Path
+          target = Path('_site')
+          target.mkdir()
+          for name in ('assets', 'docs', 'curation'):
+              shutil.copytree(name, target / name)
+          (target / 'data').mkdir()
+          shutil.copy2('data/figures.json', target / 'data/figures.json')
+          for name in ('data/figures.json', 'curation/20261220-editable.json'):
+              path = target / name
+              content = json.loads(path.read_text(encoding='utf-8'))
+              path.write_text(json.dumps(content, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+          for row in json.loads(Path('data/figures.json').read_text(encoding='utf-8')):
+              image = Path(row['image'])
+              assert image.parts[0] == 'images' and '..' not in image.parts
+              (target / image).parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(image, target / image)
+          for name in ('index.html', 'support.html', 'robots.txt', 'sitemap.xml', 'LICENSE', 'README.md'):
+              shutil.copy2(name, target / name)
+          (target / 'ppt-download-v1').mkdir()
+          shutil.copy2('ppt-download-v1/button.js', target / 'ppt-download-v1/button.js')
+          (target / '.nojekyll').touch()
+          assert not (target / 'forge').exists()
+          assert not (target / 'services').exists()
+          assert not list(target.rglob('*.pptx'))
+          size = sum(p.stat().st_size for p in target.rglob('*') if p.is_file())
+          assert size < 1_000_000_000, f'Pages artifact exceeds the 1 GB site limit: {size}'
+          print(f'Prepared gallery: {size:,} bytes')
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy the gallery
+        id: deployment
+        uses: actions/deploy-pages@v4
