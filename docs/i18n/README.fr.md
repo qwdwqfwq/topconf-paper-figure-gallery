@@ -98,7 +98,7 @@ Ouvrez une issue [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-fi
 | 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
 | **Total** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
 
-Chaque figure compte une seule fois. La distinction Best / Outstanding est prioritaire, puis viennent Oral et Spotlight. Ces données couvrent ICLR et ICML de 2023 à 2026 et NeurIPS de 2023 à 2026. Un tiret indique une donnée indisponible.
+La galerie couvre la période 2023–2027. Chaque figure compte une seule fois. La distinction Best / Outstanding est prioritaire, puis viennent Oral et Spotlight. Un tiret indique une donnée indisponible.
 
 ## 🧭 Types visuels
 
@@ -149,6 +149,7 @@ Ce dépôt contient la galerie. Les deux liens FigureForge ouvrent le [service e
 └── .github/workflows/
 ```
 
+<!--
 ## 🔧 Chaîne de données et reproduction
 
 Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. Nous avons sélectionné à nouveau 2,292 figures d’AAAI 2027, NeurIPS 2026 et ICLR 2027 pour leur qualité visuelle, la richesse de leurs éléments et leurs PPT modifiables vérifiés. La galerie compte désormais **5 705 figures**.
@@ -169,6 +170,7 @@ python scripts/clean_stale.py
 python scripts/enum_sheets.py iclr
 python scripts/sheet_qa.py 31
 ```
+-->
 
 ### 🌟 Contributeurs
 

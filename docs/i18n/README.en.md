@@ -98,7 +98,7 @@ Open a [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-galle
 | 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
 | **Total** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
 
-We count each figure in at most one tier. Best / Outstanding takes precedence over Oral or Spotlight. Tier data cover ICLR and ICML for 2023–2026 and NeurIPS for 2023–2026. A dash means no data.
+The gallery covers 2023–2027. We count each figure once, giving Best / Outstanding priority over Oral or Spotlight. A dash means no data.
 
 ## 🧭 Visual patterns
 
@@ -149,6 +149,7 @@ This repository contains the gallery. Both FigureForge links open the [online se
 └── .github/workflows/
 ```
 
+<!--
 ## 🔧 Data pipeline and reproduction
 
 We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We reselected 2,292 figures from AAAI 2027, NeurIPS 2026 and ICLR 2027 for visual quality, graphical richness and verified editable PPT elements. The gallery now contains **5,705 figures**.
@@ -169,6 +170,7 @@ python scripts/clean_stale.py
 python scripts/enum_sheets.py iclr
 python scripts/sheet_qa.py 31
 ```
+-->
 
 ### 🌟 Contributors
 

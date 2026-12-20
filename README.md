@@ -113,7 +113,7 @@
 **顶会论文主图灵感画廊**收录六大 ML/AI 顶会 2023–2027 年的 5,705 张论文主图，供科研绘图与排版参考。每篇论文选一张图，卡片链接原文并标注会议、年份、作者和视觉模式。
 
 - 按会议、年份、录取等级、视觉模式筛选；瀑布流布局，点击看灯箱大图。
-- Oral / Spotlight / Best（杰出论文）主图带金、银、红角标（ICLR、ICML、NeurIPS 2023–2026）。
+- 在 2023–2027 年收录的 ICLR、ICML、NeurIPS 主图中，金、银、红色角标分别表示已核实的 Oral、Spotlight、Best（杰出论文）。
 - 标题、作者、关键词全文搜索，如 `DPO`、`robot`、`gaussian`、`agent`。
 - 优先选择能说明核心方法、模型结构或任务的图片，排除单纯展示实验数值的图表。详见[主图筛选规则](#主图筛选规则)。
 - 画廊基础浏览、筛选与关键词搜索可本地离线使用，前端无需构建；FigureForge 在线功能依赖后端服务与模型 API。
@@ -224,6 +224,7 @@ python -m http.server 8000
 
 例如，DTO-KD 原先展示两组实验曲线，现改用[论文第 4 页 Figure 2](https://proceedings.iclr.cc/paper_files/paper/2026/file/e546ce4230c15bc422a500bb47b341ea-Paper-Conference.pdf#page=4) 的[方法框架图](images/iclr/final/iclr2026-0039-fig2.jpg)。
 
+<!--
 ### 2026 年 12 月新增收录
 
 本批精选 AAAI 2027 主图 **292 张**、NeurIPS 2026 主图 **1000 张**、ICLR 2027 主图 **1000 张**，合计 **2292 张**，均提供拆分元素的 PPT。画廊当前总计 **5705 张**，按 [`data/figures.json`](data/figures.json) 展示清单统计。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
@@ -244,7 +245,7 @@ python curation/review.py apply --input before.json --pdf pdf --out staged
 `scan` 检索每篇前 18 页，第 5 页起遇到参考文献标题就停止。输出包含候选图号、页码、图注块坐标、正文引用片段和排序分数。双栏排版、扫描页和特殊图注可能造成误识别或漏检，疑似数据图仍需查看页面。
 
 `apply` 读取[已复核的决定](curation/reviewed.json)，未列出的记录保持不变。只需提供涉及重裁和换图的 PDF，版本校验不符时须重新检查页码与裁剪框。输出目录须为空，生成的两份完整清单和 197 张新图需与既有图片一起使用。
-
+-->
 
 ### 🌟 贡献者
 
