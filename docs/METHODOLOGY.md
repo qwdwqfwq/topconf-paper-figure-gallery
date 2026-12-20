@@ -29,9 +29,9 @@ The gallery contains **5,705 figures** from 2023–2027, including 292 from AAAI
 
 以下记录用于说明早期候选池与筛选过程。当前展示清单以 [figures.json](../data/figures.json) 为准。历史脚本单独运行无法复现此次选图，旧图片可能仍被其他链接引用。
 
-## 1. 候选论文池 / Candidate pools
+## 1. 早期候选论文池 / Historical candidate pools
 
-| Venue 会议 | Years 年份 | Source 来源 | Pool size 规模 |
+| Venue 会议 | Source years 来源年份 | Source 来源 | Pool size 规模 |
 |---|---|---|---|
 | ICLR | 2023–2026 | OpenReview API 全量接收列表（poster / spotlight / oral） | ~12,900 |
 | ICML | 2023–2025 | PMLR proceedings 索引（v202 / v235 / v267） | ~7,800 |
@@ -218,7 +218,7 @@ v0.6 复核发现 v1 人工底（60 张，旧短编号如 `icml2023-12`）与后
    旧版图片移入 `_local/trash_dups/` 备份，不直接删除。
 3. **重建**：去重后重新生成 `data/figures.json` 和 `assets/figures.js`。
 
-v0.6 后画廊共 **3,516 张**（ICLR 765、ICML 783、NeurIPS 974、CVPR 308、ACL 385、AAAI 301）。
+v0.6 的去重结果见[历史版本记录](CHANGELOG.md)。当前[展示清单](../data/figures.json)覆盖 **2023–2027 年**，共 **5,705 张**（ICLR 1,739、ICML 725、NeurIPS 1,957、CVPR 308、ACL 383、AAAI 593）。
 
 ## 6. 复现 / Reproduce
 
