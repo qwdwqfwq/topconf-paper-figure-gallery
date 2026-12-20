@@ -226,7 +226,7 @@ python -m http.server 8000
 
 ### 2026 年 12 月新增收录
 
-本批精选 AAAI 2027 主图 292 张、NeurIPS 2026 主图 1000 张、ICLR 2027 主图 1000 张，均提供拆分元素的 PPT。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
+本批精选 AAAI 2027 主图 **292 张**、NeurIPS 2026 主图 **1000 张**、ICLR 2027 主图 **1000 张**，合计 **2292 张**，均提供拆分元素的 PPT。画廊当前总计 **5705 张**，按 [`data/figures.json`](data/figures.json) 展示清单统计。三届均为选录，核验方式见[选图方法](docs/METHODOLOGY.md)。
 
 ### 复现此前的 3,449 条记录复核
 

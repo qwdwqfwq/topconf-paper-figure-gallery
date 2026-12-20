@@ -153,6 +153,8 @@ Ce dépôt contient la galerie. Les deux liens FigureForge ouvrent le [service e
 
 Nous avons examiné les 3 449 vignettes. En cas de doute, nous avons vérifié les légendes et les passages concernés dans les articles. Nous avons remplacé ou recadré 197 figures, retiré 36 entrées et modifié uniquement les étiquettes de 16 autres. Nous avons sélectionné à nouveau 2,292 figures d’AAAI 2027, NeurIPS 2026 et ICLR 2027 pour leur qualité visuelle, la richesse de leurs éléments et leurs PPT modifiables vérifiés. La galerie compte désormais **5 705 figures**.
 
+Sélection actuelle : **292 figures d’AAAI 2027**, **1 000 de NeurIPS 2026** et **1 000 d’ICLR 2027**, soit **2 292** au total. La galerie contient **5 705 figures**, selon [`data/figures.json`](../../data/figures.json). Ces éditions font l’objet d’une sélection.
+
 Consultez la [méthode](../METHODOLOGY.md), le [script de vérification](../../curation/review.py) et les [décisions de sélection](../../curation/reviewed.json). Les commandes d’extraction initiales ci-dessous produisent des figures candidates. Exécutez-les dans une copie distincte du dépôt pour éviter d’écraser la sélection publiée.
 
 ```bash

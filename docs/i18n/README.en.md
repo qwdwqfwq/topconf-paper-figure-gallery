@@ -153,6 +153,8 @@ This repository contains the gallery. Both FigureForge links open the [online se
 
 We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We reselected 2,292 figures from AAAI 2027, NeurIPS 2026 and ICLR 2027 for visual quality, graphical richness and verified editable PPT elements. The gallery now contains **5,705 figures**.
 
+Current selected batch: **292 figures from AAAI 2027**, **1,000 from NeurIPS 2026** and **1,000 from ICLR 2027**, totaling **2,292**. The gallery total is **5,705**, counted from [`data/figures.json`](../../data/figures.json). These conference editions are selected collections.
+
 See the [methodology](../METHODOLOGY.md), [review script](../../curation/review.py) and [review decisions](../../curation/reviewed.json). The original extraction commands below generate candidates. Run them in a separate checkout because they can overwrite the curated dataset.
 
 ```bash
