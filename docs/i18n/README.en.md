@@ -16,8 +16,8 @@ Keep research figure inspiration open and help the tools grow. Individuals and o
 <img src="../demo.gif" alt="Live gallery" width="920">
 
 [![Website](https://img.shields.io/website?down_color=lightgrey&label=Gallery&up_color=blue&up_message=online&url=https://topconf-paper-figure-gallery.cn/)](https://topconf-paper-figure-gallery.cn/)
-![Figures](https://img.shields.io/badge/figures-5705-orange)
-![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-16%C2%B7349%C2%B7697-gold)
+![Figures](https://img.shields.io/badge/figures-5595-orange)
+![Best/Oral/Spotlight](https://img.shields.io/badge/Best%C2%B7Oral%C2%B7Spotlight-15%C2%B7327%C2%B7669-gold)
 ![Venues](https://img.shields.io/badge/venues-ICLR·ICML·NeurIPS·CVPR·ACL·AAAI-purple)
 ![Years](https://img.shields.io/badge/years-2023--2027-success)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](../../requirements.txt)
@@ -88,15 +88,17 @@ Open a [Suggest a figure](https://github.com/qwdwqfwq/topconf-paper-figure-galle
 
 ## 📊 Coverage
 
+The gallery excludes slides with just one image. The remaining decks let you adjust text, shapes or individual panels. FigureForge Step 2 still searches all 5,705 reference figures.
+
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Figures | Best&nbsp;/&nbsp;Outstanding | Oral | Spotlight | Tier&nbsp;total |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 🟣&nbsp;**ICLR** | 108 | 134 | 274 | 223 | 1000 | **1739** | 6 | 169 | 155 | **330** |
-| 🟢&nbsp;**ICML** | 63 | 131 | 215 | 316 | — | **725** | 7 | 140 | 277 | **424** |
-| 🔴&nbsp;**NeurIPS** | 235 | 358 | 364 | 1000 | — | **1957** | 3 | 40 | 265 | **308** |
-| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 83 | — | **308** | — | — | — | — |
-| 🔵&nbsp;**ACL** | 84 | 73 | 168 | 58 | — | **383** | — | — | — | — |
-| 🟡&nbsp;**AAAI** | 59 | 66 | 139 | 37 | 292 | **593** | — | — | — | — |
-| **Total** | **614** | **826** | **1256** | **1717** | **1292** | **5705** | **16** | **349** | **697** | **1062** |
+| 🟣&nbsp;**ICLR** | 102 | 130 | 261 | 213 | 1000 | **1706** | 6 | 158 | 151 | **315** |
+| 🟢&nbsp;**ICML** | 62 | 128 | 210 | 301 | — | **701** | 6 | 130 | 267 | **403** |
+| 🔴&nbsp;**NeurIPS** | 231 | 346 | 355 | 1000 | — | **1932** | 3 | 39 | 251 | **293** |
+| 🟠&nbsp;**CVPR** | 65 | 64 | 96 | 81 | — | **306** | — | — | — | — |
+| 🔵&nbsp;**ACL** | 83 | 70 | 163 | 54 | — | **370** | — | — | — | — |
+| 🟡&nbsp;**AAAI** | 59 | 66 | 133 | 30 | 292 | **580** | — | — | — | — |
+| **Total** | **602** | **804** | **1218** | **1679** | **1292** | **5595** | **15** | **327** | **669** | **1011** |
 
 The gallery covers 2023–2027. We count each figure once, giving Best / Outstanding priority over Oral or Spotlight. A dash means no data.
 
@@ -152,9 +154,9 @@ This repository contains the gallery. Both FigureForge links open the [online se
 <!--
 ## 🔧 Data pipeline and reproduction
 
-We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We reselected 2,292 figures from AAAI 2027, NeurIPS 2026 and ICLR 2027 for visual quality, graphical richness and verified editable PPT elements. The gallery now contains **5,705 figures**.
+We reviewed all 3,449 thumbnails and checked questionable cases against captions and references in the paper. We replaced or recropped 197 figures, removed 36 entries and changed only the tags on 16 others. We reselected 2,292 figures from AAAI 2027, NeurIPS 2026 and ICLR 2027 for visual quality, graphical richness and verified editable PPT elements. The gallery now contains **5,595 figures**.
 
-Current selected batch: **292 figures from AAAI 2027**, **1,000 from NeurIPS 2026** and **1,000 from ICLR 2027**, totaling **2,292**. The gallery total is **5,705**, counted from [`data/figures.json`](../../data/figures.json). These conference editions are selected collections.
+Current selected batch: **292 figures from AAAI 2027**, **1,000 from NeurIPS 2026** and **1,000 from ICLR 2027**, totaling **2,292**. The gallery total is **5,595**, counted from [`data/figures.json`](../../data/figures.json). These conference editions are selected collections.
 
 See the [methodology](../METHODOLOGY.md), [review script](../../curation/review.py) and [review decisions](../../curation/reviewed.json). The original extraction commands below generate candidates. Run them in a separate checkout because they can overwrite the curated dataset.
 
@@ -200,7 +202,7 @@ Figures belong to their authors and publishers. This repository provides an attr
 <details>
 <summary><strong>🖼️ Curated catalog</strong></summary>
 
-These examples cover 2023–2025. Browse all 5,705 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
+These examples cover 2023–2025. Browse all 5,595 figures in the [live gallery](https://topconf-paper-figure-gallery.cn/).
 
 <br>
 
@@ -209,7 +211,7 @@ These examples cover 2023–2025. Browse all 5,705 figures in the [live gallery]
 
 | <a href="https://openreview.net/forum?id=ApF0dmi1_9K"><img src="../../images/iclr/final/iclr2023-0420.jpg" width="230"></a><br><sub>2023 · <a href="https://openreview.net/forum?id=ApF0dmi1_9K">NTFields: Neural Time Fields for Physics-Informed Robot Motion Planning</a></sub> | <a href="https://openreview.net/forum?id=qU6NIcpaSi-"><img src="../../images/iclr/final/iclr2023-1113.jpg" width="230"></a><br><sub>2023 · <a href="https://openreview.net/forum?id=qU6NIcpaSi-">Learning Heterogeneous Interaction Strengths by Trajectory Prediction with Graph Neural Net…</a></sub> | <a href="https://openreview.net/forum?id=CIj1CVbkpr"><img src="../../images/iclr/final/iclr2024-1909.jpg" width="230"></a><br><sub>2024 · <a href="https://openreview.net/forum?id=CIj1CVbkpr">Online Stabilization of Spiking Neural Networks</a></sub> |
 |---|---|---|
-| <a href="https://openreview.net/forum?id=NxoFmGgWC9"><img src="../../images/iclr/final/iclr2024-1145.jpg" width="230"></a><br><sub>2024 · <a href="https://openreview.net/forum?id=NxoFmGgWC9">Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation</a></sub> | <a href="https://openreview.net/forum?id=Y1r9yCMzeA"><img src="../../images/iclr/final/iclr2025-0844.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=Y1r9yCMzeA">GraphArena: Evaluating and Exploring Large Language Models on Graph Computation</a></sub> | <a href="https://openreview.net/forum?id=vzItLaEoDa"><img src="../../images/iclr/final/iclr2025-1458.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=vzItLaEoDa">Open-World Reinforcement Learning over Long Short-Term Imagination</a></sub> |
+| <a href="https://openreview.net/forum?id=NxoFmGgWC9"><img src="../../images/iclr/final/iclr2024-1145.jpg" width="230"></a><br><sub>2024 · <a href="https://openreview.net/forum?id=NxoFmGgWC9">Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation</a></sub> | <a href="https://openreview.net/forum?id=Lz0XW99tE0"><img src="../../images/iclr/final/iclr2025-0031.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=Lz0XW99tE0">A Periodic Bayesian Flow for Material Generation</a></sub> | <a href="https://openreview.net/forum?id=vzItLaEoDa"><img src="../../images/iclr/final/iclr2025-1458.jpg" width="230"></a><br><sub>2025 · <a href="https://openreview.net/forum?id=vzItLaEoDa">Open-World Reinforcement Learning over Long Short-Term Imagination</a></sub> |
 
 <br>
 
@@ -243,7 +245,7 @@ These examples cover 2023–2025. Browse all 5,705 figures in the [live gallery]
 **ACL**
 
 
-| <a href="https://aclanthology.org/2023.acl-long.421/"><img src="../../images/acl/final/acl2023-2023.acl-long.421.jpg" width="230"></a><br><sub>2023 · <a href="https://aclanthology.org/2023.acl-long.421/">C on FEDE : Contrastive Feature Decomposition for Multimodal Sentiment Analysis</a></sub> | <a href="https://aclanthology.org/2023.findings-acl.508/"><img src="../../images/acl/final/acl2023-2023.findings-acl.508.jpg" width="230"></a><br><sub>2023 · <a href="https://aclanthology.org/2023.findings-acl.508/">Prosody- TTS : Improving Prosody with Masked Autoencoder and Conditional Diffusion Model Fo…</a></sub> | <a href="https://aclanthology.org/2024.findings-acl.155/"><img src="../../images/acl/final/acl2024-2024.findings-acl.155.jpg" width="230"></a><br><sub>2024 · <a href="https://aclanthology.org/2024.findings-acl.155/">DELL : Generating Reactions and Explanations for LLM -Based Misinformation Detection</a></sub> |
+| <a href="https://aclanthology.org/2023.acl-long.421/"><img src="../../images/acl/final/acl2023-2023.acl-long.421.jpg" width="230"></a><br><sub>2023 · <a href="https://aclanthology.org/2023.acl-long.421/">C on FEDE : Contrastive Feature Decomposition for Multimodal Sentiment Analysis</a></sub> | <a href="https://aclanthology.org/2023.findings-acl.508/"><img src="../../images/acl/final/acl2023-2023.findings-acl.508.jpg" width="230"></a><br><sub>2023 · <a href="https://aclanthology.org/2023.findings-acl.508/">Prosody- TTS : Improving Prosody with Masked Autoencoder and Conditional Diffusion Model Fo…</a></sub> | <a href="https://aclanthology.org/2024.acl-long.252/"><img src="../../images/acl/final/acl2024-2024.acl-long.252.jpg" width="230"></a><br><sub>2024 · <a href="https://aclanthology.org/2024.acl-long.252/">One-Shot Learning as Instruction Data Prospector for Large Language Models</a></sub> |
 |---|---|---|
 | <a href="https://aclanthology.org/2024.acl-long.360/"><img src="../../images/acl/final/acl2024-2024.acl-long.360.jpg" width="230"></a><br><sub>2024 · <a href="https://aclanthology.org/2024.acl-long.360/">G rounding GPT : Language Enhanced Multi-modal Grounding Model</a></sub> | <a href="https://aclanthology.org/2025.findings-acl.191/"><img src="../../images/acl/final/acl2025-2025.findings-acl.191.jpg" width="230"></a><br><sub>2025 · <a href="https://aclanthology.org/2025.findings-acl.191/">N eg VQA : Can Vision Language Models Understand Negation?</a></sub> | <a href="https://aclanthology.org/2025.acl-long.859/"><img src="../../images/acl/final/acl2025-2025.acl-long.859.jpg" width="230"></a><br><br><sub>2025 · <a href="https://aclanthology.org/2025.acl-long.859/">A Troublemaker with Contagious Jailbreak Makes Chaos in Honest Towns</a></sub> |
 

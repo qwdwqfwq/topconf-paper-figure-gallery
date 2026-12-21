@@ -10,13 +10,19 @@ The gallery selects one representative figure per paper by reviewing candidate i
 
 ### 三届会议的收录范围 / Coverage
 
-画廊现收录 **5,705 张**，覆盖 2023–2027 年。本轮按画面美观、元素丰富程度和可编辑导出质量重新精选：AAAI 2027 有 292 张、NeurIPS 2026 有 1,000 张、ICLR 2027 有 1,000 张。年份按会议届次统计。每篇最多一张，不限定图号，排除结果图表、样例对比、大段正文、裁切不全和导出失真的图；不足的会议如实列出实际数量。
+画廊现收录 **5,595 张**，覆盖 2023–2027 年。本轮按画面美观、元素丰富程度和可编辑导出质量重新精选：AAAI 2027 有 292 张、NeurIPS 2026 有 1,000 张、ICLR 2027 有 1,000 张。年份按会议届次统计。每篇最多一张，不限定图号，排除结果图表、样例对比、大段正文、裁切不全和导出失真的图；不足的会议如实列出实际数量。
 
 NeurIPS 对照[官方会议目录](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)中的 9,002 篇论文，报告类型沿用目录标记。ICLR 对照[公开决定快照](https://github.com/liwenyu2002/IdeaSense/blob/344f37930b0a6d778583d06aed0a54d6f8b2170a/iclr2027_prospective/iclr2027_official_decisions_2026-12-17.jsonl.gz)及[论文题录](https://github.com/papercopilot/paperlists/blob/main/iclr/iclr2027.json)，仅计明确录用的 10,876 篇。通过标题或摘要匹配 arXiv 公开版本。AAAI 依据作者在 arXiv 上标注的会议归属，暂无可核验的完整名单。收录数仅反映可获取且通过筛查的选图，无法获取全文的论文不计为筛查未通过。
 
 本轮每个入选文件的第 1 页含多个可独立选择和修改的图形、连线、文字或字形轮廓，第 2 页保留原图用于核对。部分照片和渲染素材仍以独立图片对象保留；字形轮廓可编辑形状，但不能直接改字。没有用整图 PPT 代替拆分版本。使用现有原生 PDF 导出器，逐份检查 PPTX 对象结构，并用 Microsoft PowerPoint 打开渲染，剔除明显缺失和失真。可通过 pdf_source、pdf_page、figure_number 及本轮 [选图核验记录](../curation/20261220-editable.json) 回查来源、评分和 SHA-256。
 
-The gallery contains **5,705 figures** from 2023–2027, including 292 from AAAI 2027, 1,000 from NeurIPS 2026 and 1,000 from ICLR 2027. This curation prioritizes visual quality, meaningful graphical richness and verified editable PowerPoint elements. The first slide contains independently selectable objects; the second retains the reference image. Some text is represented by editable glyph outlines and some photographic material remains in separate image objects. Native PDF export and Microsoft PowerPoint rendering checks exclude flattened or visibly distorted conversions. Public-source availability limits coverage; the displayed counts reflect actual selected figures.
+The gallery contains **5,595 figures** from 2023–2027, including 292 from AAAI 2027, 1,000 from NeurIPS 2026 and 1,000 from ICLR 2027. This curation prioritizes visual quality, meaningful graphical richness and verified editable PowerPoint elements. The first slide contains independently selectable objects; the second retains the reference image. Some text is represented by editable glyph outlines and some photographic material remains in separate image objects. Native PDF export and Microsoft PowerPoint rendering checks exclude flattened or visibly distorted conversions. Public-source availability limits coverage; the displayed counts reflect actual selected figures.
+
+### PPT 结构复核 / PowerPoint review
+
+逐页检查 5,705 份 PPT 的图片、文字、形状及组合内对象，撤下 110 份只有一张整页图片的条目。画廊已排除 PPT 中只有一张整图的主图，保留可单独调整文字、形状或分图的版本。FigureForge 步骤二仍可检索全部 5,705 张参考图。
+
+The gallery excludes slides with just one image. The remaining decks let you adjust text, shapes or individual panels. FigureForge Step 2 still searches all 5,705 reference figures.
 
 ### 早期复核 / Review of the 3,449-entry snapshot
 
@@ -218,7 +224,7 @@ v0.6 复核发现 v1 人工底（60 张，旧短编号如 `icml2023-12`）与后
    旧版图片移入 `_local/trash_dups/` 备份，不直接删除。
 3. **重建**：去重后重新生成 `data/figures.json` 和 `assets/figures.js`。
 
-v0.6 的去重结果见[历史版本记录](CHANGELOG.md)。当前[展示清单](../data/figures.json)覆盖 **2023–2027 年**，共 **5,705 张**（ICLR 1,739、ICML 725、NeurIPS 1,957、CVPR 308、ACL 383、AAAI 593）。
+v0.6 的去重结果见[历史版本记录](CHANGELOG.md)。当前[展示清单](../data/figures.json)覆盖 **2023–2027 年**，共 **5,595 张**（ICLR 1,706、ICML 701、NeurIPS 1,932、CVPR 306、ACL 370、AAAI 580）。
 
 ## 6. 复现 / Reproduce
 

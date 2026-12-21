@@ -3264,26 +3264,6 @@
   "h": 460
  },
  {
-  "id": "aaai2025-32622",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "DeMo: Deep Motion Field Consensus with Learnable Kernels for Two-view Correspondence Learning",
-  "authors": [
-   "Yifan Lu",
-   "Jiajun Le",
-   "Zizhuo Li",
-   "Yixuan Yuan",
-   "Jiayi Ma"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2025-32622.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/32622",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/32622/34777",
-  "score": 60.45,
-  "w": 1276,
-  "h": 468
- },
- {
   "id": "aaai2025-32646",
   "venue": "aaai",
   "year": 2025,
@@ -3754,29 +3734,6 @@
   "h": 443
  },
  {
-  "id": "aaai2025-33174",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "SceneX: Procedural Controllable Large-Scale Scene Generation",
-  "authors": [
-   "Mengqi Zhou",
-   "Yuxi Wang",
-   "Jun Hou",
-   "Shougao Zhang",
-   "Yiwei Li",
-   "Chuanchen Luo",
-   "Junran Peng",
-   "Zhaoxiang Zhang"
-  ],
-  "pattern": "pipeline",
-  "image": "images/aaai/final/aaai2025-33174.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33174",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/33174/35329",
-  "score": 54.68,
-  "w": 1280,
-  "h": 582
- },
- {
   "id": "aaai2025-33194",
   "venue": "aaai",
   "year": 2025,
@@ -4021,36 +3978,6 @@
   "h": 610
  },
  {
-  "id": "aaai2025-33348",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "GenAuction: A Generative Auction for Online Advertising",
-  "authors": [
-   "Yuchao Ma",
-   "Ruohan Qian",
-   "Bingzhe Wang",
-   "Qi Qi",
-   "Wenqiang Liu",
-   "Qian Tang",
-   "Zhao Shen",
-   "Wei Zhong",
-   "Bo Shen",
-   "Yixin Su",
-   "Bin Zou",
-   "Wen Yi",
-   "Zhi Guo",
-   "Shuanglong Li",
-   "Lin Liu"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2025-33348.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33348",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/33348/35503",
-  "score": 69.64,
-  "w": 1281,
-  "h": 402
- },
- {
   "id": "aaai2025-33402",
   "venue": "aaai",
   "year": 2025,
@@ -4239,27 +4166,6 @@
   "h": 498
  },
  {
-  "id": "aaai2025-33782",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "VQ4DiT: Efficient Post-Training Vector Quantization for Diffusion Transformers",
-  "authors": [
-   "Juncan Deng",
-   "Shuaiting Li",
-   "Zeyu Wang",
-   "Hong Gu",
-   "Kedong Xu",
-   "Kejie Huang"
-  ],
-  "pattern": "architecture",
-  "image": "images/aaai/final/aaai2025-33782.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33782",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/33782/35937",
-  "score": 66.41,
-  "w": 1270,
-  "h": 500
- },
- {
   "id": "aaai2025-33814",
   "venue": "aaai",
   "year": 2025,
@@ -4384,24 +4290,6 @@
   "score": 84.34,
   "w": 1281,
   "h": 494
- },
- {
-  "id": "aaai2025-33879",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "Geolocation Representation from Large Language Models Are Generic Enhancers for Spatio-Temporal Learning",
-  "authors": [
-   "Junlin He",
-   "Tong Nie",
-   "Wei Ma"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2025-33879.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/33879",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/33879/36034",
-  "score": 50.12,
-  "w": 1015,
-  "h": 461
  },
  {
   "id": "aaai2025-33888",
@@ -5192,27 +5080,6 @@
   "h": 479
  },
  {
-  "id": "aaai2025-34645",
-  "venue": "aaai",
-  "year": 2025,
-  "title": "VCR: A “Cone of Experience” Driven Synthetic Data Generation Framework for Mathematical Reasoning",
-  "authors": [
-   "Sannyuya Liu",
-   "Jintian Feng",
-   "Xiaoxuan Shen",
-   "Shengyingjie Liu",
-   "Qian Wan",
-   "Jianwen Sun"
-  ],
-  "pattern": "framework",
-  "image": "images/aaai/final/aaai2025-34645.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/34645",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/34645/36800",
-  "score": 67.24,
-  "w": 991,
-  "h": 545
- },
- {
   "id": "aaai2025-34650",
   "venue": "aaai",
   "year": 2025,
@@ -5583,28 +5450,6 @@
   "h": 707
  },
  {
-  "id": "aaai2026-37104",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "GROVER: Graph-guided Representation of Omics and Vision with Expert Regulation for Adaptive Spatial Multi-omics Fusion",
-  "authors": [
-   "Yongjun Xiao",
-   "Dian Meng",
-   "Xinlei Huang",
-   "Yanran Liu",
-   "Shiwei Ruan",
-   "Ziyue Qiao",
-   "Xubin Zheng"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2026-37104.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37104",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37104/41066",
-  "score": 62.54,
-  "w": 1280,
-  "h": 628
- },
- {
   "id": "aaai2026-37152",
   "venue": "aaai",
   "year": 2026,
@@ -5711,30 +5556,6 @@
   "h": 403
  },
  {
-  "id": "aaai2026-37248",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "VQAThinker: Exploring Generalizable and Explainable Video Quality Assessment via Reinforcement Learning",
-  "authors": [
-   "Linhan Cao",
-   "Wei Sun",
-   "Weixia Zhang",
-   "Xiangyang Zhu",
-   "Jun Jia",
-   "Kaiwei Zhang",
-   "Dandan Zhu",
-   "Guangtao Zhai",
-   "Xiongkuo Min"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2026-37248.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37248",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37248/41210",
-  "score": 76.85,
-  "w": 1297,
-  "h": 559
- },
- {
   "id": "aaai2026-37258",
   "venue": "aaai",
   "year": 2026,
@@ -5795,26 +5616,6 @@
   "h": 768
  },
  {
-  "id": "aaai2026-37416",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "Understanding Dynamic Scenes in Ego Centric 4D Point Clouds",
-  "authors": [
-   "Junsheng Huang",
-   "Shengyu Hao",
-   "Bo-Cheng Hu",
-   "Hongwei Wang",
-   "Gaoang Wang"
-  ],
-  "pattern": "conceptual",
-  "image": "images/aaai/final/aaai2026-37416.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37416",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37416/41378",
-  "score": 69.93,
-  "w": 1352,
-  "h": 812
- },
- {
   "id": "aaai2026-37464",
   "venue": "aaai",
   "year": 2026,
@@ -5836,30 +5637,6 @@
   "score": 69.75,
   "w": 1281,
   "h": 699
- },
- {
-  "id": "aaai2026-37465",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "Circuit-Think: A Multimodal Reasoning Framework for Automated Circuit-to-Netlist Translation with Trajectory-Guided Reinforcement Learning",
-  "authors": [
-   "Yuqi Jiang",
-   "Yupeng Hu",
-   "Jinyuan Deng",
-   "Xiaotian Qiu",
-   "Yucheng Cui",
-   "Xuyang He",
-   "Ruidong Li",
-   "Qi Sun",
-   "Cheng Zhuo"
-  ],
-  "pattern": "framework",
-  "image": "images/aaai/final/aaai2026-37465.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37465",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37465/41427",
-  "score": 73.28,
-  "w": 1156,
-  "h": 656
  },
  {
   "id": "aaai2026-37480-fig3",
@@ -6021,31 +5798,6 @@
   "h": 728
  },
  {
-  "id": "aaai2026-37781",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "How Foundational Skills Influence VLM-based Embodied Agents: A Native Perspective",
-  "authors": [
-   "Bo Peng",
-   "Pi Bu",
-   "Keyu Pan",
-   "Xinrun Xu",
-   "Yingxiu Zhao",
-   "Miao Chen",
-   "Yang Du",
-   "Lin Li",
-   "Jun Song",
-   "Tong Xu"
-  ],
-  "pattern": "framework",
-  "image": "images/aaai/final/aaai2026-37781.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37781",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37781/41743",
-  "score": 73.63,
-  "w": 1235,
-  "h": 625
- },
- {
   "id": "aaai2026-37844",
   "venue": "aaai",
   "year": 2026,
@@ -6063,28 +5815,6 @@
   "score": 72.84,
   "w": 1296,
   "h": 366
- },
- {
-  "id": "aaai2026-37899",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "Video Spatial Reasoning with Object-Centric 3D Rollout",
-  "authors": [
-   "Haoran Tang",
-   "Meng Cao",
-   "Ruyang Liu",
-   "Xiaoxi Liang",
-   "Linglong Li",
-   "Ge Li",
-   "Xiaodan Liang"
-  ],
-  "pattern": "teaser",
-  "image": "images/aaai/final/aaai2026-37899.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37899",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/37899/41861",
-  "score": 63.76,
-  "w": 1272,
-  "h": 604
  },
  {
   "id": "aaai2026-37929",
@@ -6187,24 +5917,6 @@
   "score": 62.39,
   "w": 1281,
   "h": 492
- },
- {
-  "id": "aaai2026-38008",
-  "venue": "aaai",
-  "year": 2026,
-  "title": "Breaking Task Boundaries: A Unified Model for 3D Medical Image Fusion and Segmentation Guided by Manifold Perspective",
-  "authors": [
-   "Zeyu Wang",
-   "Jiayu Wang",
-   "Haiyu Song"
-  ],
-  "pattern": "conceptual",
-  "image": "images/aaai/final/aaai2026-38008.jpg",
-  "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/38008",
-  "pdf_source": "https://ojs.aaai.org/index.php/AAAI/article/view/38008/41970",
-  "score": 72.6,
-  "w": 1297,
-  "h": 527
  },
  {
   "id": "aaai2026-42415",
@@ -6752,25 +6464,6 @@
   "score": 59.9,
   "w": 1165,
   "h": 630
- },
- {
-  "id": "acl2023-2023.acl-long.634",
-  "venue": "acl",
-  "year": 2023,
-  "title": "A lign S core: Evaluating Factual Consistency with A Unified Alignment Function",
-  "authors": [
-   "Yuheng Zha",
-   "Yichi Yang",
-   "Ruichen Li",
-   "Zhiting Hu"
-  ],
-  "pattern": "taxonomy",
-  "image": "images/acl/final/acl2023-2023.acl-long.634.jpg",
-  "paper": "https://aclanthology.org/2023.acl-long.634/",
-  "pdf_source": "https://aclanthology.org/2023.acl-long.634.pdf",
-  "score": 61.49,
-  "w": 1155,
-  "h": 539
  },
  {
   "id": "acl2023-2023.acl-long.658",
@@ -8169,26 +7862,6 @@
   "source_id": "acl2024-2024.acl-long.457"
  },
  {
-  "id": "acl2024-2024.acl-long.473",
-  "venue": "acl",
-  "year": 2024,
-  "title": "Enhancing Dialogue State Tracking Models through LLM -backed User-Agents Simulation",
-  "authors": [
-   "Xingguang Wang",
-   "Xuxin Cheng",
-   "Juntong Song",
-   "Tong Zhang",
-   "Cheng Niu"
-  ],
-  "pattern": "framework",
-  "image": "images/acl/final/acl2024-2024.acl-long.473.jpg",
-  "paper": "https://aclanthology.org/2024.acl-long.473/",
-  "pdf_source": "https://aclanthology.org/2024.acl-long.473.pdf",
-  "score": 64.05,
-  "w": 1113,
-  "h": 584
- },
- {
   "id": "acl2024-2024.acl-long.489",
   "venue": "acl",
   "year": 2024,
@@ -8635,26 +8308,6 @@
   "h": 426
  },
  {
-  "id": "acl2024-2024.acl-short.27",
-  "venue": "acl",
-  "year": 2024,
-  "title": "Generating Harder Cross-document Event Coreference Resolution Datasets using Metaphoric Paraphrasing",
-  "authors": [
-   "Shafiuddin Rehan Ahmed",
-   "Zhiyong Eric Wang",
-   "George Arthur Baker",
-   "Kevin Stowe",
-   "James H. Martin"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2024-2024.acl-short.27.jpg",
-  "paper": "https://aclanthology.org/2024.acl-short.27/",
-  "pdf_source": "https://aclanthology.org/2024.acl-short.27.pdf",
-  "score": 58.25,
-  "w": 1145,
-  "h": 307
- },
- {
   "id": "acl2024-2024.findings-acl.116",
   "venue": "acl",
   "year": 2024,
@@ -8677,27 +8330,6 @@
   "score": 56.96,
   "w": 1203,
   "h": 487
- },
- {
-  "id": "acl2024-2024.findings-acl.155",
-  "venue": "acl",
-  "year": 2024,
-  "title": "DELL : Generating Reactions and Explanations for LLM -Based Misinformation Detection",
-  "authors": [
-   "Herun Wan",
-   "Shangbin Feng",
-   "Zhaoxuan Tan",
-   "Heng Wang",
-   "Yulia Tsvetkov",
-   "Minnan Luo"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2024-2024.findings-acl.155.jpg",
-  "paper": "https://aclanthology.org/2024.findings-acl.155/",
-  "pdf_source": "https://aclanthology.org/2024.findings-acl.155.pdf",
-  "score": 79.86,
-  "w": 1166,
-  "h": 484
  },
  {
   "id": "acl2024-2024.findings-acl.176",
@@ -10347,25 +9979,6 @@
   "h": 473
  },
  {
-  "id": "acl2025-2025.acl-long.30",
-  "venue": "acl",
-  "year": 2025,
-  "title": "H otel M atch- LLM : Joint Multi-Task Training of Small and Large Language Models for Efficient Multimodal Hotel Retrieval",
-  "authors": [
-   "Arian Askari",
-   "Emmanouil Stergiadis",
-   "Ilya Gusev",
-   "Moran Beladev"
-  ],
-  "pattern": "pipeline",
-  "image": "images/acl/final/acl2025-2025.acl-long.30.jpg",
-  "paper": "https://aclanthology.org/2025.acl-long.30/",
-  "pdf_source": "https://aclanthology.org/2025.acl-long.30.pdf",
-  "score": 62.62,
-  "w": 1173,
-  "h": 489
- },
- {
   "id": "acl2025-2025.acl-long.332",
   "venue": "acl",
   "year": 2025,
@@ -11102,27 +10715,6 @@
   "h": 279
  },
  {
-  "id": "acl2025-2025.acl-short.10",
-  "venue": "acl",
-  "year": 2025,
-  "title": "BQA : Body Language Question Answering Dataset for Video Large Language Models",
-  "authors": [
-   "Shintaro Ozaki",
-   "Kazuki Hayashi",
-   "Miyu Oba",
-   "Yusuke Sakai",
-   "Hidetaka Kamigaito",
-   "Taro Watanabe"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2025-2025.acl-short.10.jpg",
-  "paper": "https://aclanthology.org/2025.acl-short.10/",
-  "pdf_source": "https://aclanthology.org/2025.acl-short.10.pdf",
-  "score": 68.46,
-  "w": 1118,
-  "h": 382
- },
- {
   "id": "acl2025-2025.acl-short.87",
   "venue": "acl",
   "year": 2025,
@@ -11362,26 +10954,6 @@
   "score": 50.32,
   "w": 1132,
   "h": 603
- },
- {
-  "id": "acl2025-2025.findings-acl.1110",
-  "venue": "acl",
-  "year": 2025,
-  "title": "T ag R outer: Learning Route to LLM s through Tags for Open-Domain Text Generation Tasks",
-  "authors": [
-   "Zhou Chen",
-   "Zhiqiang Wei",
-   "Yuqi Bai",
-   "Xue Xiong",
-   "Jianmin Wu"
-  ],
-  "pattern": "pipeline",
-  "image": "images/acl/final/acl2025-2025.findings-acl.1110.jpg",
-  "paper": "https://aclanthology.org/2025.findings-acl.1110/",
-  "pdf_source": "https://aclanthology.org/2025.findings-acl.1110.pdf",
-  "score": 68.89,
-  "w": 1138,
-  "h": 518
  },
  {
   "id": "acl2025-2025.findings-acl.1113",
@@ -12719,27 +12291,6 @@
   "h": 656
  },
  {
-  "id": "acl2025-2025.findings-acl.745",
-  "venue": "acl",
-  "year": 2025,
-  "title": "S emantic C amo: Jailbreaking Large Language Models through Semantic Camouflage",
-  "authors": [
-   "Jihui Yan",
-   "Xiaocui Yang",
-   "Daling Wang",
-   "Shi Feng",
-   "Yifei Zhang",
-   "Yinzhi Zhao"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2025-2025.findings-acl.745.jpg",
-  "paper": "https://aclanthology.org/2025.findings-acl.745/",
-  "pdf_source": "https://aclanthology.org/2025.findings-acl.745.pdf",
-  "score": 60.85,
-  "w": 1013,
-  "h": 395
- },
- {
   "id": "acl2025-2025.findings-acl.750",
   "venue": "acl",
   "year": 2025,
@@ -13047,27 +12598,6 @@
   "score": 52.61,
   "w": 1145,
   "h": 338
- },
- {
-  "id": "acl2025-2025.findings-acl.94",
-  "venue": "acl",
-  "year": 2025,
-  "title": "Event Pattern-Instance Graph: A Multi-Round Role Representation Learning Strategy for Document-Level Event Argument Extraction",
-  "authors": [
-   "Qizhi Wan",
-   "Tao Liu",
-   "Changxuan Wan",
-   "Rong Hu",
-   "Keli Xiao",
-   "Yuxin Shuai"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2025-2025.findings-acl.94.jpg",
-  "paper": "https://aclanthology.org/2025.findings-acl.94/",
-  "pdf_source": "https://aclanthology.org/2025.findings-acl.94.pdf",
-  "score": 59.05,
-  "w": 976,
-  "h": 461
  },
  {
   "id": "acl2025-2025.findings-acl.952",
@@ -13566,28 +13096,6 @@
   "h": 807
  },
  {
-  "id": "acl2026-2026.acl-long.406",
-  "venue": "acl",
-  "year": 2026,
-  "title": "Visual Attention Reasoning via Hierarchical Search and Self-Verification",
-  "authors": [
-   "Wei Cai",
-   "Jian Zhao",
-   "Yuchen Yuan",
-   "Tianle Zhang",
-   "Ming Zhu",
-   "Haichuan Tang",
-   "Xuelong Li"
-  ],
-  "pattern": "architecture",
-  "image": "images/acl/final/acl2026-2026.acl-long.406.jpg",
-  "paper": "https://aclanthology.org/2026.acl-long.406/",
-  "pdf_source": "https://aclanthology.org/2026.acl-long.406.pdf",
-  "score": 68.75,
-  "w": 1144,
-  "h": 562
- },
- {
   "id": "acl2026-2026.acl-long.414",
   "venue": "acl",
   "year": 2026,
@@ -13966,30 +13474,6 @@
   "h": 488
  },
  {
-  "id": "acl2026-2026.findings-acl.1601",
-  "venue": "acl",
-  "year": 2026,
-  "title": "Dialectical Structured Reasoning for Explainable Multimodal Fake News Detection",
-  "authors": [
-   "Ruichao Yang",
-   "Yufan Bian",
-   "Wei Gao",
-   "Bo-Wen Zhang",
-   "Jing Ma",
-   "Hongzhan Lin",
-   "Ziyang Luo",
-   "Xiaobin Zhu",
-   "Xu-Cheng Yin"
-  ],
-  "pattern": "teaser",
-  "image": "images/acl/final/acl2026-2026.findings-acl.1601.jpg",
-  "paper": "https://aclanthology.org/2026.findings-acl.1601/",
-  "pdf_source": "https://aclanthology.org/2026.findings-acl.1601.pdf",
-  "score": 71.57,
-  "w": 1098,
-  "h": 606
- },
- {
   "id": "acl2026-2026.findings-acl.1765",
   "venue": "acl",
   "year": 2026,
@@ -14196,36 +13680,6 @@
   "h": 367
  },
  {
-  "id": "acl2026-2026.findings-acl.391-fig3",
-  "venue": "acl",
-  "year": 2026,
-  "title": "R eason R ec: A Reasoning-Augmented Multimodal Agent for Unified Recommendation",
-  "authors": [
-   "Yihua Zhang",
-   "Mingfu Liang",
-   "Jiyan Yang",
-   "Rong Jin",
-   "Wen-Yen Chen",
-   "Yiping Han",
-   "Huayu Li",
-   "Buyun Zhang",
-   "Liang Luo",
-   "Luke Simon",
-   "Sijia Liu",
-   "Tianlong Chen",
-   "Xi Liu"
-  ],
-  "pattern": "pipeline",
-  "image": "images/acl/final/acl2026-2026.findings-acl.391-fig3.jpg",
-  "paper": "https://aclanthology.org/2026.findings-acl.391/",
-  "pdf_source": "https://aclanthology.org/2026.findings-acl.391.pdf",
-  "w": 1501,
-  "h": 1212,
-  "pdf_page": 4,
-  "figure_number": 3,
-  "source_id": "acl2026-2026.findings-acl.391"
- },
- {
   "id": "acl2026-2026.findings-acl.397",
   "venue": "acl",
   "year": 2026,
@@ -14255,23 +13709,6 @@
   "score": 78.85,
   "w": 1360,
   "h": 651
- },
- {
-  "id": "acl2026-2026.findings-acl.412",
-  "venue": "acl",
-  "year": 2026,
-  "title": "SPASM : Stable Persona-driven Agent Simulation for Multi-turn Dialogue Generation",
-  "authors": [
-   "Han Luo",
-   "Guy Laban"
-  ],
-  "pattern": "framework",
-  "image": "images/acl/final/acl2026-2026.findings-acl.412.jpg",
-  "paper": "https://aclanthology.org/2026.findings-acl.412/",
-  "pdf_source": "https://aclanthology.org/2026.findings-acl.412.pdf",
-  "score": 76.65,
-  "w": 1155,
-  "h": 716
  },
  {
   "id": "acl2026-2026.findings-acl.538",
@@ -21686,40 +21123,6 @@
   "h": 528
  },
  {
-  "id": "cvpr2026-Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper",
-  "venue": "cvpr",
-  "year": 2026,
-  "title": "CI-VID: A Coherent Interleaved Text-Video Dataset",
-  "authors": [
-   "Yiming Ju",
-   "Jijin Hu",
-   "Zhengxiong Luo",
-   "Haoge Deng",
-   "hanyu Zhao",
-   "Li Du",
-   "Wenbo Xiao",
-   "Chengwei Wu",
-   "Donglin Hao",
-   "Xinlong Wang",
-   "Tengfei Pan",
-   "Zihui Wang",
-   "Yuhang Fu",
-   "Mengmeng Du",
-   "Zhimin Yuan",
-   "Yachen Liu",
-   "Weisheng Liao",
-   "Kaiyu Wang",
-   "Zheng Wang"
-  ],
-  "pattern": "teaser",
-  "image": "images/cvpr/final/cvpr2026-Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper.jpg",
-  "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper.html",
-  "pdf_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper.pdf",
-  "score": 70.43,
-  "w": 1299,
-  "h": 510
- },
- {
   "id": "cvpr2026-Ke_PixDLM_A_Dual-Path_Multimodal_Language_Model_for_UAV_Reasoning_Segmentation_CVPR_2026_paper",
   "venue": "cvpr",
   "year": 2026,
@@ -21838,35 +21241,6 @@
   "score": 62.83,
   "w": 1263,
   "h": 466
- },
- {
-  "id": "cvpr2026-Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper",
-  "venue": "cvpr",
-  "year": 2026,
-  "title": "Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning",
-  "authors": [
-   "Jaekyun Ko",
-   "Dongjin Kim",
-   "Soomin Lee",
-   "Guanghui Wang",
-   "Tae Hyun Kim",
-   "Yixin Fan",
-   "Zhao He",
-   "Yuxin Hou",
-   "Changhua Zhou",
-   "Zihao Liu",
-   "Peng Wang",
-   "Chenglong Lu",
-   "Xu Zhang",
-   "Wei Wang"
-  ],
-  "pattern": "pipeline",
-  "image": "images/cvpr/final/cvpr2026-Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.jpg",
-  "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.html",
-  "pdf_source": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ko_Diffusion-Based_sRGB_Real_Noise_Generation_via_Prompt-Driven_Noise_Representation_Learning_CVPR_2026_paper.pdf",
-  "score": 71.72,
-  "w": 1258,
-  "h": 355
  },
  {
   "id": "cvpr2026-Kondic_ChartNet_A_Million-Scale_High-Quality_Multimodal_Dataset_for_Robust_Chart_Understanding_CVPR_2026_paper",
@@ -22874,25 +22248,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "iclr2023-0099",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "Contextual Image Masking Modeling via Synergized Contrasting without View Augmentation for Faster and Better Visual Pretraining",
-  "authors": [
-   "Shaofeng Zhang",
-   "Feng Zhu",
-   "Rui Zhao",
-   "Junchi Yan"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2023-0099.jpg",
-  "paper": "https://openreview.net/forum?id=A3sgyt4HWp",
-  "pdf_source": "https://openreview.net/pdf?id=A3sgyt4HWp",
-  "score": 64.44,
-  "w": 851,
-  "h": 341
- },
- {
   "id": "iclr2023-0100",
   "venue": "iclr",
   "year": 2023,
@@ -22996,25 +22351,6 @@
   "score": 48.62,
   "w": 1010,
   "h": 260
- },
- {
-  "id": "iclr2023-0168",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "Dual Algorithmic Reasoning",
-  "authors": [
-   "Danilo Numeroso",
-   "Davide Bacciu",
-   "Petar Veličković"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2023-0168.jpg",
-  "paper": "https://openreview.net/forum?id=hhvkdRdWt1F",
-  "pdf_source": "https://openreview.net/pdf?id=hhvkdRdWt1F",
-  "score": 13.87,
-  "w": 862,
-  "h": 238,
-  "tier": "spotlight"
  },
  {
   "id": "iclr2023-0183",
@@ -23639,35 +22975,6 @@
   "h": 456
  },
  {
-  "id": "iclr2023-0537",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "Socratic Models: Composing Zero-Shot Multimodal Reasoning with Language",
-  "authors": [
-   "Andy Zeng",
-   "Maria Attarian",
-   "brian ichter",
-   "Krzysztof Marcin Choromanski",
-   "Adrian Wong",
-   "Stefan Welker",
-   "Federico Tombari",
-   "Aveek Purohit",
-   "Michael S Ryoo",
-   "Vikas Sindhwani",
-   "Johnny Lee",
-   "Vincent Vanhoucke",
-   "Pete Florence"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2023-0537.jpg",
-  "paper": "https://openreview.net/forum?id=G2Q2Mh3avow",
-  "pdf_source": "https://openreview.net/pdf?id=G2Q2Mh3avow",
-  "score": 0.26,
-  "w": 515,
-  "h": 411,
-  "tier": "spotlight"
- },
- {
   "id": "iclr2023-0550",
   "venue": "iclr",
   "year": 2023,
@@ -24044,28 +23351,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "iclr2023-0737",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "AutoGT: Automated Graph Transformer Architecture Search",
-  "authors": [
-   "Zizhao Zhang",
-   "Xin Wang",
-   "Chaoyu Guan",
-   "Ziwei Zhang",
-   "Haoyang Li",
-   "Wenwu Zhu"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2023-0737.jpg",
-  "paper": "https://openreview.net/forum?id=GcM7qfl5zY",
-  "pdf_source": "https://openreview.net/pdf?id=GcM7qfl5zY",
-  "score": 53.69,
-  "w": 528,
-  "h": 453,
-  "tier": "oral"
- },
- {
   "id": "iclr2023-0762",
   "venue": "iclr",
   "year": 2023,
@@ -24122,23 +23407,6 @@
   "score": 60.08,
   "w": 982,
   "h": 271
- },
- {
-  "id": "iclr2023-0773",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "BSTT: A Bayesian Spatial-Temporal Transformer for Sleep Staging",
-  "authors": [
-   "Yuchen Liu",
-   "Ziyu Jia"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2023-0773.jpg",
-  "paper": "https://openreview.net/forum?id=ZxdkjTgK_Dl",
-  "pdf_source": "https://openreview.net/pdf?id=ZxdkjTgK_Dl",
-  "score": 60.37,
-  "w": 790,
-  "h": 518
  },
  {
   "id": "iclr2023-0789",
@@ -24976,25 +24244,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "iclr2023-1481",
-  "venue": "iclr",
-  "year": 2023,
-  "title": "Temporal Domain Generalization with Drift-Aware Dynamic Neural Networks",
-  "authors": [
-   "Guangji Bai",
-   "Chen Ling",
-   "Liang Zhao"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2023-1481.jpg",
-  "paper": "https://openreview.net/forum?id=sWOsRj4nT1n",
-  "pdf_source": "https://openreview.net/pdf?id=sWOsRj4nT1n",
-  "score": 20.75,
-  "w": 1002,
-  "h": 323,
-  "tier": "oral"
- },
- {
   "id": "iclr2023-1546",
   "venue": "iclr",
   "year": 2023,
@@ -25502,25 +24751,6 @@
   "h": 346
  },
  {
-  "id": "iclr2024-0235",
-  "venue": "iclr",
-  "year": 2024,
-  "title": "Denoising Diffusion via Image-Based Rendering",
-  "authors": [
-   "Titas Anciukevičius",
-   "Fabian Manhardt",
-   "Federico Tombari",
-   "Paul Henderson"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2024-0235.jpg",
-  "paper": "https://openreview.net/forum?id=1JbsdayvhO",
-  "pdf_source": "https://openreview.net/pdf?id=1JbsdayvhO",
-  "score": 63.81,
-  "w": 653,
-  "h": 357
- },
- {
   "id": "iclr2024-0240",
   "venue": "iclr",
   "year": 2024,
@@ -25734,26 +24964,6 @@
   "score": 72.91,
   "w": 993,
   "h": 549
- },
- {
-  "id": "iclr2024-0407",
-  "venue": "iclr",
-  "year": 2024,
-  "title": "Geometrically Aligned Transfer Encoder for Inductive Transfer in Regression Tasks",
-  "authors": [
-   "Sung Moon Ko",
-   "Sumin Lee",
-   "Dae-Woong Jeong",
-   "Woohyung Lim",
-   "Sehui Han"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2024-0407.jpg",
-  "paper": "https://openreview.net/forum?id=3z60EWfh1p",
-  "pdf_source": "https://openreview.net/pdf?id=3z60EWfh1p",
-  "score": 51.18,
-  "w": 804,
-  "h": 393
  },
  {
   "id": "iclr2024-0424",
@@ -26620,25 +25830,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "iclr2024-0858",
-  "venue": "iclr",
-  "year": 2024,
-  "title": "Raidar: geneRative AI Detection viA Rewriting",
-  "authors": [
-   "Chengzhi Mao",
-   "Carl Vondrick",
-   "Hao Wang",
-   "Junfeng Yang"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2024-0858.jpg",
-  "paper": "https://openreview.net/forum?id=bQWE2UqXmf",
-  "pdf_source": "https://openreview.net/pdf?id=bQWE2UqXmf",
-  "score": 56.65,
-  "w": 1002,
-  "h": 263
- },
- {
   "id": "iclr2024-0861-fig1",
   "venue": "iclr",
   "year": 2024,
@@ -27079,27 +26270,6 @@
   "score": 53.53,
   "w": 1003,
   "h": 302
- },
- {
-  "id": "iclr2024-1087",
-  "venue": "iclr",
-  "year": 2024,
-  "title": "Towards LLM4QPE: Unsupervised Pretraining of Quantum Property Estimation and A Benchmark",
-  "authors": [
-   "Yehui Tang",
-   "Hao Xiong",
-   "Nianzu Yang",
-   "Tailong Xiao",
-   "Junchi Yan"
-  ],
-  "pattern": "taxonomy",
-  "image": "images/iclr/final/iclr2024-1087.jpg",
-  "paper": "https://openreview.net/forum?id=vrBVFXwAmi",
-  "pdf_source": "https://openreview.net/pdf?id=vrBVFXwAmi",
-  "score": 66.86,
-  "w": 986,
-  "h": 400,
-  "tier": "spotlight"
  },
  {
   "id": "iclr2024-1103",
@@ -28971,26 +28141,6 @@
   "h": 423
  },
  {
-  "id": "iclr2025-0411",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Cross-Modal Safety Mechanism Transfer in Large Vision-Language Models",
-  "authors": [
-   "Shicheng Xu",
-   "Liang Pang",
-   "Yunchang Zhu",
-   "Huawei Shen",
-   "Xueqi Cheng"
-  ],
-  "pattern": "conceptual",
-  "image": "images/iclr/final/iclr2025-0411.jpg",
-  "paper": "https://openreview.net/forum?id=45rvZkJbuX",
-  "pdf_source": "https://openreview.net/pdf?id=45rvZkJbuX",
-  "score": 54.72,
-  "w": 1100,
-  "h": 341
- },
- {
   "id": "iclr2025-0429",
   "venue": "iclr",
   "year": 2025,
@@ -29271,24 +28421,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "iclr2025-0517",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Discovering Clone Negatives via Adaptive Contrastive Learning for Image-Text Matching",
-  "authors": [
-   "Renjie Pan",
-   "Jihao Dong",
-   "Hua Yang"
-  ],
-  "pattern": "conceptual",
-  "image": "images/iclr/final/iclr2025-0517.jpg",
-  "paper": "https://openreview.net/forum?id=My9MBsO41H",
-  "pdf_source": "https://openreview.net/pdf?id=My9MBsO41H",
-  "score": 70.01,
-  "w": 1011,
-  "h": 280
- },
- {
   "id": "iclr2025-0521",
   "venue": "iclr",
   "year": 2025,
@@ -29412,26 +28544,6 @@
   "w": 1010,
   "h": 283,
   "tier": "oral"
- },
- {
-  "id": "iclr2025-0556",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Dobi-SVD: Differentiable SVD for LLM Compression and Some New Perspectives",
-  "authors": [
-   "Wang Qinsi",
-   "Jinghan Ke",
-   "Masayoshi Tomizuka",
-   "Kurt Keutzer",
-   "Chenfeng Xu"
-  ],
-  "pattern": "conceptual",
-  "image": "images/iclr/final/iclr2025-0556.jpg",
-  "paper": "https://openreview.net/forum?id=kws76i5XB8",
-  "pdf_source": "https://openreview.net/pdf?id=kws76i5XB8",
-  "score": 61.2,
-  "w": 1156,
-  "h": 545
  },
  {
   "id": "iclr2025-0567",
@@ -29847,26 +28959,6 @@
   "score": 63.47,
   "w": 1010,
   "h": 469
- },
- {
-  "id": "iclr2025-0844",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "GraphArena: Evaluating and Exploring Large Language Models on Graph Computation",
-  "authors": [
-   "Jianheng Tang",
-   "Qifan Zhang",
-   "Yuhan Li",
-   "Nuo Chen",
-   "Jia Li"
-  ],
-  "pattern": "taxonomy",
-  "image": "images/iclr/final/iclr2025-0844.jpg",
-  "paper": "https://openreview.net/forum?id=Y1r9yCMzeA",
-  "pdf_source": "https://openreview.net/pdf?id=Y1r9yCMzeA",
-  "score": 80.08,
-  "w": 1011,
-  "h": 1131
  },
  {
   "id": "iclr2025-0847",
@@ -30301,30 +29393,6 @@
   "h": 453
  },
  {
-  "id": "iclr2025-1038",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Knowledge Graph Finetuning Enhances Knowledge Manipulation in Large Language Models",
-  "authors": [
-   "Hanzhu Chen",
-   "Xu Shen",
-   "Jie Wang",
-   "Zehao Wang",
-   "Qitan Lv",
-   "Junjie He",
-   "Rong Wu",
-   "Feng Wu",
-   "Jieping Ye"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-1038.jpg",
-  "paper": "https://openreview.net/forum?id=oMFOKjwaRS",
-  "pdf_source": "https://openreview.net/pdf?id=oMFOKjwaRS",
-  "score": 46.27,
-  "w": 1006,
-  "h": 493
- },
- {
   "id": "iclr2025-1040",
   "venue": "iclr",
   "year": 2025,
@@ -30432,32 +29500,6 @@
   "score": 63.0,
   "w": 912,
   "h": 571
- },
- {
-  "id": "iclr2025-1088",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Learning Diverse Attacks on Large Language Models for Robust Red-Teaming and Safety Tuning",
-  "authors": [
-   "Seanie Lee",
-   "Minsu Kim",
-   "Lynn Cherif",
-   "David Dobre",
-   "Juho Lee",
-   "Sung Ju Hwang",
-   "Kenji Kawaguchi",
-   "Gauthier Gidel",
-   "Yoshua Bengio",
-   "Esmeralda S. Whitammer",
-   "Moksh Jain"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-1088.jpg",
-  "paper": "https://openreview.net/forum?id=1mXufFuv95",
-  "pdf_source": "https://openreview.net/pdf?id=1mXufFuv95",
-  "score": 46.92,
-  "w": 1008,
-  "h": 265
  },
  {
   "id": "iclr2025-1146",
@@ -31344,31 +30386,6 @@
   "tier": "oral"
  },
  {
-  "id": "iclr2025-1462",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?",
-  "authors": [
-   "Junjielong Xu",
-   "Qinan Zhang",
-   "Zhiqing Zhong",
-   "Shilin He",
-   "Chaoyun Zhang",
-   "Qingwei Lin",
-   "Dan Pei",
-   "Pinjia He",
-   "Dongmei Zhang",
-   "Qi Zhang"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-1462.jpg",
-  "paper": "https://openreview.net/forum?id=M4qNIzQYpd",
-  "pdf_source": "https://openreview.net/pdf?id=M4qNIzQYpd",
-  "score": 62.65,
-  "w": 1019,
-  "h": 284
- },
- {
   "id": "iclr2025-1470",
   "venue": "iclr",
   "year": 2025,
@@ -31645,24 +30662,6 @@
   "w": 1010,
   "h": 332,
   "tier": "oral"
- },
- {
-  "id": "iclr2025-1601",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Q-SFT: Q-Learning for Language Models via Supervised Fine-Tuning",
-  "authors": [
-   "Joey Hong",
-   "Anca Dragan",
-   "Sergey Levine"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-1601.jpg",
-  "paper": "https://openreview.net/forum?id=v4MTnPiYXY",
-  "pdf_source": "https://openreview.net/pdf?id=v4MTnPiYXY",
-  "score": 71.0,
-  "w": 814,
-  "h": 530
  },
  {
   "id": "iclr2025-1610",
@@ -32121,28 +31120,6 @@
   "score": 64.18,
   "w": 1002,
   "h": 392
- },
- {
-  "id": "iclr2025-1753",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Sample then Identify: A General Framework for Risk Control and Assessment in Multimodal Large Language Models",
-  "authors": [
-   "Qingni Wang",
-   "Tiantian Geng",
-   "Zhiyuan Wang",
-   "Teng Wang",
-   "Bo Fu",
-   "Feng Zheng"
-  ],
-  "pattern": "framework",
-  "image": "images/iclr/final/iclr2025-1753.jpg",
-  "paper": "https://openreview.net/forum?id=9WYMDgxDac",
-  "pdf_source": "https://openreview.net/pdf?id=9WYMDgxDac",
-  "score": 26.36,
-  "w": 1010,
-  "h": 489,
-  "tier": "spotlight"
  },
  {
   "id": "iclr2025-1766",
@@ -33031,30 +32008,6 @@
   "h": 402
  },
  {
-  "id": "iclr2025-2171",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Unveiling the Magic of Code Reasoning through Hypothesis Decomposition and Amendment",
-  "authors": [
-   "Yuze Zhao",
-   "Tianyun Ji",
-   "Wenjun Feng",
-   "Zhenya Huang",
-   "Qi Liu",
-   "Zhiding Liu",
-   "Yixiao Ma",
-   "Kai Zhang",
-   "Enhong Chen"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-2171.jpg",
-  "paper": "https://openreview.net/forum?id=kN25ggeq1J",
-  "pdf_source": "https://openreview.net/pdf?id=kN25ggeq1J",
-  "score": 63.17,
-  "w": 1011,
-  "h": 419
- },
- {
   "id": "iclr2025-2180",
   "venue": "iclr",
   "year": 2025,
@@ -33558,26 +32511,6 @@
   "source_id": "iclr2025-2964"
  },
  {
-  "id": "iclr2025-3008",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Learning to Discover Regulatory Elements for Gene Expression Prediction",
-  "authors": [
-   "Xingyu Su",
-   "Haiyang Yu",
-   "Degui Zhi",
-   "Shuiwang Ji"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-3008.jpg",
-  "paper": "https://openreview.net/forum?id=Mfnh1Sqdwf",
-  "pdf_source": "https://openreview.net/pdf?id=Mfnh1Sqdwf",
-  "score": 10.74,
-  "w": 862,
-  "h": 427,
-  "tier": "oral"
- },
- {
   "id": "iclr2025-3023",
   "venue": "iclr",
   "year": 2025,
@@ -33598,25 +32531,6 @@
   "w": 912,
   "h": 436,
   "tier": "spotlight"
- },
- {
-  "id": "iclr2025-3100",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "MIND over Body: Adaptive Thinking using Dynamic Computation",
-  "authors": [
-   "Mrinal Mathur",
-   "Barak A. Pearlmutter",
-   "Sergey M. Plis"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2025-3100.jpg",
-  "paper": "https://openreview.net/forum?id=EjJGND0m1x",
-  "pdf_source": "https://openreview.net/pdf?id=EjJGND0m1x",
-  "score": 49.71,
-  "w": 586,
-  "h": 568,
-  "tier": "oral"
  },
  {
   "id": "iclr2025-3124",
@@ -33704,30 +32618,6 @@
   "w": 716,
   "h": 309,
   "tier": "spotlight"
- },
- {
-  "id": "iclr2025-3276",
-  "venue": "iclr",
-  "year": 2025,
-  "title": "Population Transformer: Learning Population-level Representations of Neural Activity",
-  "authors": [
-   "Geeling Chau",
-   "Christopher Wang",
-   "Sabera J Talukder",
-   "Vighnesh Subramaniam",
-   "Saraswati Soedarmadji",
-   "Yisong Yue",
-   "Boris Katz",
-   "Andrei Barbu"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2025-3276.jpg",
-  "paper": "https://openreview.net/forum?id=FVuqJt3c4L",
-  "pdf_source": "https://openreview.net/pdf?id=FVuqJt3c4L",
-  "score": 24.16,
-  "w": 912,
-  "h": 650,
-  "tier": "oral"
  },
  {
   "id": "iclr2025-3313",
@@ -34239,28 +33129,6 @@
   "tier": "oral"
  },
  {
-  "id": "iclr2026-0029",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series",
-  "authors": [
-   "Guoqi Yu",
-   "Juncheng Wang",
-   "Chen Yang",
-   "Jing Qin",
-   "Angelica I Aviles-Rivero",
-   "Shujun Wang"
-  ],
-  "pattern": "architecture",
-  "image": "images/iclr/final/iclr2026-0029.jpg",
-  "paper": "https://openreview.net/forum?id=oZJFY2BQt2",
-  "pdf_source": "https://openreview.net/pdf/bc6c632390e51eb2408e9bdc9b4c2bab037a8a4b.pdf",
-  "score": 24.63,
-  "w": 1010,
-  "h": 320,
-  "tier": "oral"
- },
- {
   "id": "iclr2026-0030",
   "venue": "iclr",
   "year": 2026,
@@ -34403,28 +33271,6 @@
   "score": 29.2,
   "w": 1011,
   "h": 572,
-  "tier": "oral"
- },
- {
-  "id": "iclr2026-0044",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "EmotionThinker: Prosody-Aware Reinforcement Learning for Explainable Speech Emotion Reasoning",
-  "authors": [
-   "Dingdong WANG",
-   "Shujie LIU",
-   "Tianhua Zhang",
-   "Youjun Chen",
-   "Jinyu Li",
-   "Helen M. Meng"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0044.jpg",
-  "paper": "https://openreview.net/forum?id=wbttgzp7MT",
-  "pdf_source": "https://openreview.net/pdf/ab5f1c03deb21bc6cdd960f7a8a3fbc688626eaa.pdf",
-  "score": 59.87,
-  "w": 1011,
-  "h": 350,
   "tier": "oral"
  },
  {
@@ -35234,32 +34080,6 @@
   "tier": "oral"
  },
  {
-  "id": "iclr2026-0113",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "MomaGraph: State-Aware Unified Scene Graphs with Vision-Language Models for Embodied Task Planning",
-  "authors": [
-   "Yuanchen Ju",
-   "Yongyuan Liang",
-   "Yen-Jen Wang",
-   "Gireesh Nandiraju",
-   "Yuanliang Ju",
-   "Seungjae Lee",
-   "Qiao Gu",
-   "Elvis Hsieh",
-   "Furong Huang",
-   "Koushil Sreenath"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0113.jpg",
-  "paper": "https://openreview.net/forum?id=3eTr9dGwJv",
-  "pdf_source": "https://openreview.net/pdf/3f888689e829f4172ae97d1dfac5f1b62ddb30c3.pdf",
-  "score": 26.82,
-  "w": 1010,
-  "h": 381,
-  "tier": "oral"
- },
- {
   "id": "iclr2026-0114",
   "venue": "iclr",
   "year": 2026,
@@ -35517,29 +34337,6 @@
   "score": 57.96,
   "w": 1059,
   "h": 655,
-  "tier": "oral"
- },
- {
-  "id": "iclr2026-0130",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype",
-  "authors": [
-   "Guanjun Wang",
-   "Binwu Wang",
-   "Jiaming Ma",
-   "Zhengyang Zhou",
-   "Pengkun Wang",
-   "Xu Wang",
-   "Yang Wang"
-  ],
-  "pattern": "framework",
-  "image": "images/iclr/final/iclr2026-0130.jpg",
-  "paper": "https://openreview.net/forum?id=MraQM41SNS",
-  "pdf_source": "https://openreview.net/pdf/c625c5e020d2a9bbce1f19a89aafcc070c172014.pdf",
-  "score": 83.32,
-  "w": 1015,
-  "h": 563,
   "tier": "oral"
  },
  {
@@ -35839,30 +34636,6 @@
   "score": 55.18,
   "w": 962,
   "h": 435,
-  "tier": "oral"
- },
- {
-  "id": "iclr2026-0156",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "RAIN-Merging: A Gradient-Free Method to Enhance Instruction Following in Large Reasoning Models with Preserved Thinking Format",
-  "authors": [
-   "Zhehao Huang",
-   "Yuhang Liu",
-   "Baijiong Lin",
-   "Yixin Lou",
-   "Zhengbao He",
-   "Hanling Tian",
-   "Tao Li",
-   "Xiaolin Huang"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0156.jpg",
-  "paper": "https://openreview.net/forum?id=PO2iULmu5e",
-  "pdf_source": "https://openreview.net/pdf/f80a7eb224c1f77721d3e254732a51e7ebf01304.pdf",
-  "score": 29.3,
-  "w": 1011,
-  "h": 556,
   "tier": "oral"
  },
  {
@@ -36598,35 +35371,6 @@
   "tier": "oral"
  },
  {
-  "id": "iclr2026-0212",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "VibeVoice: Expressive Podcast Generation with Next-Token Diffusion",
-  "authors": [
-   "Zhiliang Peng",
-   "Jianwei Yu",
-   "Wenhui Wang",
-   "Yaoyao Chang",
-   "Yutao Sun",
-   "Li Dong",
-   "Yi Zhu",
-   "Weijiang Xu",
-   "Hangbo Bao",
-   "Zehua Wang",
-   "Shaohan Huang",
-   "Yan Xia",
-   "Furu Wei"
-  ],
-  "pattern": "pipeline",
-  "image": "images/iclr/final/iclr2026-0212.jpg",
-  "paper": "https://openreview.net/forum?id=FihSkzyxdv",
-  "pdf_source": "https://openreview.net/pdf/d714a618b7e734ac60c3c083956a2017ed47e54c.pdf",
-  "score": 52.24,
-  "w": 994,
-  "h": 542,
-  "tier": "oral"
- },
- {
   "id": "iclr2026-0213",
   "venue": "iclr",
   "year": 2026,
@@ -37136,25 +35880,6 @@
   "h": 686
  },
  {
-  "id": "iclr2026-0347",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "BAR: Refactor the Basis of Autoregressive Visual Generation",
-  "authors": [
-   "Zhicong Tang",
-   "Dong Chen",
-   "Jianmin Bao",
-   "Baining Guo"
-  ],
-  "pattern": "pipeline",
-  "image": "images/iclr/final/iclr2026-0347.jpg",
-  "paper": "https://openreview.net/forum?id=2m9XQq4Dc3",
-  "pdf_source": "https://openreview.net/pdf/0f6d06f2fed30381549777478a0e5c558957e572.pdf",
-  "score": 77.8,
-  "w": 1009,
-  "h": 413
- },
- {
   "id": "iclr2026-0351",
   "venue": "iclr",
   "year": 2026,
@@ -37431,29 +36156,6 @@
   "score": 78.3,
   "w": 1010,
   "h": 405
- },
- {
-  "id": "iclr2026-0446",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "CoMem: Compositional Concept-Graph Memory for Vision–Language Adaptation",
-  "authors": [
-   "Heng Zhou",
-   "Jing Tang",
-   "Jusheng zhang",
-   "Yanshu Li",
-   "Canran Xiao",
-   "Liwei Hou",
-   "Zong Ke",
-   "Jiawei Yao"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0446.jpg",
-  "paper": "https://openreview.net/forum?id=xp7wDU9JBW",
-  "pdf_source": "https://openreview.net/pdf/2da4aaaf8779eb82427d965cbd1e7c781df0bb42.pdf",
-  "score": 70.41,
-  "w": 1010,
-  "h": 650
  },
  {
   "id": "iclr2026-0456",
@@ -37831,31 +36533,6 @@
   "h": 549
  },
  {
-  "id": "iclr2026-0647",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "Easier Painting Than Thinking: Can Text-to-Image Models Set the Stage, but Not Direct the Play?",
-  "authors": [
-   "Ouxiang Li",
-   "Yuan Wang",
-   "Xinting Hu",
-   "Huijuan Huang",
-   "Rui Chen",
-   "Jiarong Ou",
-   "Xin Tao",
-   "Pengfei Wan",
-   "Xiaojuan Qi",
-   "Fuli Feng"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0647.jpg",
-  "paper": "https://openreview.net/forum?id=iqAFhWistW",
-  "pdf_source": "https://openreview.net/pdf/c5d6fd9d91e76a63f4e35e77fbc99746ef8a3ac5.pdf",
-  "score": 67.52,
-  "w": 1013,
-  "h": 511
- },
- {
   "id": "iclr2026-0657",
   "venue": "iclr",
   "year": 2026,
@@ -38017,29 +36694,6 @@
   "score": 66.78,
   "w": 814,
   "h": 539
- },
- {
-  "id": "iclr2026-0722",
-  "venue": "iclr",
-  "year": 2026,
-  "title": "FakeXplain: AI-Generated Image Detection via Human-Aligned Grounded Reasoning",
-  "authors": [
-   "Yikun Ji",
-   "Yan Hong",
-   "Qi Fan",
-   "jun lan",
-   "Huijia Zhu",
-   "Weiqiang Wang",
-   "Liqing Zhang",
-   "Jianfu Zhang"
-  ],
-  "pattern": "teaser",
-  "image": "images/iclr/final/iclr2026-0722.jpg",
-  "paper": "https://openreview.net/forum?id=UcpTOa8OnG",
-  "pdf_source": "https://openreview.net/pdf/b15aa3f7b4ab9fab9140d3615969bb6e63573672.pdf",
-  "score": 70.35,
-  "w": 912,
-  "h": 331
  },
  {
   "id": "iclr2026-0725-fig2",
@@ -39205,26 +37859,6 @@
   "w": 1162,
   "h": 665,
   "tier": "oral"
- },
- {
-  "id": "icml2023-0092",
-  "venue": "icml",
-  "year": 2023,
-  "title": "Controlled Text Generation with Natural Language Instructions",
-  "authors": [
-   "Wangchunshu Zhou",
-   "Yuchen Eleanor Jiang",
-   "Ethan Wilcox",
-   "Ryan Cotterell",
-   "Mrinmaya Sachan"
-  ],
-  "pattern": "pipeline",
-  "image": "images/icml/final/icml2023-0092.jpg",
-  "paper": "https://proceedings.mlr.press/v202/zhou23g.html",
-  "pdf_source": "https://proceedings.mlr.press/v202/zhou23g/zhou23g.pdf",
-  "score": 59.99,
-  "w": 1054,
-  "h": 600
  },
  {
   "id": "icml2023-0103",
@@ -41411,33 +40045,6 @@
   "h": 453
  },
  {
-  "id": "icml2024-0542",
-  "venue": "icml",
-  "year": 2024,
-  "title": "Larimar: Large Language Models with Episodic Memory Control",
-  "authors": [
-   "Payel Das",
-   "Subhajit Chaudhury",
-   "Elliot Nelson",
-   "Igor Melnyk",
-   "Sarathkrishna Swaminathan",
-   "Sihui Dai",
-   "Aurelie Lozano",
-   "Georgios Kollias",
-   "Vijil Chenthamarakshan",
-   "Jiri Navratil",
-   "Soham Dan",
-   "Pin-Yu Chen"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2024-0542.jpg",
-  "paper": "https://proceedings.mlr.press/v235/das24a.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/das24a/das24a.pdf",
-  "score": 49.38,
-  "w": 1133,
-  "h": 358
- },
- {
   "id": "icml2024-0551",
   "venue": "icml",
   "year": 2024,
@@ -42332,26 +40939,6 @@
   "h": 499
  },
  {
-  "id": "icml2024-1179",
-  "venue": "icml",
-  "year": 2024,
-  "title": "A Tensor Decomposition Perspective on Second-order RNNs",
-  "authors": [
-   "Maude Lizaire",
-   "Michael Rizvi-Martel",
-   "Marawan Gamal",
-   "Guillaume Rabusseau"
-  ],
-  "pattern": "conceptual",
-  "image": "images/icml/final/icml2024-1179.jpg",
-  "paper": "https://proceedings.mlr.press/v235/lizaire24a.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/lizaire24a/lizaire24a.pdf",
-  "score": 13.63,
-  "w": 615,
-  "h": 408,
-  "tier": "spotlight"
- },
- {
   "id": "icml2024-1199",
   "venue": "icml",
   "year": 2024,
@@ -42443,27 +41030,6 @@
   "score": 33.74,
   "w": 1223,
   "h": 343
- },
- {
-  "id": "icml2024-1432",
-  "venue": "icml",
-  "year": 2024,
-  "title": "Data-free Neural Representation Compression with Riemannian Neural Dynamics",
-  "authors": [
-   "Zhengqi Pei",
-   "Anran Zhang",
-   "Shuhui Wang",
-   "Xiangyang Ji",
-   "Qingming Huang"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2024-1432.jpg",
-  "paper": "https://proceedings.mlr.press/v235/pei24d.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/pei24d/pei24d.pdf",
-  "score": 21.43,
-  "w": 1101,
-  "h": 454,
-  "tier": "oral"
  },
  {
   "id": "icml2024-1442",
@@ -45036,28 +43602,6 @@
   "h": 365
  },
  {
-  "id": "icml2025-0960",
-  "venue": "icml",
-  "year": 2025,
-  "title": "Multi-agent Architecture Search via Agentic Supernet",
-  "authors": [
-   "Guibin Zhang",
-   "Luyang Niu",
-   "Junfeng Fang",
-   "Kun Wang",
-   "Lei Bai",
-   "Xiang Wang"
-  ],
-  "pattern": "framework",
-  "image": "images/icml/final/icml2025-0960.jpg",
-  "paper": "https://proceedings.mlr.press/v267/zhang25bi.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25bi/zhang25bi.pdf",
-  "score": 48.6,
-  "w": 1222,
-  "h": 400,
-  "tier": "oral"
- },
- {
   "id": "icml2025-0967",
   "venue": "icml",
   "year": 2025,
@@ -45683,32 +44227,6 @@
   "score": 62.11,
   "w": 1236,
   "h": 525
- },
- {
-  "id": "icml2025-1420",
-  "venue": "icml",
-  "year": 2025,
-  "title": "STAIR: Improving Safety Alignment with Introspective Reasoning",
-  "authors": [
-   "Yichi Zhang",
-   "Siyuan Zhang",
-   "Yao Huang",
-   "Zeyu Xia",
-   "Zhengwei Fang",
-   "Xiao Yang",
-   "Ranjie Duan",
-   "Dong Yan",
-   "Yinpeng Dong",
-   "Jun Zhu"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2025-1420.jpg",
-  "paper": "https://proceedings.mlr.press/v267/zhang25cx.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25cx/zhang25cx.pdf",
-  "score": 16.94,
-  "w": 606,
-  "h": 374,
-  "tier": "oral"
  },
  {
   "id": "icml2025-1422",
@@ -46772,31 +45290,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2025-2334",
-  "venue": "icml",
-  "year": 2025,
-  "title": "Great Models Think Alike and this Undermines AI Oversight",
-  "authors": [
-   "Shashwat Goel",
-   "Joschka Strüber",
-   "Ilze Amanda Auzina",
-   "Karuna K Chandra",
-   "Ponnurangam Kumaraguru",
-   "Douwe Kiela",
-   "Ameya Prabhu",
-   "Matthias Bethge",
-   "Jonas Geiping"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2025-2334.jpg",
-  "paper": "https://proceedings.mlr.press/v267/goel25b.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/goel25b/goel25b.pdf",
-  "score": 8.44,
-  "w": 489,
-  "h": 417,
-  "tier": "spotlight"
- },
- {
   "id": "icml2025-2335",
   "venue": "icml",
   "year": 2025,
@@ -47621,29 +46114,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2025-3129",
-  "venue": "icml",
-  "year": 2025,
-  "title": "SynEVO: A neuro-inspired spatiotemporal evolutional framework for cross-domain adaptation",
-  "authors": [
-   "Jiayue Liu",
-   "Zhongchao Yi",
-   "Zhengyang Zhou",
-   "Qihe Huang",
-   "Kuo Yang",
-   "Xu Wang",
-   "Yang Wang"
-  ],
-  "pattern": "framework",
-  "image": "images/icml/final/icml2025-3129.jpg",
-  "paper": "https://proceedings.mlr.press/v267/liu25co.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/liu25co/liu25co.pdf",
-  "score": 45.52,
-  "w": 460,
-  "h": 374,
-  "tier": "spotlight"
- },
- {
   "id": "icml2025-3131",
   "venue": "icml",
   "year": 2025,
@@ -47870,27 +46340,6 @@
   "h": 320
  },
  {
-  "id": "icml2025-41",
-  "venue": "icml",
-  "year": 2025,
-  "title": "SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation",
-  "authors": [
-   "Haoquan Fang",
-   "Markus Grotz",
-   "Wilbert Pumacay",
-   "Yi Ru Wang",
-   "Dieter Fox",
-   "Ranjay Krishna",
-   "Jiafei Duan"
-  ],
-  "pattern": "pipeline",
-  "image": "images/icml/final/icml2025-41.jpg",
-  "paper": "https://proceedings.mlr.press/v267/fang25c.html",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/fang25c/fang25c.pdf",
-  "w": 1221,
-  "h": 298
- },
- {
   "id": "icml2025-43",
   "venue": "icml",
   "year": 2025,
@@ -48007,26 +46456,6 @@
   "w": 1054,
   "h": 479,
   "tier": "oral"
- },
- {
-  "id": "icml2026-0005",
-  "venue": "icml",
-  "year": 2026,
-  "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
-  "authors": [
-   "Binxu Wang",
-   "Jacob A Zavatone-Veth",
-   "Cengiz Pehlevan"
-  ],
-  "pattern": "pipeline",
-  "image": "images/icml/final/icml2026-0005.jpg",
-  "paper": "https://openreview.net/forum?id=iPjuUQbkfl",
-  "pdf_source": "https://openreview.net/pdf/1a8ecc0c48293d7e722454cf38ba6bcf0744b49e.pdf",
-  "score": null,
-  "w": 1090,
-  "h": 536,
-  "tier": "oral",
-  "award": "honorable"
  },
  {
   "id": "icml2026-0007",
@@ -48262,31 +46691,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2026-0023",
-  "venue": "icml",
-  "year": 2026,
-  "title": "ConFlux: Multivariate Time Series in Flux, One Unified Forecast in Confluence",
-  "authors": [
-   "Shiyu Wang",
-   "Juntong Ni",
-   "Ziyi Zhang",
-   "Baichuan Mo",
-   "Xinyue Zhong",
-   "Chengxin Wang",
-   "Yuchen Fang",
-   "Zhou Ye",
-   "Yang Xiang"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0023.jpg",
-  "paper": "https://openreview.net/forum?id=qugRvYjaFx",
-  "pdf_source": "https://openreview.net/pdf/3977c04b293b0a6b029a06455acbb94b57681f3e.pdf",
-  "score": 26.74,
-  "w": 673,
-  "h": 385,
-  "tier": "oral"
- },
- {
   "id": "icml2026-0025",
   "venue": "icml",
   "year": 2026,
@@ -48368,32 +46772,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2026-0033",
-  "venue": "icml",
-  "year": 2026,
-  "title": "dnaHNet: A Scalable and Hierarchical Foundation Model for Genomic Sequence Learning",
-  "authors": [
-   "Arnav Shah",
-   "Junzhe Li",
-   "Parsa Idehpour",
-   "Adibvafa Fallahpour",
-   "Brandon Wang",
-   "Sukjun Hwang",
-   "BO WANG",
-   "Patrick D Hsu",
-   "Hani Goodarzi",
-   "Albert Gu"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0033.jpg",
-  "paper": "https://openreview.net/forum?id=6pN2KNCspk",
-  "pdf_source": "https://openreview.net/pdf/94fb39f222dfafa3b71b864788363860db6e6733.pdf",
-  "score": 13.83,
-  "w": 637,
-  "h": 792,
-  "tier": "oral"
- },
- {
   "id": "icml2026-0036",
   "venue": "icml",
   "year": 2026,
@@ -48456,26 +46834,6 @@
   "score": 59.53,
   "w": 1236,
   "h": 473,
-  "tier": "oral"
- },
- {
-  "id": "icml2026-0046",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Expressivity-Efficiency Tradeoffs for Hybrid Sequence Models",
-  "authors": [
-   "John Cooper",
-   "Ilias Diakonikolas",
-   "Mingchen Ma",
-   "Frederic Sala"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0046.jpg",
-  "paper": "https://openreview.net/forum?id=82EJxJzG6r",
-  "pdf_source": "https://openreview.net/pdf/4b526aa359c04ac5d06def6af3fe0cd97b4acbfb.pdf",
-  "score": 1.51,
-  "w": 637,
-  "h": 370,
   "tier": "oral"
  },
  {
@@ -48567,25 +46925,6 @@
   "score": 48.93,
   "w": 637,
   "h": 622,
-  "tier": "oral"
- },
- {
-  "id": "icml2026-0055",
-  "venue": "icml",
-  "year": 2026,
-  "title": "From Feasible to Practical: Pareto-Optimal Synthesis Planning",
-  "authors": [
-   "Friedrich Hastedt",
-   "Dongda Zhang",
-   "Antonio Del rio chanona"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0055.jpg",
-  "paper": "https://openreview.net/forum?id=qpPf5mI1qn",
-  "pdf_source": "https://openreview.net/pdf/df0836570920b3395b2f27cee809f05d3b98c588.pdf",
-  "score": 12.04,
-  "w": 1237,
-  "h": 452,
   "tier": "oral"
  },
  {
@@ -48916,25 +47255,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2026-0081",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Midtraining Bridges Pretraining and Posttraining Distributions",
-  "authors": [
-   "Emmy Liu",
-   "Graham Neubig",
-   "Chenyan Xiong"
-  ],
-  "pattern": "conceptual",
-  "image": "images/icml/final/icml2026-0081.jpg",
-  "paper": "https://openreview.net/forum?id=5PfEQzE9bf",
-  "pdf_source": "https://openreview.net/pdf/78302b0caea2ec1c79d8fe11596e0b47012d7713.pdf",
-  "score": 61.74,
-  "w": 641,
-  "h": 359,
-  "tier": "oral"
- },
- {
   "id": "icml2026-0082",
   "venue": "icml",
   "year": 2026,
@@ -49024,27 +47344,6 @@
   "h": 583,
   "tier": "oral",
   "award": "honorable"
- },
- {
-  "id": "icml2026-0090",
-  "venue": "icml",
-  "year": 2026,
-  "title": "MuonSSM: Orthogonalizing State Space Models for Sequence Modeling",
-  "authors": [
-   "Thai Khanh Nguyen",
-   "Vo Ngoc Bich Uyen",
-   "Thieu Vo",
-   "Tan Minh Nguyen",
-   "Cuong Pham"
-  ],
-  "pattern": "architecture",
-  "image": "images/icml/final/icml2026-0090.jpg",
-  "paper": "https://openreview.net/forum?id=GmP3VcfHi0",
-  "pdf_source": "https://openreview.net/pdf/8dbebf6b2c7009cb090bfa4d33c3c46c85b18c61.pdf",
-  "score": 27.94,
-  "w": 1114,
-  "h": 533,
-  "tier": "oral"
  },
  {
   "id": "icml2026-0091",
@@ -49742,29 +48041,6 @@
   "tier": "oral"
  },
  {
-  "id": "icml2026-0146",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Towards Hierarchy–Uniformity Equilibrium: Recovering Semantic Depth in Hypergraph Contrastive Learning",
-  "authors": [
-   "Ruiting Zhao",
-   "Ming Li",
-   "Lixin Cui",
-   "Lu Bai",
-   "Feilong Cao",
-   "Ke Lv",
-   "Pietro Lio"
-  ],
-  "pattern": "conceptual",
-  "image": "images/icml/final/icml2026-0146.jpg",
-  "paper": "https://openreview.net/forum?id=88qwqo7VSK",
-  "pdf_source": "https://openreview.net/pdf/a46877dc74eabbf958f7bd098613b50c41a34e08.pdf",
-  "score": 44.51,
-  "w": 641,
-  "h": 325,
-  "tier": "oral"
- },
- {
   "id": "icml2026-0147",
   "venue": "icml",
   "year": 2026,
@@ -49958,27 +48234,6 @@
   "w": 1224,
   "h": 695,
   "tier": "oral"
- },
- {
-  "id": "icml2026-0165",
-  "venue": "icml",
-  "year": 2026,
-  "title": "A Fully First-Order Layer for Differentiable Optimization",
-  "authors": [
-   "Zihao Zhao",
-   "Kai-Chia Mo",
-   "Shing-Hei Ho",
-   "Brandon Amos",
-   "Kai Wang"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0165.jpg",
-  "paper": "https://openreview.net/forum?id=jJur8Fq7IK",
-  "pdf_source": "https://openreview.net/pdf/84f43ed79e34693963ae1cdf9d0475ca4405624c.pdf",
-  "score": 34.4,
-  "w": 637,
-  "h": 314,
-  "tier": "spotlight"
  },
  {
   "id": "icml2026-0168",
@@ -50320,28 +48575,6 @@
   "score": 40.31,
   "w": 940,
   "h": 378,
-  "tier": "spotlight"
- },
- {
-  "id": "icml2026-0194",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Beyond Theorem Proving: Formulation, Framework and Benchmark for Formal Problem-Solving",
-  "authors": [
-   "Qi Liu",
-   "Xinhao Zheng",
-   "Renqiu Xia",
-   "Xingzhi Qi",
-   "Qinxiang Cao",
-   "Junchi Yan"
-  ],
-  "pattern": "taxonomy",
-  "image": "images/icml/final/icml2026-0194.jpg",
-  "paper": "https://openreview.net/forum?id=hgMZraPlSv",
-  "pdf_source": "https://openreview.net/pdf/720cf63415c549199ddff912f59c2a2fcb37ff15.pdf",
-  "score": 54.67,
-  "w": 1236,
-  "h": 931,
   "tier": "spotlight"
  },
  {
@@ -51142,46 +49375,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "icml2026-0267",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Falling Trees: A Model Class for Interpretable Risk Prioritization",
-  "authors": [
-   "Varun Babbar",
-   "Zachery Boner",
-   "Margo Seltzer",
-   "Cynthia Rudin"
-  ],
-  "pattern": "conceptual",
-  "image": "images/icml/final/icml2026-0267.jpg",
-  "paper": "https://openreview.net/forum?id=UWLHtRaVHp",
-  "pdf_source": "https://openreview.net/pdf/53a3a51f5cb88684f998e6f4948c8234279386f7.pdf",
-  "score": -0.58,
-  "w": 637,
-  "h": 449,
-  "tier": "spotlight"
- },
- {
-  "id": "icml2026-0268",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Fast Spectrally Sparse Signal Reconstruction via Jacobi-Preconditioned Gradient Descent",
-  "authors": [
-   "Jian-Feng Cai",
-   "Xueyang Quan",
-   "Yang Wang",
-   "Jiaxi Ying"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0268.jpg",
-  "paper": "https://openreview.net/forum?id=b4HR1jhoRV",
-  "pdf_source": "https://openreview.net/pdf/4b65b4e95f42f306737a7587a25a1289b8d3a164.pdf",
-  "score": 29.92,
-  "w": 1086,
-  "h": 370,
-  "tier": "spotlight"
- },
- {
   "id": "icml2026-0269",
   "venue": "icml",
   "year": 2026,
@@ -51469,31 +49662,6 @@
   "w": 1204,
   "h": 711,
   "tier": "spotlight"
- },
- {
-  "id": "icml2026-0297-fig4",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Hista and Numca: Estimate State Value Effectively for Large Language Model Reinforcement Learning",
-  "authors": [
-   "Zizhe Chen",
-   "Jiqian Dong",
-   "Yizhou Tian",
-   "Garry YANG",
-   "Yongqiang Chen",
-   "Zhitang Chen",
-   "James Cheng"
-  ],
-  "pattern": "pipeline",
-  "image": "images/icml/final/icml2026-0297-fig4.jpg",
-  "paper": "https://openreview.net/forum?id=ff4b0ELdU0",
-  "pdf_source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26w/chen26w.pdf",
-  "w": 1501,
-  "h": 506,
-  "tier": "spotlight",
-  "pdf_page": 6,
-  "figure_number": 4,
-  "source_id": "icml2026-0297"
  },
  {
   "id": "icml2026-0299",
@@ -52676,30 +50844,6 @@
   "score": 25.96,
   "w": 637,
   "h": 766,
-  "tier": "spotlight"
- },
- {
-  "id": "icml2026-0397",
-  "venue": "icml",
-  "year": 2026,
-  "title": "OXE-AugE: A Large-Scale Robot Augmentation of OXE for Scaling Cross-Embodiment Policy Learning",
-  "authors": [
-   "Guanhua Ji",
-   "Harsha Polavaram",
-   "Lawrence Yunliang Chen",
-   "Sandeep Bajamahal",
-   "Zehan Ma",
-   "Simeon Adebola",
-   "Chenfeng Xu",
-   "Ken Goldberg"
-  ],
-  "pattern": "teaser",
-  "image": "images/icml/final/icml2026-0397.jpg",
-  "paper": "https://openreview.net/forum?id=LcswwEzzX7",
-  "pdf_source": "https://openreview.net/pdf/b0aea5eff7e035a48b29b992a025d3fb75a79cd9.pdf",
-  "score": 29.07,
-  "w": 1236,
-  "h": 611,
   "tier": "spotlight"
  },
  {
@@ -54100,25 +52244,6 @@
   "score": 57.15,
   "w": 1191,
   "h": 630,
-  "tier": "spotlight"
- },
- {
-  "id": "icml2026-0515",
-  "venue": "icml",
-  "year": 2026,
-  "title": "Updating Parametric Knowledge with Context Distillation Retains Post-Training Capabilities",
-  "authors": [
-   "Shankar Padmanabhan",
-   "Mustafa Omer Gul",
-   "Tanya Goyal"
-  ],
-  "pattern": "pipeline",
-  "image": "images/icml/final/icml2026-0515.jpg",
-  "paper": "https://openreview.net/forum?id=OJsGhlTayF",
-  "pdf_source": "https://openreview.net/pdf/6b80f37f0a69d2fc7b4185020c709200c7a722d2.pdf",
-  "score": 2.25,
-  "w": 637,
-  "h": 682,
   "tier": "spotlight"
  },
  {
@@ -55845,24 +53970,6 @@
   "tier": "oral"
  },
  {
-  "id": "neurips2023-0312",
-  "venue": "neurips",
-  "year": 2023,
-  "title": "Diffusion Model for Graph Inverse Problems: Towards Effective Source Localization on Complex Networks",
-  "authors": [
-   "Xin Yan",
-   "Hui Fang",
-   "Qiang He"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2023-0312.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/46ab9d9645b6975b947231ddb48da1ab-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/46ab9d9645b6975b947231ddb48da1ab-Paper-Conference.pdf",
-  "score": 45.6,
-  "w": 937,
-  "h": 312
- },
- {
   "id": "neurips2023-0323",
   "venue": "neurips",
   "year": 2023,
@@ -56604,27 +54711,6 @@
   "h": 397
  },
  {
-  "id": "neurips2023-0623",
-  "venue": "neurips",
-  "year": 2023,
-  "title": "Joint Bayesian Inference of Graphical Structure and Parameters with a Single Generative Flow Network",
-  "authors": [
-   "Tristan Deleu",
-   "Mizu Nishikawa-Toomey",
-   "Jithendaraa Subramanian",
-   "Esmeralda S. Whitammer",
-   "Laurent Charlin",
-   "Yoshua Bengio"
-  ],
-  "pattern": "pipeline",
-  "image": "images/neurips/final/neurips2023-0623.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/639a9a172c044fbb64175b5fad42e9a5-Paper-Conference.pdf",
-  "score": 55.81,
-  "w": 841,
-  "h": 424
- },
- {
   "id": "neurips2023-0624",
   "venue": "neurips",
   "year": 2023,
@@ -56727,29 +54813,6 @@
   "score": 50.32,
   "w": 992,
   "h": 555
- },
- {
-  "id": "neurips2023-0644",
-  "venue": "neurips",
-  "year": 2023,
-  "title": "Language Models Can Improve Event Prediction by Few-Shot Abductive Reasoning",
-  "authors": [
-   "Xiaoming Shi",
-   "Siqiao Xue",
-   "Kangrui Wang",
-   "Fan Zhou",
-   "James Zhang",
-   "Jun Zhou",
-   "Chenhao Tan",
-   "Hongyuan Mei"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2023-0644.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/5e5fd18f863cbe6d8ae392a93fd271c9-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/5e5fd18f863cbe6d8ae392a93fd271c9-Paper-Conference.pdf",
-  "score": 51.34,
-  "w": 1011,
-  "h": 269
  },
  {
   "id": "neurips2023-0648",
@@ -58971,26 +57034,6 @@
   "h": 302
  },
  {
-  "id": "neurips2023-1943",
-  "venue": "neurips",
-  "year": 2023,
-  "title": "Episodic Multi-Task Learning with Heterogeneous Neural Processes",
-  "authors": [
-   "Jiayi Shen",
-   "Xiantong Zhen",
-   "Qi Wang",
-   "Marcel Worring"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2023-1943.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/ee1e549d6fb7c58ed06557bfc264335c-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/ee1e549d6fb7c58ed06557bfc264335c-Paper-Conference.pdf",
-  "score": 10.52,
-  "w": 1010,
-  "h": 325,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2023-1966",
   "venue": "neurips",
   "year": 2023,
@@ -60234,27 +58277,6 @@
   "h": 327
  },
  {
-  "id": "neurips2024-0111",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Adversarial Environment Design via Regret-Guided Diffusion Models",
-  "authors": [
-   "Hojun Chung",
-   "Junseo Lee",
-   "Minsoo Kim",
-   "Dohyeong Kim",
-   "Songhwai Oh"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2024-0111.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/74953ef4abd9c436344e59d687ad34d3-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/74953ef4abd9c436344e59d687ad34d3-Paper-Conference.pdf",
-  "score": 24.9,
-  "w": 764,
-  "h": 429,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2024-0116",
   "venue": "neurips",
   "year": 2024,
@@ -60415,29 +58437,6 @@
   "score": 54.78,
   "w": 862,
   "h": 394
- },
- {
-  "id": "neurips2024-0160",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "An End-To-End Graph Attention Network Hashing for Cross-Modal Retrieval",
-  "authors": [
-   "Huilong Jin",
-   "Yingxue Zhang",
-   "Lei Shi",
-   "Shuang Zhang",
-   "Feifei Kou",
-   "Jiapeng Yang",
-   "Chuangying Zhu",
-   "Jia Luo"
-  ],
-  "pattern": "pipeline",
-  "image": "images/neurips/final/neurips2024-0160.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/03e7eaa586f0990c633f8a8e57e08ca6-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/03e7eaa586f0990c633f8a8e57e08ca6-Paper-Conference.pdf",
-  "score": 62.06,
-  "w": 1010,
-  "h": 545
  },
  {
   "id": "neurips2024-0179-fig1",
@@ -60733,25 +58732,6 @@
   "score": 61.71,
   "w": 1010,
   "h": 576,
-  "tier": "spotlight"
- },
- {
-  "id": "neurips2024-0290",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "BricksRL: A Platform for Democratizing Robotics and  Reinforcement Learning Research and Education with LEGO",
-  "authors": [
-   "Sebastian Dittert",
-   "Vincent Moens",
-   "Gianni De Fabritiis"
-  ],
-  "pattern": "framework",
-  "image": "images/neurips/final/neurips2024-0290.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/898387e745a0b95e17017d2c795444b6-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/898387e745a0b95e17017d2c795444b6-Paper-Conference.pdf",
-  "score": 33.99,
-  "w": 790,
-  "h": 222,
   "tier": "spotlight"
  },
  {
@@ -61596,24 +59576,6 @@
   "score": 54.86,
   "w": 826,
   "h": 372
- },
- {
-  "id": "neurips2024-0800",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "EZ-HOI: VLM Adaptation via Guided Prompt Learning for Zero-Shot HOI Detection",
-  "authors": [
-   "Qinqian Lei",
-   "Bo Wang",
-   "Robby T. Tan"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2024-0800.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/654f61ecd998c9095d30d42c03b832aa-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/654f61ecd998c9095d30d42c03b832aa-Paper-Conference.pdf",
-  "score": 59.59,
-  "w": 991,
-  "h": 319
  },
  {
   "id": "neurips2024-0804",
@@ -62485,27 +60447,6 @@
   "score": 52.05,
   "w": 1009,
   "h": 288
- },
- {
-  "id": "neurips2024-1166",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Is Your LiDAR Placement Optimized for 3D Scene Understanding?",
-  "authors": [
-   "Ye Li",
-   "Lingdong Kong",
-   "Hanjiang Hu",
-   "Xiaohao Xu",
-   "Xiaonan Huang"
-  ],
-  "pattern": "conceptual",
-  "image": "images/neurips/final/neurips2024-1166.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3dbb8b6b5576b85afb3037e9630812dc-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/3dbb8b6b5576b85afb3037e9630812dc-Paper-Conference.pdf",
-  "score": 62.82,
-  "w": 1013,
-  "h": 443,
-  "tier": "spotlight"
  },
  {
   "id": "neurips2024-1180",
@@ -64229,25 +62170,6 @@
   "source_id": "neurips2024-2134"
  },
  {
-  "id": "neurips2024-2141",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Text-DiFuse: An Interactive Multi-Modal Image Fusion Framework based on Text-modulated Diffusion Model",
-  "authors": [
-   "Hao Zhang",
-   "Lei Cao",
-   "Jaiyi Ma"
-  ],
-  "pattern": "framework",
-  "image": "images/neurips/final/neurips2024-2141.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/45e409b46bebd648e9041a628a1a9964-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/45e409b46bebd648e9041a628a1a9964-Paper-Conference.pdf",
-  "score": 13.54,
-  "w": 1010,
-  "h": 346,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2024-2145",
   "venue": "neurips",
   "year": 2024,
@@ -65221,27 +63143,6 @@
   "source_id": "neurips2024-2550"
  },
  {
-  "id": "neurips2024-2587",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Adaptive Randomized Smoothing: Certified Adversarial Robustness for Multi-Step Defences",
-  "authors": [
-   "Saiyue Lyu",
-   "Shadab Shaikh",
-   "Frederick Shpilevskiy",
-   "Evan Shelhamer",
-   "Mathias Lécuyer"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2024-2587.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f1e7c90552850afcc2558d78950c519d-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/f1e7c90552850afcc2558d78950c519d-Paper-Conference.pdf",
-  "score": 22.65,
-  "w": 962,
-  "h": 281,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2024-2603",
   "venue": "neurips",
   "year": 2024,
@@ -65718,22 +63619,6 @@
   "h": 431
  },
  {
-  "id": "neurips2024-2865",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Convolutions and More as Einsum: A Tensor Network Perspective with Advances for Second-Order Methods",
-  "authors": [
-   "Felix Dangel"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2024-2865.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/af45937b353f539d0a518b3bb890a01d-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/af45937b353f539d0a518b3bb890a01d-Paper-Conference.pdf",
-  "score": 51.87,
-  "w": 1010,
-  "h": 437
- },
- {
   "id": "neurips2024-2866",
   "venue": "neurips",
   "year": 2024,
@@ -65798,25 +63683,6 @@
   "score": 62.99,
   "w": 1010,
   "h": 508
- },
- {
-  "id": "neurips2024-2917",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Deep Submodular Peripteral Networks",
-  "authors": [
-   "Gantavya Bhatt",
-   "Arnav M. Das",
-   "Jeffrey A. Bilmes"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2024-2917.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/677e39f949e8b92065957a8976345aba-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/677e39f949e8b92065957a8976345aba-Paper-Conference.pdf",
-  "score": 59.6,
-  "w": 845,
-  "h": 454,
-  "tier": "spotlight"
  },
  {
   "id": "neurips2024-2954",
@@ -66645,26 +64511,6 @@
   "h": 273
  },
  {
-  "id": "neurips2024-3442",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Learning Formal Mathematics From Intrinsic Motivation",
-  "authors": [
-   "Gabriel Poesia",
-   "David Broman",
-   "Nick Haber",
-   "Noah Goodman"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2024-3442.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4b8001fc75f0532827472ea5a16af9ca-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/4b8001fc75f0532827472ea5a16af9ca-Paper-Conference.pdf",
-  "score": 28.9,
-  "w": 1011,
-  "h": 276,
-  "tier": "oral"
- },
- {
   "id": "neurips2024-3451",
   "venue": "neurips",
   "year": 2024,
@@ -66895,27 +64741,6 @@
   "h": 348
  },
  {
-  "id": "neurips2024-3606",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "Monte Carlo Tree Search based Space Transfer for Black Box Optimization",
-  "authors": [
-   "Shukuan Wang",
-   "Ke Xue",
-   "Lei Song",
-   "Xiaobin Huang",
-   "Chao Qian"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2024-3606.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/58cd3b02902d79aea4b3b603fb0d0941-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/58cd3b02902d79aea4b3b603fb0d0941-Paper-Conference.pdf",
-  "score": 8.75,
-  "w": 813,
-  "h": 339,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2024-3683",
   "venue": "neurips",
   "year": 2024,
@@ -67100,32 +64925,6 @@
   "score": 52.35,
   "w": 989,
   "h": 322
- },
- {
-  "id": "neurips2024-3952",
-  "venue": "neurips",
-  "year": 2024,
-  "title": "QKFormer: Hierarchical Spiking Transformer using Q-K Attention",
-  "authors": [
-   "Chenlin Zhou",
-   "Han Zhang",
-   "Zhaokun Zhou",
-   "Liutao Yu",
-   "Liwei Huang",
-   "Xiaopeng Fan",
-   "Li Yuan",
-   "Zhengyu Ma",
-   "Huihui Zhou",
-   "Yonghong Tian"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2024-3952.jpg",
-  "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/179f5dcdeedc149443ebd3ba70811dbd-Abstract-Conference.html",
-  "pdf_source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/179f5dcdeedc149443ebd3ba70811dbd-Paper-Conference.pdf",
-  "score": 55.78,
-  "w": 1004,
-  "h": 320,
-  "tier": "spotlight"
  },
  {
   "id": "neurips2024-3967",
@@ -67850,31 +65649,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "neurips2025-0044",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking",
-  "authors": [
-   "Lequan Lin",
-   "Dai Shi",
-   "Andi Han",
-   "Feng Chen",
-   "Qiuzheng Chen",
-   "Jiawen Li",
-   "Zhaoyang Li",
-   "Jiyuan Li",
-   "Zhenbang Sun",
-   "Junbin Gao"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2025-0044.jpg",
-  "paper": "https://arxiv.org/abs/2511.09833",
-  "pdf_source": "https://arxiv.org/pdf/2511.09833",
-  "score": 58.31,
-  "w": 894,
-  "h": 266
- },
- {
   "id": "neurips2025-0066",
   "venue": "neurips",
   "year": 2025,
@@ -67935,24 +65709,6 @@
   "score": 57.89,
   "w": 1008,
   "h": 495
- },
- {
-  "id": "neurips2025-0094",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "An Analytical Theory of Spectral Bias in the Learning Dynamics of Diffusion Models",
-  "authors": [
-   "Binxu Wang",
-   "Cengiz Pehlevan"
-  ],
-  "pattern": "conceptual",
-  "image": "images/neurips/final/neurips2025-0094.jpg",
-  "paper": "https://arxiv.org/abs/2503.03206",
-  "pdf_source": "https://arxiv.org/pdf/2503.03206",
-  "score": 0.76,
-  "w": 565,
-  "h": 334,
-  "tier": "spotlight"
  },
  {
   "id": "neurips2025-0103",
@@ -68530,28 +66286,6 @@
   "pdf_page": 5,
   "figure_number": 2,
   "source_id": "neurips2025-0284"
- },
- {
-  "id": "neurips2025-0285",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "CoRe: Benchmarking LLMs Code Reasoning Capabilities through Static Analysis Tasks",
-  "authors": [
-   "Danning Xie",
-   "Mingwei Zheng",
-   "Xuwei Liu",
-   "Jiannan Wang",
-   "Chengpeng Wang",
-   "Lin Tan",
-   "Xiangyu Zhang"
-  ],
-  "pattern": "taxonomy",
-  "image": "images/neurips/final/neurips2025-0285.jpg",
-  "paper": "https://arxiv.org/abs/2507.05269",
-  "pdf_source": "https://arxiv.org/pdf/2507.05269",
-  "score": 48.86,
-  "w": 1050,
-  "h": 306
  },
  {
   "id": "neurips2025-0299",
@@ -71831,27 +69565,6 @@
   "h": 307
  },
  {
-  "id": "neurips2025-1597",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "Towards Understanding Safety Alignment: A Mechanistic Perspective from Safety Neurons",
-  "authors": [
-   "Jianhui Chen",
-   "Xiaozhi Wang",
-   "Zijun Yao",
-   "Yushi Bai",
-   "Lei Hou",
-   "Juanzi Li"
-  ],
-  "pattern": "conceptual",
-  "image": "images/neurips/final/neurips2025-1597.jpg",
-  "paper": "https://arxiv.org/abs/2406.14144",
-  "pdf_source": "https://arxiv.org/pdf/2406.14144",
-  "score": 65.11,
-  "w": 1010,
-  "h": 420
- },
- {
   "id": "neurips2025-1600",
   "venue": "neurips",
   "year": 2025,
@@ -73727,26 +71440,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "neurips2025-2802",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "ZEUS: Zero-shot Embeddings for Unsupervised Separation of Tabular Data",
-  "authors": [
-   "Patryk Marszałek",
-   "Tomasz Kuśmierczyk",
-   "Witold Wydmański",
-   "Jacek Tabor",
-   "Marek Śmieja"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2025-2802.jpg",
-  "paper": "https://arxiv.org/abs/2505.10704",
-  "pdf_source": "https://arxiv.org/pdf/2505.10704",
-  "score": 56.14,
-  "w": 986,
-  "h": 425
- },
- {
   "id": "neurips2025-2803-fig1",
   "venue": "neurips",
   "year": 2025,
@@ -73936,27 +71629,6 @@
   "tier": "spotlight"
  },
  {
-  "id": "neurips2025-2885",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "Discrete Spatial Diffusion: Intensity-Preserving Diffusion Modeling",
-  "authors": [
-   "Javier E. Santos",
-   "Agnese Marcato",
-   "Roman Colman",
-   "Nicholas Lubbers",
-   "Yen Ting Lin"
-  ],
-  "pattern": "architecture",
-  "image": "images/neurips/final/neurips2025-2885.jpg",
-  "paper": "https://openreview.net/forum?id=kz3w2A2y0e",
-  "pdf_source": "https://openreview.net/pdf?id=kz3w2A2y0e",
-  "score": 12.94,
-  "w": 1011,
-  "h": 280,
-  "tier": "spotlight"
- },
- {
   "id": "neurips2025-2891",
   "venue": "neurips",
   "year": 2025,
@@ -74118,25 +71790,6 @@
   "score": 66.63,
   "w": 1010,
   "h": 404,
-  "tier": "spotlight"
- },
- {
-  "id": "neurips2025-2943",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "Compositional Monte Carlo Tree Diffusion for Extendable Planning",
-  "authors": [
-   "Jaesik Yoon",
-   "Hyeonseo Cho",
-   "Sungjin Ahn"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2025-2943.jpg",
-  "paper": "https://openreview.net/forum?id=om2CpclG4y",
-  "pdf_source": "https://openreview.net/pdf?id=om2CpclG4y",
-  "score": 11.59,
-  "w": 1010,
-  "h": 259,
   "tier": "spotlight"
  },
  {
@@ -74524,31 +72177,6 @@
   "w": 1011,
   "h": 247,
   "tier": "oral"
- },
- {
-  "id": "neurips2025-3087",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "Towards Multi-Table Learning: A Novel Paradigm for Complementarity Quantification and Integration",
-  "authors": [
-   "Junyu Zhang",
-   "Lizhong Ding",
-   "MinghongZhang",
-   "Ye Yuan",
-   "Xingcan Li",
-   "Pengqi Li",
-   "Tihang Xi",
-   "Guoren Wang",
-   "Changsheng Li"
-  ],
-  "pattern": "conceptual",
-  "image": "images/neurips/final/neurips2025-3087.jpg",
-  "paper": "https://openreview.net/forum?id=KlzLtQV64O",
-  "pdf_source": "https://openreview.net/pdf?id=KlzLtQV64O",
-  "score": 50.84,
-  "w": 1020,
-  "h": 382,
-  "tier": "spotlight"
  },
  {
   "id": "neurips2025-3092",
@@ -75007,33 +72635,6 @@
   "score": 46.07,
   "w": 491,
   "h": 619,
-  "tier": "spotlight"
- },
- {
-  "id": "neurips2025-3171",
-  "venue": "neurips",
-  "year": 2025,
-  "title": "HYPERION: Fine-Grained Hypersphere Alignment for Robust Federated Graph Learning",
-  "authors": [
-   "Guancheng Wan",
-   "Xiaoran Shang",
-   "Yuxin Wu",
-   "Guibin Zhang",
-   "Jinhe Bi",
-   "Liangtao Zheng",
-   "Xin Lin",
-   "Yue Liu",
-   "Yanbiao Ma",
-   "Wenke Huang",
-   "Bo Du"
-  ],
-  "pattern": "teaser",
-  "image": "images/neurips/final/neurips2025-3171.jpg",
-  "paper": "https://openreview.net/forum?id=TZB6YT8Owr",
-  "pdf_source": "https://openreview.net/pdf?id=TZB6YT8Owr",
-  "score": 32.87,
-  "w": 523,
-  "h": 400,
   "tier": "spotlight"
  },
  {
