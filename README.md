@@ -65,48 +65,25 @@
 
 ## 🤝 赞助伙伴
 
-感谢以下伙伴为本项目提供大模型 API 与算力支持。点击横幅或名称即可访问，完整介绍可展开查看。
+感谢无限星河为本项目提供大模型 API 与算力支持。点击横幅或名称即可访问，展开下方说明可查看活动详情。
 
-<!-- Sponsors: two cells per row; add a new row for each additional pair. -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>Infistar.cc 无限星河</strong></a><br>
-      <a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><img src="docs/infistar-banner.png" alt="Infistar.cc 无限星河 大模型 API 平台，点击专属链接 · 领取福利" width="430"></a><br>
-      <sub>多模型聚合 · 科研辅助｜<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>专属注册领 5 元 ↗</strong></a></sub>
-      <details>
-        <summary><sub>详细介绍与活动说明</sub></summary>
-        <p>感谢 Infistar.cc 无限星河 对本项目的赞助支持！</p>
-        <ul>
-          <li><strong>主流模型一站接入</strong>：聚合 Claude、OpenAI、DeepSeek 等模型，支持图表代码生成（TikZ / Python）、论文润色与图表解析。</li>
-          <li><strong>降低科研成本</strong>：部分模型价格低至官方 0.1 折，倍率以平台实时公示为准。</li>
-          <li><strong>高并发支持</strong>：支持开票；模型可用性与限流规则以平台实时状态为准。</li>
-          <li><strong>专属体验礼</strong>：通过<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">专属推广链接</a>注册，可领取 5 元体验额度与首充特惠，具体以活动页面为准。</li>
-        </ul>
-        <a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">专属链接 · 领取福利 ↗</a>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://nonelinear.com.cn/"><strong>非线智能 API</strong></a><br>
-      <a href="https://nonelinear.com.cn/"><img src="docs/nonelinear-banner.png" alt="非线智能 API — nonelinear.com.cn" width="430"></a><br>
-      <sub>多模型一站接入 · 科研绘图</sub><br>
-      <sub><a href="docs/nonelinear-wechat.png"><strong>扫码添加客服</strong></a> &nbsp;│&nbsp; <a href="https://nonelinear.com.cn/static/models.html"><strong>访问官网 ↗</strong></a><br>给客服发送暗号「灵感画廊」领 20 元</sub>
-      <details>
-        <summary><sub>详细介绍与活动说明</sub></summary>
-        <p>感谢非线智能 API（nonelinear.com.cn）为本项目提供多模态大模型 API 算力支持！</p>
-        <ul>
-          <li><strong>前沿顶尖模型一站接入</strong>：免翻墙聚合最新 Claude、GPT、DeepSeek 等模型，官方满血保真，支持顶会论文主图生成、论文润色与复杂图表解析。</li>
-          <li><strong>降低顶会科研成本</strong>：超高缓存命中率（高达 98%），极大降低长篇论文与高推理强度下的 Token 消耗成本。</li>
-          <li><strong>满血高并发支持</strong>：毫秒级响应，支持合规开票。</li>
-          <li><strong>专属体验礼</strong>：联系客服报专属暗号「灵感画廊」，立送 20 元专享体验额度及首充优惠！</li>
-        </ul>
-        <p>接入与使用教程：<a href="https://docs.nonelinear.com.cn/scenes/overview">非线智能 API 快速接入指南 ↗</a></p>
-      </details>
-    </td>
-  </tr>
-</table>
+<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>Infistar.cc 无限星河</strong></a><br>
+<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><img src="docs/infistar-banner.png" alt="Infistar.cc 无限星河 大模型 API 平台，点击专属链接 · 领取福利" width="100%"></a><br>
+<sub>多模型聚合 · 科研辅助｜<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>专属注册领 5 元 ↗</strong></a></sub>
 
-<sub>推广介绍由赞助商提供，价格、模型可用性、额度与活动条件以各平台官网实时页面为准。</sub>
+<details>
+  <summary><sub>详细介绍与活动说明</sub></summary>
+  <p>感谢 Infistar.cc 无限星河 对本项目的赞助支持！</p>
+  <ul>
+    <li><strong>主流模型一站接入</strong>：聚合 Claude、OpenAI、DeepSeek 等模型，支持图表代码生成（TikZ / Python）、论文润色与图表解析。</li>
+    <li><strong>降低科研成本</strong>：部分模型价格低至官方 0.1 折，倍率以平台实时公示为准。</li>
+    <li><strong>高并发支持</strong>：支持开票；模型可用性与限流规则以平台实时状态为准。</li>
+    <li><strong>专属体验礼</strong>：通过<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">专属推广链接</a>注册，可领取 5 元体验额度与首充特惠，具体以活动页面为准。</li>
+  </ul>
+  <a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">专属链接 · 领取福利 ↗</a>
+</details>
+
+<sub>推广介绍由赞助商提供，价格、模型可用性、额度与活动条件以无限星河官网实时页面为准。</sub>
 
 ---
 

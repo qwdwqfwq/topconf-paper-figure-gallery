@@ -43,33 +43,15 @@
 
 </div>
 
-## 🤝 Спонсоры
+## 🤝 Спонсор
 
-Партнёры предоставляют API моделей и вычислительные ресурсы. Нажмите на баннер или раскройте подробности.
+Infistar.cc предоставляет проекту API моделей и вычислительные ресурсы. Нажмите на баннер, чтобы перейти на сайт, или разверните описание ниже.
 
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>Infistar.cc</strong></a><br><a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><img src="../infistar-banner.png" alt="Infistar.cc" width="430"></a><br><a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">Регистрация: пробные 5 ¥ ↗</a><details><summary>Подробности и предложения</summary><ul><li>Единый доступ к Claude, OpenAI, DeepSeek и другим моделям для TikZ / Python, редактирования статей и анализа иллюстраций.</li><li>Для отдельных моделей заявлены цены от 1% официальных; актуальные тарифы указаны на платформе.</li><li>Высокая параллельность и выставление счетов; доступность и лимиты зависят от текущего состояния сервиса.</li><li>По партнёрской ссылке предлагаются пробные 5 ¥ и бонусы первого пополнения на условиях акции.</li></ul></details></td>
-<td width="50%" valign="top">
-      <a href="https://nonelinear.com.cn/"><strong>Nonelinear API</strong></a><br>
-      <a href="https://nonelinear.com.cn/"><img src="../nonelinear-banner.png" alt="Nonelinear API — nonelinear.com.cn" width="430"></a><br>
-      <sub>API моделей · Научные иллюстрации｜<a href="https://nonelinear.com.cn/"><strong>Код «灵感画廊»: 20 ¥ на пробу ↗</strong></a></sub>
-      <details>
-        <summary><sub>Описание и предложения</sub></summary>
-        <p>Благодарим Nonelinear API (nonelinear.com.cn) за поддержку проекта вычислительными ресурсами API мультимодальных моделей!</p>
-        <ul>
-          <li><strong>Передовые модели в одном месте</strong>：Спонсор заявляет доступ без VPN к Claude, GPT, DeepSeek и другим моделям через официальные каналы с полными возможностями для генерации научных иллюстраций, редактирования статей и анализа сложных диаграмм.</li>
-          <li><strong>Снижение затрат на исследования</strong>：Заявлена доля попаданий в кеш до 98 %, что снижает затраты на токены при работе с длинными статьями и сложными рассуждениями.</li>
-          <li><strong>Высокая параллельность</strong>：Заявлены отклик за миллисекунды и возможность выставления счетов.</li>
-          <li><strong>Пробное предложение</strong>：Сообщите службе поддержки код «灵感画廊», чтобы получить 20 ¥ пробного кредита и предложения для первого пополнения.</li>
-        </ul>
-        <p>Настройка и использование：<a href="https://docs.nonelinear.com.cn/scenes/overview">Краткое руководство по Nonelinear API ↗</a></p>
-      </details>
-    </td>
-</tr>
-</table>
+<a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><strong>Infistar.cc</strong></a><br><a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link"><img src="../infistar-banner.png" alt="Infistar.cc" width="100%"></a><br><a href="https://www.infistar.cc/register?aff=RZ4MDTRU&amp;ref_source=link">Регистрация: пробные 5 ¥ ↗</a>
 
-<sub>Рекламные описания предоставлены спонсорами. Цены, доступность моделей, кредиты и условия акций определяются актуальными официальными страницами провайдеров.</sub>
+<details><summary>Подробности и предложения</summary><ul><li>Единый доступ к Claude, OpenAI, DeepSeek и другим моделям для TikZ / Python, редактирования статей и анализа иллюстраций.</li><li>Для отдельных моделей заявлены цены от 1% официальных; актуальные тарифы указаны на платформе.</li><li>Высокая параллельность и выставление счетов; доступность и лимиты зависят от текущего состояния сервиса.</li><li>По партнёрской ссылке предлагаются пробные 5 ¥ и бонусы первого пополнения на условиях акции.</li></ul></details>
+
+<sub>Описание предоставлено спонсором. Актуальные цены, доступные модели, размер бонусов и условия акций указаны на официальном сайте Infistar.cc.</sub>
 
 ## О галерее
 
